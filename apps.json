@@ -1,7 +1,7 @@
 {
   "developer": "AAAAPPS",
   "developerUrl": "https://play.google.com/store/apps/developer?id=AAAAPPS",
-  "updated": "2026-11-28T07:06:15.729Z",
+  "updated": "2026-11-28T18:28:35.145Z",
   "apps": [
     {
       "id": "com.deepplan.app",
@@ -295,7 +295,7 @@
       "id": "com.deeppdfdownloader.app",
       "url": "https://play.google.com/store/apps/details?id=com.deeppdfdownloader.app",
       "icon": "https://play-lh.googleusercontent.com/FiHF9rWkWLgR5mPfli8-CUGIqi8xBOj46H0Y_x05yBMughJANhSvYBMsziDLc2jUSymBHlxvRULc51c-hmibrg",
-      "installs": 0,
+      "installs": 1,
       "title": "Deep PDF Downloader & Saver",
       "summary": "Save any PDF from any website – image pages, flipbooks &amp; online PDF readers",
       "genre": "Productivity",
