@@ -1,80 +1,8 @@
 {
   "developer": "AAAAPPS",
   "developerUrl": "https://play.google.com/store/apps/developer?id=AAAAPPS",
-  "updated": "2026-12-01T05:22:20.798Z",
+  "updated": "2026-12-01T09:10:44.030Z",
   "apps": [
-    {
-      "id": "com.deeplauncher.app",
-      "url": "https://play.google.com/store/apps/details?id=com.deeplauncher.app",
-      "icon": "https://play-lh.googleusercontent.com/FOteJDZOZe4QCbJwgjHdV8WWp1MnR17o7TjHC79dpmyuXd886W-IEDwIbj9x96GirlsEQ_SRyqmRMWvRy_V4dw",
-      "installs": 53,
-      "title": "Deep Launcher: Light & Fast",
-      "summary": "Full customization, smooth speed and a light launcher that saves battery",
-      "genre": "Personalization",
-      "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE",
-      "i18n": {
-        "en": {
-          "title": "Deep Launcher: Light & Fast",
-          "summary": "Full customization, smooth speed and a light launcher that saves battery",
-          "genre": "Personalization",
-          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
-        },
-        "ar": {
-          "title": "Deep Launcher: Light & Fast",
-          "summary": "إمكانية تخصيص كاملة، وسرعة سلسة، وقاذفة خفيفة الوزن توفر البطارية",
-          "genre": "تخصيص",
-          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
-        },
-        "es": {
-          "title": "Deep Launcher: Light & Fast",
-          "summary": "Personalización completa, velocidad fluida y un lanzador ligero que ahorra batería.",
-          "genre": "Personalización",
-          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
-        },
-        "pt": {
-          "title": "Deep Launcher: Light & Fast",
-          "summary": "Totalmente personalizável, velocidade suave e um lançador leve que economiza bateria.",
-          "genre": "Personalização",
-          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
-        },
-        "fr": {
-          "title": "Deep Launcher: Light & Fast",
-          "summary": "Personnalisation complète, vitesse fluide et lanceur léger préservant la batterie",
-          "genre": "Personnalisation",
-          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
-        },
-        "de": {
-          "title": "Deep Launcher: Light & Fast",
-          "summary": "Vollständige Anpassungsmöglichkeiten, flüssige Geschwindigkeit und ein leichter Launcher, der Batterie spart.",
-          "genre": "Personalisierung",
-          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
-        },
-        "tr": {
-          "title": "Deep Launcher: Light & Fast",
-          "summary": "Tamamen özelleştirilebilir, akıcı hız ve pil tasarrufu sağlayan hafif bir başlatıcı.",
-          "genre": "Kişiselleştirme",
-          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
-        },
-        "ru": {
-          "title": "Deep Launcher: Light & Fast",
-          "summary": "Полная настройка, плавная скорость и лёгкий лаунчер, экономящий заряд батареи.",
-          "genre": "Персонализация",
-          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
-        },
-        "id": {
-          "title": "Deep Launcher: Light & Fast",
-          "summary": "Kustomisasi penuh, kecepatan lancar, dan peluncur ringan yang menghemat baterai.",
-          "genre": "Personalisasi",
-          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
-        },
-        "hi": {
-          "title": "Deep Launcher: Light & Fast",
-          "summary": "पूर्ण अनुकूलन, सहज गति और बैटरी बचाने वाला हल्का लॉन्चर",
-          "genre": "मनमुताबिक बनाना",
-          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
-        }
-      }
-    },
     {
       "id": "com.deepplan.app",
       "url": "https://play.google.com/store/apps/details?id=com.deepplan.app",
@@ -148,74 +76,146 @@
       }
     },
     {
-      "id": "com.extranotibar.app",
-      "url": "https://play.google.com/store/apps/details?id=com.extranotibar.app",
-      "icon": "https://play-lh.googleusercontent.com/QSUU8XFgk_SF5XSxQirhfRJ_-SCShFEzANB1vs6AzkIr7NrgVI5bGdeqwCA31XxulAYV7LOZIAQHWTF-hqG0fA",
-      "installs": 24,
-      "title": "Extra Notification Bar",
-      "summary": "All your notifications in a neat bar under the status bar. Tap, read &amp; reply.",
+      "id": "com.deeplauncher.app",
+      "url": "https://play.google.com/store/apps/details?id=com.deeplauncher.app",
+      "icon": "https://play-lh.googleusercontent.com/FOteJDZOZe4QCbJwgjHdV8WWp1MnR17o7TjHC79dpmyuXd886W-IEDwIbj9x96GirlsEQ_SRyqmRMWvRy_V4dw",
+      "installs": 53,
+      "title": "Deep Launcher: Light & Fast",
+      "summary": "Full customization, smooth speed and a light launcher that saves battery",
       "genre": "Personalization",
-      "featureGraphic": "https://play-lh.googleusercontent.com/CWW6dZfbojAXW5iIKPn-2Z55Bz3fGlvAOcXLlgY-dcBE7PFbU6q0N4kCLC_jW_f2jnwcDm-KI6PPI3AorgSEv2I",
+      "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE",
       "i18n": {
         "en": {
-          "title": "Extra Notification Bar",
-          "summary": "All your notifications in a neat bar under the status bar. Tap, read &amp; reply.",
+          "title": "Deep Launcher: Light & Fast",
+          "summary": "Full customization, smooth speed and a light launcher that saves battery",
           "genre": "Personalization",
-          "featureGraphic": "https://play-lh.googleusercontent.com/CWW6dZfbojAXW5iIKPn-2Z55Bz3fGlvAOcXLlgY-dcBE7PFbU6q0N4kCLC_jW_f2jnwcDm-KI6PPI3AorgSEv2I"
+          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
         },
         "ar": {
-          "title": "Extra Notification Bar",
-          "summary": "جميع إشعاراتك في شريط أنيق أسفل شريط الحالة. انقر، اقرأ، ورد.",
+          "title": "Deep Launcher: Light & Fast",
+          "summary": "إمكانية تخصيص كاملة، وسرعة سلسة، وقاذفة خفيفة الوزن توفر البطارية",
           "genre": "تخصيص",
-          "featureGraphic": "https://play-lh.googleusercontent.com/CWW6dZfbojAXW5iIKPn-2Z55Bz3fGlvAOcXLlgY-dcBE7PFbU6q0N4kCLC_jW_f2jnwcDm-KI6PPI3AorgSEv2I"
+          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
         },
         "es": {
-          "title": "Extra Notification Bar",
-          "summary": "Todas tus notificaciones en una barra ordenada debajo de la barra de estado. Toca, lee y responde.",
+          "title": "Deep Launcher: Light & Fast",
+          "summary": "Personalización completa, velocidad fluida y un lanzador ligero que ahorra batería.",
           "genre": "Personalización",
-          "featureGraphic": "https://play-lh.googleusercontent.com/CWW6dZfbojAXW5iIKPn-2Z55Bz3fGlvAOcXLlgY-dcBE7PFbU6q0N4kCLC_jW_f2jnwcDm-KI6PPI3AorgSEv2I"
+          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
         },
         "pt": {
-          "title": "Extra Notification Bar",
-          "summary": "Todas as suas notificações em uma barra organizada abaixo da barra de status. Toque, leia e responda.",
+          "title": "Deep Launcher: Light & Fast",
+          "summary": "Totalmente personalizável, velocidade suave e um lançador leve que economiza bateria.",
           "genre": "Personalização",
-          "featureGraphic": "https://play-lh.googleusercontent.com/CWW6dZfbojAXW5iIKPn-2Z55Bz3fGlvAOcXLlgY-dcBE7PFbU6q0N4kCLC_jW_f2jnwcDm-KI6PPI3AorgSEv2I"
+          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
         },
         "fr": {
-          "title": "Extra Notification Bar",
-          "summary": "Toutes vos notifications dans une barre claire sous la barre d'état. Appuyez, lisez et répondez.",
+          "title": "Deep Launcher: Light & Fast",
+          "summary": "Personnalisation complète, vitesse fluide et lanceur léger préservant la batterie",
           "genre": "Personnalisation",
-          "featureGraphic": "https://play-lh.googleusercontent.com/CWW6dZfbojAXW5iIKPn-2Z55Bz3fGlvAOcXLlgY-dcBE7PFbU6q0N4kCLC_jW_f2jnwcDm-KI6PPI3AorgSEv2I"
+          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
         },
         "de": {
-          "title": "Extra Notification Bar",
-          "summary": "Alle Ihre Benachrichtigungen übersichtlich in einer Leiste unterhalb der Statusleiste. Tippen, lesen und antworten.",
+          "title": "Deep Launcher: Light & Fast",
+          "summary": "Vollständige Anpassungsmöglichkeiten, flüssige Geschwindigkeit und ein leichter Launcher, der Batterie spart.",
           "genre": "Personalisierung",
-          "featureGraphic": "https://play-lh.googleusercontent.com/CWW6dZfbojAXW5iIKPn-2Z55Bz3fGlvAOcXLlgY-dcBE7PFbU6q0N4kCLC_jW_f2jnwcDm-KI6PPI3AorgSEv2I"
+          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
         },
         "tr": {
-          "title": "Extra Notification Bar",
-          "summary": "Tüm bildirimleriniz durum çubuğunun altında düzenli bir şekilde sıralanır. Dokunun, okuyun ve yanıtlayın.",
+          "title": "Deep Launcher: Light & Fast",
+          "summary": "Tamamen özelleştirilebilir, akıcı hız ve pil tasarrufu sağlayan hafif bir başlatıcı.",
           "genre": "Kişiselleştirme",
-          "featureGraphic": "https://play-lh.googleusercontent.com/CWW6dZfbojAXW5iIKPn-2Z55Bz3fGlvAOcXLlgY-dcBE7PFbU6q0N4kCLC_jW_f2jnwcDm-KI6PPI3AorgSEv2I"
+          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
         },
         "ru": {
-          "title": "Extra Notification Bar",
-          "summary": "Все ваши уведомления собраны в удобной панели под строкой состояния. Нажимайте, читайте и отвечайте.",
+          "title": "Deep Launcher: Light & Fast",
+          "summary": "Полная настройка, плавная скорость и лёгкий лаунчер, экономящий заряд батареи.",
           "genre": "Персонализация",
-          "featureGraphic": "https://play-lh.googleusercontent.com/CWW6dZfbojAXW5iIKPn-2Z55Bz3fGlvAOcXLlgY-dcBE7PFbU6q0N4kCLC_jW_f2jnwcDm-KI6PPI3AorgSEv2I"
+          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
         },
         "id": {
-          "title": "Extra Notification Bar",
-          "summary": "Semua notifikasi Anda tersaji rapi di bawah bilah status. Ketuk, baca &amp; balas.",
+          "title": "Deep Launcher: Light & Fast",
+          "summary": "Kustomisasi penuh, kecepatan lancar, dan peluncur ringan yang menghemat baterai.",
           "genre": "Personalisasi",
-          "featureGraphic": "https://play-lh.googleusercontent.com/CWW6dZfbojAXW5iIKPn-2Z55Bz3fGlvAOcXLlgY-dcBE7PFbU6q0N4kCLC_jW_f2jnwcDm-KI6PPI3AorgSEv2I"
+          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
         },
         "hi": {
-          "title": "Extra Notification Bar",
-          "summary": "स्टेटस बार के नीचे एक सुव्यवस्थित पट्टी में आपकी सभी सूचनाएं देखें। टैप करें, पढ़ें और जवाब दें।",
+          "title": "Deep Launcher: Light & Fast",
+          "summary": "पूर्ण अनुकूलन, सहज गति और बैटरी बचाने वाला हल्का लॉन्चर",
           "genre": "मनमुताबिक बनाना",
-          "featureGraphic": "https://play-lh.googleusercontent.com/CWW6dZfbojAXW5iIKPn-2Z55Bz3fGlvAOcXLlgY-dcBE7PFbU6q0N4kCLC_jW_f2jnwcDm-KI6PPI3AorgSEv2I"
+          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
+        }
+      }
+    },
+    {
+      "id": "com.deeppdfdownloader.app",
+      "url": "https://play.google.com/store/apps/details?id=com.deeppdfdownloader.app",
+      "icon": "https://play-lh.googleusercontent.com/FiHF9rWkWLgR5mPfli8-CUGIqi8xBOj46H0Y_x05yBMughJANhSvYBMsziDLc2jUSymBHlxvRULc51c-hmibrg",
+      "installs": 1,
+      "title": "Deep PDF Downloader & Saver",
+      "summary": "Save any PDF from any website – image pages, flipbooks &amp; online PDF readers",
+      "genre": "Productivity",
+      "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA",
+      "i18n": {
+        "en": {
+          "title": "Deep PDF Downloader & Saver",
+          "summary": "Save any PDF from any website – image pages, flipbooks &amp; online PDF readers",
+          "genre": "Productivity",
+          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
+        },
+        "ar": {
+          "title": "Deep PDF Downloader & Saver",
+          "summary": "احفظ أي ملف PDF من أي موقع ويب – صفحات الصور، والكتب التفاعلية، وقارئات ملفات PDF عبر الإنترنت",
+          "genre": "الإنتاجية",
+          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
+        },
+        "es": {
+          "title": "Deep PDF Downloader & Saver",
+          "summary": "Guarda cualquier PDF de cualquier sitio web: páginas de imágenes, libros interactivos y lectores de PDF en línea.",
+          "genre": "Productividad",
+          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
+        },
+        "pt": {
+          "title": "Deep PDF Downloader & Saver",
+          "summary": "Salve qualquer PDF de qualquer site – páginas de imagens, flipbooks e leitores de PDF online.",
+          "genre": "Produtividade",
+          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
+        },
+        "fr": {
+          "title": "Deep PDF Downloader & Saver",
+          "summary": "Enregistrez n'importe quel PDF depuis n'importe quel site web – pages d'images, flipbooks et lecteurs PDF en ligne",
+          "genre": "Productivité",
+          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
+        },
+        "de": {
+          "title": "Deep PDF Downloader & Saver",
+          "summary": "Speichern Sie beliebige PDFs von beliebigen Websites – Bildseiten, Blätterbücher und Online-PDF-Reader.",
+          "genre": "Effizienz",
+          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
+        },
+        "tr": {
+          "title": "Deep PDF Downloader & Saver",
+          "summary": "Herhangi bir web sitesinden herhangi bir PDF dosyasını kaydedin – resim sayfaları, dijital kitapçıklar ve çevrimiçi PDF okuyucuları",
+          "genre": "Verimlilik",
+          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
+        },
+        "ru": {
+          "title": "Deep PDF Downloader & Saver",
+          "summary": "Сохраняйте любые PDF-файлы с любых веб-сайтов — страницы с изображениями, электронные книги и онлайн-программы для чтения PDF.",
+          "genre": "Работа",
+          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
+        },
+        "id": {
+          "title": "Deep PDF Downloader & Saver",
+          "summary": "Simpan PDF apa pun dari situs web mana pun – halaman gambar, buku digital, dan pembaca PDF online.",
+          "genre": "Produktivitas",
+          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
+        },
+        "hi": {
+          "title": "Deep PDF Downloader & Saver",
+          "summary": "किसी भी वेबसाइट से कोई भी पीडीएफ फाइल सेव करें – इमेज पेज, फ्लिपबुक और ऑनलाइन पीडीएफ रीडर।",
+          "genre": "प्रॉडक्टिविटी",
+          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
         }
       }
     },
@@ -292,74 +292,74 @@
       }
     },
     {
-      "id": "com.deeppdfdownloader.app",
-      "url": "https://play.google.com/store/apps/details?id=com.deeppdfdownloader.app",
-      "icon": "https://play-lh.googleusercontent.com/FiHF9rWkWLgR5mPfli8-CUGIqi8xBOj46H0Y_x05yBMughJANhSvYBMsziDLc2jUSymBHlxvRULc51c-hmibrg",
-      "installs": 1,
-      "title": "Deep PDF Downloader & Saver",
-      "summary": "Save any PDF from any website – image pages, flipbooks &amp; online PDF readers",
-      "genre": "Productivity",
-      "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA",
+      "id": "com.extranotibar.app",
+      "url": "https://play.google.com/store/apps/details?id=com.extranotibar.app",
+      "icon": "https://play-lh.googleusercontent.com/QSUU8XFgk_SF5XSxQirhfRJ_-SCShFEzANB1vs6AzkIr7NrgVI5bGdeqwCA31XxulAYV7LOZIAQHWTF-hqG0fA",
+      "installs": 24,
+      "title": "Extra Notification Bar",
+      "summary": "All your notifications in a neat bar under the status bar. Tap, read &amp; reply.",
+      "genre": "Personalization",
+      "featureGraphic": "https://play-lh.googleusercontent.com/CWW6dZfbojAXW5iIKPn-2Z55Bz3fGlvAOcXLlgY-dcBE7PFbU6q0N4kCLC_jW_f2jnwcDm-KI6PPI3AorgSEv2I",
       "i18n": {
         "en": {
-          "title": "Deep PDF Downloader & Saver",
-          "summary": "Save any PDF from any website – image pages, flipbooks &amp; online PDF readers",
-          "genre": "Productivity",
-          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
+          "title": "Extra Notification Bar",
+          "summary": "All your notifications in a neat bar under the status bar. Tap, read &amp; reply.",
+          "genre": "Personalization",
+          "featureGraphic": "https://play-lh.googleusercontent.com/CWW6dZfbojAXW5iIKPn-2Z55Bz3fGlvAOcXLlgY-dcBE7PFbU6q0N4kCLC_jW_f2jnwcDm-KI6PPI3AorgSEv2I"
         },
         "ar": {
-          "title": "Deep PDF Downloader & Saver",
-          "summary": "احفظ أي ملف PDF من أي موقع ويب – صفحات الصور، والكتب التفاعلية، وقارئات ملفات PDF عبر الإنترنت",
-          "genre": "الإنتاجية",
-          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
+          "title": "Extra Notification Bar",
+          "summary": "جميع إشعاراتك في شريط أنيق أسفل شريط الحالة. انقر، اقرأ، ورد.",
+          "genre": "تخصيص",
+          "featureGraphic": "https://play-lh.googleusercontent.com/CWW6dZfbojAXW5iIKPn-2Z55Bz3fGlvAOcXLlgY-dcBE7PFbU6q0N4kCLC_jW_f2jnwcDm-KI6PPI3AorgSEv2I"
         },
         "es": {
-          "title": "Deep PDF Downloader & Saver",
-          "summary": "Guarda cualquier PDF de cualquier sitio web: páginas de imágenes, libros interactivos y lectores de PDF en línea.",
-          "genre": "Productividad",
-          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
+          "title": "Extra Notification Bar",
+          "summary": "Todas tus notificaciones en una barra ordenada debajo de la barra de estado. Toca, lee y responde.",
+          "genre": "Personalización",
+          "featureGraphic": "https://play-lh.googleusercontent.com/CWW6dZfbojAXW5iIKPn-2Z55Bz3fGlvAOcXLlgY-dcBE7PFbU6q0N4kCLC_jW_f2jnwcDm-KI6PPI3AorgSEv2I"
         },
         "pt": {
-          "title": "Deep PDF Downloader & Saver",
-          "summary": "Salve qualquer PDF de qualquer site – páginas de imagens, flipbooks e leitores de PDF online.",
-          "genre": "Produtividade",
-          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
+          "title": "Extra Notification Bar",
+          "summary": "Todas as suas notificações em uma barra organizada abaixo da barra de status. Toque, leia e responda.",
+          "genre": "Personalização",
+          "featureGraphic": "https://play-lh.googleusercontent.com/CWW6dZfbojAXW5iIKPn-2Z55Bz3fGlvAOcXLlgY-dcBE7PFbU6q0N4kCLC_jW_f2jnwcDm-KI6PPI3AorgSEv2I"
         },
         "fr": {
-          "title": "Deep PDF Downloader & Saver",
-          "summary": "Enregistrez n'importe quel PDF depuis n'importe quel site web – pages d'images, flipbooks et lecteurs PDF en ligne",
-          "genre": "Productivité",
-          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
+          "title": "Extra Notification Bar",
+          "summary": "Toutes vos notifications dans une barre claire sous la barre d'état. Appuyez, lisez et répondez.",
+          "genre": "Personnalisation",
+          "featureGraphic": "https://play-lh.googleusercontent.com/CWW6dZfbojAXW5iIKPn-2Z55Bz3fGlvAOcXLlgY-dcBE7PFbU6q0N4kCLC_jW_f2jnwcDm-KI6PPI3AorgSEv2I"
         },
         "de": {
-          "title": "Deep PDF Downloader & Saver",
-          "summary": "Speichern Sie beliebige PDFs von beliebigen Websites – Bildseiten, Blätterbücher und Online-PDF-Reader.",
-          "genre": "Effizienz",
-          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
+          "title": "Extra Notification Bar",
+          "summary": "Alle Ihre Benachrichtigungen übersichtlich in einer Leiste unterhalb der Statusleiste. Tippen, lesen und antworten.",
+          "genre": "Personalisierung",
+          "featureGraphic": "https://play-lh.googleusercontent.com/CWW6dZfbojAXW5iIKPn-2Z55Bz3fGlvAOcXLlgY-dcBE7PFbU6q0N4kCLC_jW_f2jnwcDm-KI6PPI3AorgSEv2I"
         },
         "tr": {
-          "title": "Deep PDF Downloader & Saver",
-          "summary": "Herhangi bir web sitesinden herhangi bir PDF dosyasını kaydedin – resim sayfaları, dijital kitapçıklar ve çevrimiçi PDF okuyucuları",
-          "genre": "Verimlilik",
-          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
+          "title": "Extra Notification Bar",
+          "summary": "Tüm bildirimleriniz durum çubuğunun altında düzenli bir şekilde sıralanır. Dokunun, okuyun ve yanıtlayın.",
+          "genre": "Kişiselleştirme",
+          "featureGraphic": "https://play-lh.googleusercontent.com/CWW6dZfbojAXW5iIKPn-2Z55Bz3fGlvAOcXLlgY-dcBE7PFbU6q0N4kCLC_jW_f2jnwcDm-KI6PPI3AorgSEv2I"
         },
         "ru": {
-          "title": "Deep PDF Downloader & Saver",
-          "summary": "Сохраняйте любые PDF-файлы с любых веб-сайтов — страницы с изображениями, электронные книги и онлайн-программы для чтения PDF.",
-          "genre": "Работа",
-          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
+          "title": "Extra Notification Bar",
+          "summary": "Все ваши уведомления собраны в удобной панели под строкой состояния. Нажимайте, читайте и отвечайте.",
+          "genre": "Персонализация",
+          "featureGraphic": "https://play-lh.googleusercontent.com/CWW6dZfbojAXW5iIKPn-2Z55Bz3fGlvAOcXLlgY-dcBE7PFbU6q0N4kCLC_jW_f2jnwcDm-KI6PPI3AorgSEv2I"
         },
         "id": {
-          "title": "Deep PDF Downloader & Saver",
-          "summary": "Simpan PDF apa pun dari situs web mana pun – halaman gambar, buku digital, dan pembaca PDF online.",
-          "genre": "Produktivitas",
-          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
+          "title": "Extra Notification Bar",
+          "summary": "Semua notifikasi Anda tersaji rapi di bawah bilah status. Ketuk, baca &amp; balas.",
+          "genre": "Personalisasi",
+          "featureGraphic": "https://play-lh.googleusercontent.com/CWW6dZfbojAXW5iIKPn-2Z55Bz3fGlvAOcXLlgY-dcBE7PFbU6q0N4kCLC_jW_f2jnwcDm-KI6PPI3AorgSEv2I"
         },
         "hi": {
-          "title": "Deep PDF Downloader & Saver",
-          "summary": "किसी भी वेबसाइट से कोई भी पीडीएफ फाइल सेव करें – इमेज पेज, फ्लिपबुक और ऑनलाइन पीडीएफ रीडर।",
-          "genre": "प्रॉडक्टिविटी",
-          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
+          "title": "Extra Notification Bar",
+          "summary": "स्टेटस बार के नीचे एक सुव्यवस्थित पट्टी में आपकी सभी सूचनाएं देखें। टैप करें, पढ़ें और जवाब दें।",
+          "genre": "मनमुताबिक बनाना",
+          "featureGraphic": "https://play-lh.googleusercontent.com/CWW6dZfbojAXW5iIKPn-2Z55Bz3fGlvAOcXLlgY-dcBE7PFbU6q0N4kCLC_jW_f2jnwcDm-KI6PPI3AorgSEv2I"
         }
       }
     },
