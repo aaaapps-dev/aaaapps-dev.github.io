@@ -1,7 +1,7 @@
 {
   "developer": "AAAAPPS",
   "developerUrl": "https://play.google.com/store/apps/developer?id=AAAAPPS",
-  "updated": "2026-12-01T23:56:39.993Z",
+  "updated": "2026-12-02T05:27:25.412Z",
   "apps": [
     {
       "id": "com.telegroupadmin.app",
@@ -799,7 +799,7 @@
       "id": "com.aimpro.app",
       "url": "https://play.google.com/store/apps/details?id=com.aimpro.app",
       "icon": "https://play-lh.googleusercontent.com/vcHBYr9qcBhEffVWTRBkKGA8vObuOUw_GmJgyD9t8INzu1EMm6azy9tp3YSAwvfdE-3YAJfeIfKcOsIvjMBR",
-      "installs": 80,
+      "installs": 81,
       "title": "AimPro - Pool Game Tool",
       "summary": "Pool aiming assistant and guidance for trainings",
       "genre": "Role Playing",
