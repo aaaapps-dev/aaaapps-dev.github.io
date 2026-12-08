@@ -1,7 +1,7 @@
 {
   "developer": "AAAAPPS",
   "developerUrl": "https://play.google.com/store/apps/developer?id=AAAAPPS",
-  "updated": "2026-12-07T19:38:29.275Z",
+  "updated": "2026-12-08T08:14:43.839Z",
   "apps": [
     {
       "id": "com.deepplan.app",
@@ -364,78 +364,6 @@
       }
     },
     {
-      "id": "com.machdm.app",
-      "url": "https://play.google.com/store/apps/details?id=com.machdm.app",
-      "icon": "https://play-lh.googleusercontent.com/ouUvMdmNm8ZBaf-JpQti9u9EvWIhX5pXuVXKso5mntUSo6FmRP-Y2fzhUzQC3Q1_M2UFmD_Gz410l-dMvYLr",
-      "installs": 134,
-      "title": "Deep Video Downloader & saver",
-      "summary": "Find and download videos from any website in all resolutions — super fast.",
-      "genre": "Tools",
-      "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y",
-      "i18n": {
-        "en": {
-          "title": "Deep Video Downloader & saver",
-          "summary": "Find and download videos from any website in all resolutions — super fast.",
-          "genre": "Tools",
-          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
-        },
-        "ar": {
-          "title": "Deep Video Downloader & saver",
-          "summary": "ابحث عن مقاطع الفيديو وقم بتنزيلها من أي موقع ويب بجميع الدقة - بسرعة فائقة.",
-          "genre": "الأدوات",
-          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
-        },
-        "es": {
-          "title": "Deep Video Downloader & saver",
-          "summary": "Encuentra y descarga vídeos de cualquier sitio web en todas las resoluciones, ¡súper rápido!",
-          "genre": "Herramientas",
-          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
-        },
-        "pt": {
-          "title": "Deep Video Downloader & saver",
-          "summary": "Encontre e baixe vídeos de qualquer site em todas as resoluções — super-rápido.",
-          "genre": "Ferramentas",
-          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
-        },
-        "fr": {
-          "title": "Deep Video Downloader & saver",
-          "summary": "Trouvez et téléchargez des vidéos depuis n'importe quel site web dans toutes les résolutions — ultra-rapidement.",
-          "genre": "Outils",
-          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
-        },
-        "de": {
-          "title": "Deep Video Downloader & saver",
-          "summary": "Videos von jeder Website in allen Auflösungen finden und herunterladen – superschnell.",
-          "genre": "Tools",
-          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
-        },
-        "tr": {
-          "title": "Deep Video Downloader & saver",
-          "summary": "Herhangi bir web sitesinden, tüm çözünürlüklerde videoları bulun ve indirin — süper hızlı.",
-          "genre": "Araçlar",
-          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
-        },
-        "ru": {
-          "title": "Deep Video Downloader & saver",
-          "summary": "Находите и скачивайте видео с любых сайтов во всех разрешениях — невероятно быстро.",
-          "genre": "Инструменты",
-          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
-        },
-        "id": {
-          "title": "Deep Video Downloader & saver",
-          "summary": "Temukan dan unduh video dari situs web mana pun dalam semua resolusi — sangat cepat.",
-          "genre": "Alat ",
-          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
-        },
-        "hi": {
-          "title": "Deep Video Downloader & saver",
-          "summary": "किसी भी वेबसाइट से सभी रेज़ोल्यूशन में वीडियो ढूंढें और डाउनलोड करें — बेहद तेज़ गति से।",
-          "genre": "टूल",
-          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
-        }
-      }
-    },
-    {
       "id": "com.deepoffice.app",
       "url": "https://play.google.com/store/apps/details?id=com.deepoffice.app",
       "icon": "https://play-lh.googleusercontent.com/NaXZCHFekrojiJKImSo6zsfpHEOO4OWvDQp64NvxCzUR0x9nz1c_HlVyNBBQVbKHem5zSJIaokRkLJ0ib-CH",
@@ -504,6 +432,78 @@
           "summary": "ऑल-इन-वन ऑफिस: वर्ड, एक्सेल, पॉवरपॉइंट और पीडीएफ में संपादन करें। स्कैन करें, हस्ताक्षर करें, ओसीआर का उपयोग करें। कोई विज्ञापन नहीं!",
           "genre": "प्रॉडक्टिविटी",
           "featureGraphic": "https://play-lh.googleusercontent.com/Lx-uNzbUkmvuP1rQCE8xBNTe5w9Z_lsaH2rN_h_T8czCyMWBRUiW6CGIKYmRciWi-jmJQdMjKH25nzGM0uIN8A"
+        }
+      }
+    },
+    {
+      "id": "com.machdm.app",
+      "url": "https://play.google.com/store/apps/details?id=com.machdm.app",
+      "icon": "https://play-lh.googleusercontent.com/ouUvMdmNm8ZBaf-JpQti9u9EvWIhX5pXuVXKso5mntUSo6FmRP-Y2fzhUzQC3Q1_M2UFmD_Gz410l-dMvYLr",
+      "installs": 134,
+      "title": "Deep Video Downloader & saver",
+      "summary": "Find and download videos from any website in all resolutions — super fast.",
+      "genre": "Tools",
+      "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y",
+      "i18n": {
+        "en": {
+          "title": "Deep Video Downloader & saver",
+          "summary": "Find and download videos from any website in all resolutions — super fast.",
+          "genre": "Tools",
+          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
+        },
+        "ar": {
+          "title": "Deep Video Downloader & saver",
+          "summary": "ابحث عن مقاطع الفيديو وقم بتنزيلها من أي موقع ويب بجميع الدقة - بسرعة فائقة.",
+          "genre": "الأدوات",
+          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
+        },
+        "es": {
+          "title": "Deep Video Downloader & saver",
+          "summary": "Encuentra y descarga vídeos de cualquier sitio web en todas las resoluciones, ¡súper rápido!",
+          "genre": "Herramientas",
+          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
+        },
+        "pt": {
+          "title": "Deep Video Downloader & saver",
+          "summary": "Encontre e baixe vídeos de qualquer site em todas as resoluções — super-rápido.",
+          "genre": "Ferramentas",
+          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
+        },
+        "fr": {
+          "title": "Deep Video Downloader & saver",
+          "summary": "Trouvez et téléchargez des vidéos depuis n'importe quel site web dans toutes les résolutions — ultra-rapidement.",
+          "genre": "Outils",
+          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
+        },
+        "de": {
+          "title": "Deep Video Downloader & saver",
+          "summary": "Videos von jeder Website in allen Auflösungen finden und herunterladen – superschnell.",
+          "genre": "Tools",
+          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
+        },
+        "tr": {
+          "title": "Deep Video Downloader & saver",
+          "summary": "Herhangi bir web sitesinden, tüm çözünürlüklerde videoları bulun ve indirin — süper hızlı.",
+          "genre": "Araçlar",
+          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
+        },
+        "ru": {
+          "title": "Deep Video Downloader & saver",
+          "summary": "Находите и скачивайте видео с любых сайтов во всех разрешениях — невероятно быстро.",
+          "genre": "Инструменты",
+          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
+        },
+        "id": {
+          "title": "Deep Video Downloader & saver",
+          "summary": "Temukan dan unduh video dari situs web mana pun dalam semua resolusi — sangat cepat.",
+          "genre": "Alat ",
+          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
+        },
+        "hi": {
+          "title": "Deep Video Downloader & saver",
+          "summary": "किसी भी वेबसाइट से सभी रेज़ोल्यूशन में वीडियो ढूंढें और डाउनलोड करें — बेहद तेज़ गति से।",
+          "genre": "टूल",
+          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
         }
       }
     },
