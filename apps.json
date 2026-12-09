@@ -1,7 +1,7 @@
 {
   "developer": "AAAAPPS",
   "developerUrl": "https://play.google.com/store/apps/developer?id=AAAAPPS",
-  "updated": "2026-12-08T20:09:02.391Z",
+  "updated": "2026-12-09T07:47:05.074Z",
   "apps": [
     {
       "id": "com.deepplan.app",
@@ -79,7 +79,7 @@
       "id": "com.telegroupadmin.app",
       "url": "https://play.google.com/store/apps/details?id=com.telegroupadmin.app",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZb_UneVDhv1u6haV_MHN-Gwtm_m0TESa0N7UvaU7tFxb3tAndgcb8D60_ztzIufscRE16-bsqyxVti57BPm8p8nDz7PGWl",
-      "installs": 6,
+      "installs": 7,
       "title": "TeleGroup Admin: Group Manager",
       "summary": "Protect and manage your Telegram groups and channels from one simple app.",
       "genre": "Communication",
@@ -220,78 +220,6 @@
       }
     },
     {
-      "id": "com.deeplauncher.app",
-      "url": "https://play.google.com/store/apps/details?id=com.deeplauncher.app",
-      "icon": "https://play-lh.googleusercontent.com/FOteJDZOZe4QCbJwgjHdV8WWp1MnR17o7TjHC79dpmyuXd886W-IEDwIbj9x96GirlsEQ_SRyqmRMWvRy_V4dw",
-      "installs": 311,
-      "title": "Deep Launcher: Light & Fast",
-      "summary": "Full customization, smooth speed and a light launcher that saves battery",
-      "genre": "Personalization",
-      "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE",
-      "i18n": {
-        "en": {
-          "title": "Deep Launcher: Light & Fast",
-          "summary": "Full customization, smooth speed and a light launcher that saves battery",
-          "genre": "Personalization",
-          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
-        },
-        "ar": {
-          "title": "Deep Launcher: Light & Fast",
-          "summary": "إمكانية تخصيص كاملة، وسرعة سلسة، وقاذفة خفيفة الوزن توفر البطارية",
-          "genre": "تخصيص",
-          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
-        },
-        "es": {
-          "title": "Deep Launcher: Light & Fast",
-          "summary": "Personalización completa, velocidad fluida y un lanzador ligero que ahorra batería.",
-          "genre": "Personalización",
-          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
-        },
-        "pt": {
-          "title": "Deep Launcher: Light & Fast",
-          "summary": "Totalmente personalizável, velocidade suave e um lançador leve que economiza bateria.",
-          "genre": "Personalização",
-          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
-        },
-        "fr": {
-          "title": "Deep Launcher: Light & Fast",
-          "summary": "Personnalisation complète, vitesse fluide et lanceur léger préservant la batterie",
-          "genre": "Personnalisation",
-          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
-        },
-        "de": {
-          "title": "Deep Launcher: Light & Fast",
-          "summary": "Vollständige Anpassungsmöglichkeiten, flüssige Geschwindigkeit und ein leichter Launcher, der Batterie spart.",
-          "genre": "Personalisierung",
-          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
-        },
-        "tr": {
-          "title": "Deep Launcher: Light & Fast",
-          "summary": "Tamamen özelleştirilebilir, akıcı hız ve pil tasarrufu sağlayan hafif bir başlatıcı.",
-          "genre": "Kişiselleştirme",
-          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
-        },
-        "ru": {
-          "title": "Deep Launcher: Light & Fast",
-          "summary": "Полная настройка, плавная скорость и лёгкий лаунчер, экономящий заряд батареи.",
-          "genre": "Персонализация",
-          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
-        },
-        "id": {
-          "title": "Deep Launcher: Light & Fast",
-          "summary": "Kustomisasi penuh, kecepatan lancar, dan peluncur ringan yang menghemat baterai.",
-          "genre": "Personalisasi",
-          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
-        },
-        "hi": {
-          "title": "Deep Launcher: Light & Fast",
-          "summary": "पूर्ण अनुकूलन, सहज गति और बैटरी बचाने वाला हल्का लॉन्चर",
-          "genre": "मनमुताबिक बनाना",
-          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
-        }
-      }
-    },
-    {
       "id": "com.deeppdfdownloader.app",
       "url": "https://play.google.com/store/apps/details?id=com.deeppdfdownloader.app",
       "icon": "https://play-lh.googleusercontent.com/FiHF9rWkWLgR5mPfli8-CUGIqi8xBOj46H0Y_x05yBMughJANhSvYBMsziDLc2jUSymBHlxvRULc51c-hmibrg",
@@ -360,6 +288,78 @@
           "summary": "किसी भी वेबसाइट से कोई भी पीडीएफ फाइल सेव करें – इमेज पेज, फ्लिपबुक और ऑनलाइन पीडीएफ रीडर।",
           "genre": "प्रॉडक्टिविटी",
           "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
+        }
+      }
+    },
+    {
+      "id": "com.deeplauncher.app",
+      "url": "https://play.google.com/store/apps/details?id=com.deeplauncher.app",
+      "icon": "https://play-lh.googleusercontent.com/FOteJDZOZe4QCbJwgjHdV8WWp1MnR17o7TjHC79dpmyuXd886W-IEDwIbj9x96GirlsEQ_SRyqmRMWvRy_V4dw",
+      "installs": 311,
+      "title": "Deep Launcher: Light & Fast",
+      "summary": "Full customization, smooth speed and a light launcher that saves battery",
+      "genre": "Personalization",
+      "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE",
+      "i18n": {
+        "en": {
+          "title": "Deep Launcher: Light & Fast",
+          "summary": "Full customization, smooth speed and a light launcher that saves battery",
+          "genre": "Personalization",
+          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
+        },
+        "ar": {
+          "title": "Deep Launcher: Light & Fast",
+          "summary": "إمكانية تخصيص كاملة، وسرعة سلسة، وقاذفة خفيفة الوزن توفر البطارية",
+          "genre": "تخصيص",
+          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
+        },
+        "es": {
+          "title": "Deep Launcher: Light & Fast",
+          "summary": "Personalización completa, velocidad fluida y un lanzador ligero que ahorra batería.",
+          "genre": "Personalización",
+          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
+        },
+        "pt": {
+          "title": "Deep Launcher: Light & Fast",
+          "summary": "Totalmente personalizável, velocidade suave e um lançador leve que economiza bateria.",
+          "genre": "Personalização",
+          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
+        },
+        "fr": {
+          "title": "Deep Launcher: Light & Fast",
+          "summary": "Personnalisation complète, vitesse fluide et lanceur léger préservant la batterie",
+          "genre": "Personnalisation",
+          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
+        },
+        "de": {
+          "title": "Deep Launcher: Light & Fast",
+          "summary": "Vollständige Anpassungsmöglichkeiten, flüssige Geschwindigkeit und ein leichter Launcher, der Batterie spart.",
+          "genre": "Personalisierung",
+          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
+        },
+        "tr": {
+          "title": "Deep Launcher: Light & Fast",
+          "summary": "Tamamen özelleştirilebilir, akıcı hız ve pil tasarrufu sağlayan hafif bir başlatıcı.",
+          "genre": "Kişiselleştirme",
+          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
+        },
+        "ru": {
+          "title": "Deep Launcher: Light & Fast",
+          "summary": "Полная настройка, плавная скорость и лёгкий лаунчер, экономящий заряд батареи.",
+          "genre": "Персонализация",
+          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
+        },
+        "id": {
+          "title": "Deep Launcher: Light & Fast",
+          "summary": "Kustomisasi penuh, kecepatan lancar, dan peluncur ringan yang menghemat baterai.",
+          "genre": "Personalisasi",
+          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
+        },
+        "hi": {
+          "title": "Deep Launcher: Light & Fast",
+          "summary": "पूर्ण अनुकूलन, सहज गति और बैटरी बचाने वाला हल्का लॉन्चर",
+          "genre": "मनमुताबिक बनाना",
+          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
         }
       }
     },
