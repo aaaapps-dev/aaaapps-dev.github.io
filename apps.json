@@ -1,80 +1,8 @@
 {
   "developer": "AAAAPPS",
   "developerUrl": "https://play.google.com/store/apps/developer?id=AAAAPPS",
-  "updated": "2026-12-09T07:47:05.074Z",
+  "updated": "2026-12-09T16:54:33.153Z",
   "apps": [
-    {
-      "id": "com.deepplan.app",
-      "url": "https://play.google.com/store/apps/details?id=com.deepplan.app",
-      "icon": "https://play-lh.googleusercontent.com/IGUYeZXvI7MbiGP8eUp1S_ntByHWOVw647ilxrfcbiS3EbdVX-i6FKjhD8AyHEXbJuXWZtRmHV5MNv2P0Wdu3A",
-      "installs": 131,
-      "title": "DEEP Plan: 3D Floor Plan Maker",
-      "summary": "Design your home in 2D and 3D: floor plans, furniture and a smart plan check",
-      "genre": "House & Home",
-      "featureGraphic": "https://play-lh.googleusercontent.com/zaMR9B0zE3VHM4v4965J5bfVseKjyGoVyrhdaW8xZSlo2LGh2NqTVSvDUeOgOS2-eFkoLDHIgjgPb545EEZN",
-      "i18n": {
-        "en": {
-          "title": "DEEP Plan: 3D Floor Plan Maker",
-          "summary": "Design your home in 2D and 3D: floor plans, furniture and a smart plan check",
-          "genre": "House & Home",
-          "featureGraphic": "https://play-lh.googleusercontent.com/zaMR9B0zE3VHM4v4965J5bfVseKjyGoVyrhdaW8xZSlo2LGh2NqTVSvDUeOgOS2-eFkoLDHIgjgPb545EEZN"
-        },
-        "ar": {
-          "title": "DEEP Plan: صمم بيتك بسهولة",
-          "summary": "صمّم بيتك بجوالك: ارسم المخطط، أثّث الغرف، شوفه 3D واحسب التكلفة",
-          "genre": "المنزل",
-          "featureGraphic": "https://play-lh.googleusercontent.com/GveIS5-l1eL4lx1okiUhQS0Nk1V4DYhZ8lCE2fo3qOkJYS2-c03-_ZoI8xTKavusBZjTQfkztBRRi-E6fFOskQ"
-        },
-        "es": {
-          "title": "DEEP Plan: 3D Floor Plan Maker",
-          "summary": "Diseña tu casa en 2D y 3D: planos, muebles y una revisión inteligente del plano.",
-          "genre": "Casa y hogar",
-          "featureGraphic": "https://play-lh.googleusercontent.com/zaMR9B0zE3VHM4v4965J5bfVseKjyGoVyrhdaW8xZSlo2LGh2NqTVSvDUeOgOS2-eFkoLDHIgjgPb545EEZN"
-        },
-        "pt": {
-          "title": "DEEP Plan: 3D Floor Plan Maker",
-          "summary": "Projete sua casa em 2D e 3D: plantas baixas, mobiliário e uma verificação inteligente do projeto.",
-          "genre": "Casa e decoração",
-          "featureGraphic": "https://play-lh.googleusercontent.com/zaMR9B0zE3VHM4v4965J5bfVseKjyGoVyrhdaW8xZSlo2LGh2NqTVSvDUeOgOS2-eFkoLDHIgjgPb545EEZN"
-        },
-        "fr": {
-          "title": "DEEP Plan: 3D Floor Plan Maker",
-          "summary": "Concevez votre maison en 2D et 3D : plans d’étage, mobilier et vérification intelligente des plans",
-          "genre": "Habitat et décoration",
-          "featureGraphic": "https://play-lh.googleusercontent.com/zaMR9B0zE3VHM4v4965J5bfVseKjyGoVyrhdaW8xZSlo2LGh2NqTVSvDUeOgOS2-eFkoLDHIgjgPb545EEZN"
-        },
-        "de": {
-          "title": "DEEP Plan: 3D Floor Plan Maker",
-          "summary": "Gestalten Sie Ihr Zuhause in 2D und 3D: Grundrisse, Möbel und ein intelligenter Plan-Check",
-          "genre": "Haus & Garten",
-          "featureGraphic": "https://play-lh.googleusercontent.com/zaMR9B0zE3VHM4v4965J5bfVseKjyGoVyrhdaW8xZSlo2LGh2NqTVSvDUeOgOS2-eFkoLDHIgjgPb545EEZN"
-        },
-        "tr": {
-          "title": "DEEP Plan: 3D Floor Plan Maker",
-          "summary": "Evinizi 2 boyutlu ve 3 boyutlu olarak tasarlayın: kat planları, mobilyalar ve akıllı plan kontrolü.",
-          "genre": "Ev",
-          "featureGraphic": "https://play-lh.googleusercontent.com/zaMR9B0zE3VHM4v4965J5bfVseKjyGoVyrhdaW8xZSlo2LGh2NqTVSvDUeOgOS2-eFkoLDHIgjgPb545EEZN"
-        },
-        "ru": {
-          "title": "DEEP Plan: 3D Floor Plan Maker",
-          "summary": "Создайте свой дом в 2D и 3D: планировки, мебель и интеллектуальная проверка планировки.",
-          "genre": "Жилье и дом",
-          "featureGraphic": "https://play-lh.googleusercontent.com/zaMR9B0zE3VHM4v4965J5bfVseKjyGoVyrhdaW8xZSlo2LGh2NqTVSvDUeOgOS2-eFkoLDHIgjgPb545EEZN"
-        },
-        "id": {
-          "title": "DEEP Plan: 3D Floor Plan Maker",
-          "summary": "Rancang rumah Anda dalam 2D ​​dan 3D: denah lantai, furnitur, dan pengecekan rencana yang cerdas.",
-          "genre": "Rumah & Griya",
-          "featureGraphic": "https://play-lh.googleusercontent.com/zaMR9B0zE3VHM4v4965J5bfVseKjyGoVyrhdaW8xZSlo2LGh2NqTVSvDUeOgOS2-eFkoLDHIgjgPb545EEZN"
-        },
-        "hi": {
-          "title": "DEEP Plan: 3D Floor Plan Maker",
-          "summary": "अपने घर को 2D और 3D में डिज़ाइन करें: फ्लोर प्लान, फर्नीचर और स्मार्ट प्लान चेक।",
-          "genre": "घर और उससे जुड़ी ज़रूरतें",
-          "featureGraphic": "https://play-lh.googleusercontent.com/zaMR9B0zE3VHM4v4965J5bfVseKjyGoVyrhdaW8xZSlo2LGh2NqTVSvDUeOgOS2-eFkoLDHIgjgPb545EEZN"
-        }
-      }
-    },
     {
       "id": "com.telegroupadmin.app",
       "url": "https://play.google.com/store/apps/details?id=com.telegroupadmin.app",
@@ -144,6 +72,78 @@
           "summary": "एक ही सरल ऐप से अपने टेलीग्राम ग्रुप और चैनल को सुरक्षित और प्रबंधित करें।",
           "genre": "संचार",
           "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
+        }
+      }
+    },
+    {
+      "id": "com.deepplan.app",
+      "url": "https://play.google.com/store/apps/details?id=com.deepplan.app",
+      "icon": "https://play-lh.googleusercontent.com/IGUYeZXvI7MbiGP8eUp1S_ntByHWOVw647ilxrfcbiS3EbdVX-i6FKjhD8AyHEXbJuXWZtRmHV5MNv2P0Wdu3A",
+      "installs": 167,
+      "title": "DEEP Plan: 3D Floor Plan Maker",
+      "summary": "Design your home in 2D and 3D: floor plans, furniture and a smart plan check",
+      "genre": "House & Home",
+      "featureGraphic": "https://play-lh.googleusercontent.com/zaMR9B0zE3VHM4v4965J5bfVseKjyGoVyrhdaW8xZSlo2LGh2NqTVSvDUeOgOS2-eFkoLDHIgjgPb545EEZN",
+      "i18n": {
+        "en": {
+          "title": "DEEP Plan: 3D Floor Plan Maker",
+          "summary": "Design your home in 2D and 3D: floor plans, furniture and a smart plan check",
+          "genre": "House & Home",
+          "featureGraphic": "https://play-lh.googleusercontent.com/zaMR9B0zE3VHM4v4965J5bfVseKjyGoVyrhdaW8xZSlo2LGh2NqTVSvDUeOgOS2-eFkoLDHIgjgPb545EEZN"
+        },
+        "ar": {
+          "title": "DEEP Plan: صمم بيتك بسهولة",
+          "summary": "صمّم بيتك بجوالك: ارسم المخطط، أثّث الغرف، شوفه 3D واحسب التكلفة",
+          "genre": "المنزل",
+          "featureGraphic": "https://play-lh.googleusercontent.com/GveIS5-l1eL4lx1okiUhQS0Nk1V4DYhZ8lCE2fo3qOkJYS2-c03-_ZoI8xTKavusBZjTQfkztBRRi-E6fFOskQ"
+        },
+        "es": {
+          "title": "DEEP Plan: 3D Floor Plan Maker",
+          "summary": "Diseña tu casa en 2D y 3D: planos, muebles y una revisión inteligente del plano.",
+          "genre": "Casa y hogar",
+          "featureGraphic": "https://play-lh.googleusercontent.com/zaMR9B0zE3VHM4v4965J5bfVseKjyGoVyrhdaW8xZSlo2LGh2NqTVSvDUeOgOS2-eFkoLDHIgjgPb545EEZN"
+        },
+        "pt": {
+          "title": "DEEP Plan: 3D Floor Plan Maker",
+          "summary": "Projete sua casa em 2D e 3D: plantas baixas, mobiliário e uma verificação inteligente do projeto.",
+          "genre": "Casa e decoração",
+          "featureGraphic": "https://play-lh.googleusercontent.com/zaMR9B0zE3VHM4v4965J5bfVseKjyGoVyrhdaW8xZSlo2LGh2NqTVSvDUeOgOS2-eFkoLDHIgjgPb545EEZN"
+        },
+        "fr": {
+          "title": "DEEP Plan: 3D Floor Plan Maker",
+          "summary": "Concevez votre maison en 2D et 3D : plans d’étage, mobilier et vérification intelligente des plans",
+          "genre": "Habitat et décoration",
+          "featureGraphic": "https://play-lh.googleusercontent.com/zaMR9B0zE3VHM4v4965J5bfVseKjyGoVyrhdaW8xZSlo2LGh2NqTVSvDUeOgOS2-eFkoLDHIgjgPb545EEZN"
+        },
+        "de": {
+          "title": "DEEP Plan: 3D Floor Plan Maker",
+          "summary": "Gestalten Sie Ihr Zuhause in 2D und 3D: Grundrisse, Möbel und ein intelligenter Plan-Check",
+          "genre": "Haus & Garten",
+          "featureGraphic": "https://play-lh.googleusercontent.com/zaMR9B0zE3VHM4v4965J5bfVseKjyGoVyrhdaW8xZSlo2LGh2NqTVSvDUeOgOS2-eFkoLDHIgjgPb545EEZN"
+        },
+        "tr": {
+          "title": "DEEP Plan: 3D Floor Plan Maker",
+          "summary": "Evinizi 2 boyutlu ve 3 boyutlu olarak tasarlayın: kat planları, mobilyalar ve akıllı plan kontrolü.",
+          "genre": "Ev",
+          "featureGraphic": "https://play-lh.googleusercontent.com/zaMR9B0zE3VHM4v4965J5bfVseKjyGoVyrhdaW8xZSlo2LGh2NqTVSvDUeOgOS2-eFkoLDHIgjgPb545EEZN"
+        },
+        "ru": {
+          "title": "DEEP Plan: 3D Floor Plan Maker",
+          "summary": "Создайте свой дом в 2D и 3D: планировки, мебель и интеллектуальная проверка планировки.",
+          "genre": "Жилье и дом",
+          "featureGraphic": "https://play-lh.googleusercontent.com/zaMR9B0zE3VHM4v4965J5bfVseKjyGoVyrhdaW8xZSlo2LGh2NqTVSvDUeOgOS2-eFkoLDHIgjgPb545EEZN"
+        },
+        "id": {
+          "title": "DEEP Plan: 3D Floor Plan Maker",
+          "summary": "Rancang rumah Anda dalam 2D ​​dan 3D: denah lantai, furnitur, dan pengecekan rencana yang cerdas.",
+          "genre": "Rumah & Griya",
+          "featureGraphic": "https://play-lh.googleusercontent.com/zaMR9B0zE3VHM4v4965J5bfVseKjyGoVyrhdaW8xZSlo2LGh2NqTVSvDUeOgOS2-eFkoLDHIgjgPb545EEZN"
+        },
+        "hi": {
+          "title": "DEEP Plan: 3D Floor Plan Maker",
+          "summary": "अपने घर को 2D और 3D में डिज़ाइन करें: फ्लोर प्लान, फर्नीचर और स्मार्ट प्लान चेक।",
+          "genre": "घर और उससे जुड़ी ज़रूरतें",
+          "featureGraphic": "https://play-lh.googleusercontent.com/zaMR9B0zE3VHM4v4965J5bfVseKjyGoVyrhdaW8xZSlo2LGh2NqTVSvDUeOgOS2-eFkoLDHIgjgPb545EEZN"
         }
       }
     },
@@ -292,78 +292,6 @@
       }
     },
     {
-      "id": "com.deeplauncher.app",
-      "url": "https://play.google.com/store/apps/details?id=com.deeplauncher.app",
-      "icon": "https://play-lh.googleusercontent.com/FOteJDZOZe4QCbJwgjHdV8WWp1MnR17o7TjHC79dpmyuXd886W-IEDwIbj9x96GirlsEQ_SRyqmRMWvRy_V4dw",
-      "installs": 311,
-      "title": "Deep Launcher: Light & Fast",
-      "summary": "Full customization, smooth speed and a light launcher that saves battery",
-      "genre": "Personalization",
-      "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE",
-      "i18n": {
-        "en": {
-          "title": "Deep Launcher: Light & Fast",
-          "summary": "Full customization, smooth speed and a light launcher that saves battery",
-          "genre": "Personalization",
-          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
-        },
-        "ar": {
-          "title": "Deep Launcher: Light & Fast",
-          "summary": "إمكانية تخصيص كاملة، وسرعة سلسة، وقاذفة خفيفة الوزن توفر البطارية",
-          "genre": "تخصيص",
-          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
-        },
-        "es": {
-          "title": "Deep Launcher: Light & Fast",
-          "summary": "Personalización completa, velocidad fluida y un lanzador ligero que ahorra batería.",
-          "genre": "Personalización",
-          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
-        },
-        "pt": {
-          "title": "Deep Launcher: Light & Fast",
-          "summary": "Totalmente personalizável, velocidade suave e um lançador leve que economiza bateria.",
-          "genre": "Personalização",
-          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
-        },
-        "fr": {
-          "title": "Deep Launcher: Light & Fast",
-          "summary": "Personnalisation complète, vitesse fluide et lanceur léger préservant la batterie",
-          "genre": "Personnalisation",
-          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
-        },
-        "de": {
-          "title": "Deep Launcher: Light & Fast",
-          "summary": "Vollständige Anpassungsmöglichkeiten, flüssige Geschwindigkeit und ein leichter Launcher, der Batterie spart.",
-          "genre": "Personalisierung",
-          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
-        },
-        "tr": {
-          "title": "Deep Launcher: Light & Fast",
-          "summary": "Tamamen özelleştirilebilir, akıcı hız ve pil tasarrufu sağlayan hafif bir başlatıcı.",
-          "genre": "Kişiselleştirme",
-          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
-        },
-        "ru": {
-          "title": "Deep Launcher: Light & Fast",
-          "summary": "Полная настройка, плавная скорость и лёгкий лаунчер, экономящий заряд батареи.",
-          "genre": "Персонализация",
-          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
-        },
-        "id": {
-          "title": "Deep Launcher: Light & Fast",
-          "summary": "Kustomisasi penuh, kecepatan lancar, dan peluncur ringan yang menghemat baterai.",
-          "genre": "Personalisasi",
-          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
-        },
-        "hi": {
-          "title": "Deep Launcher: Light & Fast",
-          "summary": "पूर्ण अनुकूलन, सहज गति और बैटरी बचाने वाला हल्का लॉन्चर",
-          "genre": "मनमुताबिक बनाना",
-          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
-        }
-      }
-    },
-    {
       "id": "com.deepoffice.app",
       "url": "https://play.google.com/store/apps/details?id=com.deepoffice.app",
       "icon": "https://play-lh.googleusercontent.com/NaXZCHFekrojiJKImSo6zsfpHEOO4OWvDQp64NvxCzUR0x9nz1c_HlVyNBBQVbKHem5zSJIaokRkLJ0ib-CH",
@@ -432,6 +360,78 @@
           "summary": "ऑल-इन-वन ऑफिस: वर्ड, एक्सेल, पॉवरपॉइंट और पीडीएफ में संपादन करें। स्कैन करें, हस्ताक्षर करें, ओसीआर का उपयोग करें। कोई विज्ञापन नहीं!",
           "genre": "प्रॉडक्टिविटी",
           "featureGraphic": "https://play-lh.googleusercontent.com/Lx-uNzbUkmvuP1rQCE8xBNTe5w9Z_lsaH2rN_h_T8czCyMWBRUiW6CGIKYmRciWi-jmJQdMjKH25nzGM0uIN8A"
+        }
+      }
+    },
+    {
+      "id": "com.deeplauncher.app",
+      "url": "https://play.google.com/store/apps/details?id=com.deeplauncher.app",
+      "icon": "https://play-lh.googleusercontent.com/FOteJDZOZe4QCbJwgjHdV8WWp1MnR17o7TjHC79dpmyuXd886W-IEDwIbj9x96GirlsEQ_SRyqmRMWvRy_V4dw",
+      "installs": 311,
+      "title": "Deep Launcher: Light & Fast",
+      "summary": "Full customization, smooth speed and a light launcher that saves battery",
+      "genre": "Personalization",
+      "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE",
+      "i18n": {
+        "en": {
+          "title": "Deep Launcher: Light & Fast",
+          "summary": "Full customization, smooth speed and a light launcher that saves battery",
+          "genre": "Personalization",
+          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
+        },
+        "ar": {
+          "title": "Deep Launcher: Light & Fast",
+          "summary": "إمكانية تخصيص كاملة، وسرعة سلسة، وقاذفة خفيفة الوزن توفر البطارية",
+          "genre": "تخصيص",
+          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
+        },
+        "es": {
+          "title": "Deep Launcher: Light & Fast",
+          "summary": "Personalización completa, velocidad fluida y un lanzador ligero que ahorra batería.",
+          "genre": "Personalización",
+          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
+        },
+        "pt": {
+          "title": "Deep Launcher: Light & Fast",
+          "summary": "Totalmente personalizável, velocidade suave e um lançador leve que economiza bateria.",
+          "genre": "Personalização",
+          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
+        },
+        "fr": {
+          "title": "Deep Launcher: Light & Fast",
+          "summary": "Personnalisation complète, vitesse fluide et lanceur léger préservant la batterie",
+          "genre": "Personnalisation",
+          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
+        },
+        "de": {
+          "title": "Deep Launcher: Light & Fast",
+          "summary": "Vollständige Anpassungsmöglichkeiten, flüssige Geschwindigkeit und ein leichter Launcher, der Batterie spart.",
+          "genre": "Personalisierung",
+          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
+        },
+        "tr": {
+          "title": "Deep Launcher: Light & Fast",
+          "summary": "Tamamen özelleştirilebilir, akıcı hız ve pil tasarrufu sağlayan hafif bir başlatıcı.",
+          "genre": "Kişiselleştirme",
+          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
+        },
+        "ru": {
+          "title": "Deep Launcher: Light & Fast",
+          "summary": "Полная настройка, плавная скорость и лёгкий лаунчер, экономящий заряд батареи.",
+          "genre": "Персонализация",
+          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
+        },
+        "id": {
+          "title": "Deep Launcher: Light & Fast",
+          "summary": "Kustomisasi penuh, kecepatan lancar, dan peluncur ringan yang menghemat baterai.",
+          "genre": "Personalisasi",
+          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
+        },
+        "hi": {
+          "title": "Deep Launcher: Light & Fast",
+          "summary": "पूर्ण अनुकूलन, सहज गति और बैटरी बचाने वाला हल्का लॉन्चर",
+          "genre": "मनमुताबिक बनाना",
+          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
         }
       }
     },
@@ -583,7 +583,7 @@
       "id": "com.deepcrosshair.app",
       "url": "https://play.google.com/store/apps/details?id=com.deepcrosshair.app",
       "icon": "https://play-lh.googleusercontent.com/L4fFyyB1EBCylqkPvqkxzQelIeFELqfQbgdDRQKwenSd_YTKluZ_3WPD0iC-Eue3w3NZP4cQTsB_-KsS1FRgaA",
-      "installs": 391,
+      "installs": 412,
       "title": "Deep Crosshair: Aim Overlay",
       "summary": "Custom crosshair overlay for your shooter games - clear, light &amp; easy to use.",
       "genre": "Tools",
