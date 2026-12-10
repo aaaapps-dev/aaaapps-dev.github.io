@@ -1,80 +1,8 @@
 {
   "developer": "AAAAPPS",
   "developerUrl": "https://play.google.com/store/apps/developer?id=AAAAPPS",
-  "updated": "2026-12-09T19:53:10.350Z",
+  "updated": "2026-12-10T08:49:10.358Z",
   "apps": [
-    {
-      "id": "com.telegroupadmin.app",
-      "url": "https://play.google.com/store/apps/details?id=com.telegroupadmin.app",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZb_UneVDhv1u6haV_MHN-Gwtm_m0TESa0N7UvaU7tFxb3tAndgcb8D60_ztzIufscRE16-bsqyxVti57BPm8p8nDz7PGWl",
-      "installs": 7,
-      "title": "TeleGroup Admin: Group Manager",
-      "summary": "Protect and manage your Telegram groups and channels from one simple app.",
-      "genre": "Communication",
-      "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ",
-      "i18n": {
-        "en": {
-          "title": "TeleGroup Admin: Group Manager",
-          "summary": "Protect and manage your Telegram groups and channels from one simple app.",
-          "genre": "Communication",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
-        },
-        "ar": {
-          "title": "TeleGroup Admin: Group Manager",
-          "summary": "احمِ مجموعاتك وقنواتك على تيليجرام وقم بإدارتها من خلال تطبيق واحد بسيط.",
-          "genre": "الاتصال",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
-        },
-        "es": {
-          "title": "TeleGroup Admin: Group Manager",
-          "summary": "Protege y gestiona tus grupos y canales de Telegram desde una sencilla aplicación.",
-          "genre": "Comunicación",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
-        },
-        "pt": {
-          "title": "TeleGroup Admin: Group Manager",
-          "summary": "Proteja e gerencie seus grupos e canais do Telegram a partir de um aplicativo simples.",
-          "genre": "Comunicação",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
-        },
-        "fr": {
-          "title": "TeleGroup Admin: Group Manager",
-          "summary": "Protégez et gérez vos groupes et chaînes Telegram depuis une seule application simple.",
-          "genre": "Communication",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
-        },
-        "de": {
-          "title": "TeleGroup Admin: Group Manager",
-          "summary": "Schützen und verwalten Sie Ihre Telegram-Gruppen und -Kanäle mit einer einzigen, einfachen App.",
-          "genre": "Kommunikation",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
-        },
-        "tr": {
-          "title": "TeleGroup Admin: Group Manager",
-          "summary": "Telegram gruplarınızı ve kanallarınızı tek bir basit uygulamayla koruyun ve yönetin.",
-          "genre": "Haberleşme",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
-        },
-        "ru": {
-          "title": "TeleGroup Admin: Group Manager",
-          "summary": "Защитите и управляйте своими группами и каналами в Telegram с помощью одного простого приложения.",
-          "genre": "Связь",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
-        },
-        "id": {
-          "title": "TeleGroup Admin: Group Manager",
-          "summary": "Lindungi dan kelola grup dan saluran Telegram Anda dari satu aplikasi sederhana.",
-          "genre": "Komunikasi",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
-        },
-        "hi": {
-          "title": "TeleGroup Admin: Group Manager",
-          "summary": "एक ही सरल ऐप से अपने टेलीग्राम ग्रुप और चैनल को सुरक्षित और प्रबंधित करें।",
-          "genre": "संचार",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
-        }
-      }
-    },
     {
       "id": "com.deepplan.app",
       "url": "https://play.google.com/store/apps/details?id=com.deepplan.app",
@@ -148,10 +76,82 @@
       }
     },
     {
+      "id": "com.telegroupadmin.app",
+      "url": "https://play.google.com/store/apps/details?id=com.telegroupadmin.app",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZb_UneVDhv1u6haV_MHN-Gwtm_m0TESa0N7UvaU7tFxb3tAndgcb8D60_ztzIufscRE16-bsqyxVti57BPm8p8nDz7PGWl",
+      "installs": 7,
+      "title": "TeleGroup Admin: Group Manager",
+      "summary": "Protect and manage your Telegram groups and channels from one simple app.",
+      "genre": "Communication",
+      "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ",
+      "i18n": {
+        "en": {
+          "title": "TeleGroup Admin: Group Manager",
+          "summary": "Protect and manage your Telegram groups and channels from one simple app.",
+          "genre": "Communication",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
+        },
+        "ar": {
+          "title": "TeleGroup Admin: Group Manager",
+          "summary": "احمِ مجموعاتك وقنواتك على تيليجرام وقم بإدارتها من خلال تطبيق واحد بسيط.",
+          "genre": "الاتصال",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
+        },
+        "es": {
+          "title": "TeleGroup Admin: Group Manager",
+          "summary": "Protege y gestiona tus grupos y canales de Telegram desde una sencilla aplicación.",
+          "genre": "Comunicación",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
+        },
+        "pt": {
+          "title": "TeleGroup Admin: Group Manager",
+          "summary": "Proteja e gerencie seus grupos e canais do Telegram a partir de um aplicativo simples.",
+          "genre": "Comunicação",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
+        },
+        "fr": {
+          "title": "TeleGroup Admin: Group Manager",
+          "summary": "Protégez et gérez vos groupes et chaînes Telegram depuis une seule application simple.",
+          "genre": "Communication",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
+        },
+        "de": {
+          "title": "TeleGroup Admin: Group Manager",
+          "summary": "Schützen und verwalten Sie Ihre Telegram-Gruppen und -Kanäle mit einer einzigen, einfachen App.",
+          "genre": "Kommunikation",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
+        },
+        "tr": {
+          "title": "TeleGroup Admin: Group Manager",
+          "summary": "Telegram gruplarınızı ve kanallarınızı tek bir basit uygulamayla koruyun ve yönetin.",
+          "genre": "Haberleşme",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
+        },
+        "ru": {
+          "title": "TeleGroup Admin: Group Manager",
+          "summary": "Защитите и управляйте своими группами и каналами в Telegram с помощью одного простого приложения.",
+          "genre": "Связь",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
+        },
+        "id": {
+          "title": "TeleGroup Admin: Group Manager",
+          "summary": "Lindungi dan kelola grup dan saluran Telegram Anda dari satu aplikasi sederhana.",
+          "genre": "Komunikasi",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
+        },
+        "hi": {
+          "title": "TeleGroup Admin: Group Manager",
+          "summary": "एक ही सरल ऐप से अपने टेलीग्राम ग्रुप और चैनल को सुरक्षित और प्रबंधित करें।",
+          "genre": "संचार",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
+        }
+      }
+    },
+    {
       "id": "com.deepkeyboard.app",
       "url": "https://play.google.com/store/apps/details?id=com.deepkeyboard.app",
       "icon": "https://play-lh.googleusercontent.com/jE6bwHwllbcH8Tu3dYLbtTnxwv5rAOiYt85zODt9gGrsrgghWmgCLxogaAu3EXvA6bcgzHht6OZbELBhZt9G",
-      "installs": 8,
+      "installs": 10,
       "title": "Deep Keyboard - Full Features",
       "summary": "Custom themes, voice typing, text shortcuts, emoji search &amp; Drive backup",
       "genre": "Personalization",
@@ -367,7 +367,7 @@
       "id": "com.deeplauncher.app",
       "url": "https://play.google.com/store/apps/details?id=com.deeplauncher.app",
       "icon": "https://play-lh.googleusercontent.com/FOteJDZOZe4QCbJwgjHdV8WWp1MnR17o7TjHC79dpmyuXd886W-IEDwIbj9x96GirlsEQ_SRyqmRMWvRy_V4dw",
-      "installs": 311,
+      "installs": 346,
       "title": "Deep Launcher: Light & Fast",
       "summary": "Full customization, smooth speed and a light launcher that saves battery",
       "genre": "Personalization",
