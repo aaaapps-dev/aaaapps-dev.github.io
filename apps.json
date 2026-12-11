@@ -1,7 +1,7 @@
 {
   "developer": "AAAAPPS",
   "developerUrl": "https://play.google.com/store/apps/developer?id=AAAAPPS",
-  "updated": "2026-12-11T00:14:53.460Z",
+  "updated": "2026-12-11T09:52:52.437Z",
   "apps": [
     {
       "id": "com.deepplan.app",
@@ -148,146 +148,74 @@
       }
     },
     {
-      "id": "com.deepkeyboard.app",
-      "url": "https://play.google.com/store/apps/details?id=com.deepkeyboard.app",
-      "icon": "https://play-lh.googleusercontent.com/jE6bwHwllbcH8Tu3dYLbtTnxwv5rAOiYt85zODt9gGrsrgghWmgCLxogaAu3EXvA6bcgzHht6OZbELBhZt9G",
-      "installs": 11,
-      "title": "Deep Keyboard - Full Features",
-      "summary": "Custom themes, voice typing, text shortcuts, emoji search &amp; Drive backup",
-      "genre": "Personalization",
-      "featureGraphic": "https://play-lh.googleusercontent.com/rW3wlhuH0xUc9zCG3B20yTpXEbNxIrLI5J7EitQdbpQnmnBmLT4b_4o5ptPQY188Upf-m22YwUwSwRGv67315Q",
+      "id": "com.machdm.app",
+      "url": "https://play.google.com/store/apps/details?id=com.machdm.app",
+      "icon": "https://play-lh.googleusercontent.com/ouUvMdmNm8ZBaf-JpQti9u9EvWIhX5pXuVXKso5mntUSo6FmRP-Y2fzhUzQC3Q1_M2UFmD_Gz410l-dMvYLr",
+      "installs": 136,
+      "title": "Deep Video Downloader & saver",
+      "summary": "Find and download videos from any website in all resolutions — super fast.",
+      "genre": "Tools",
+      "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y",
       "i18n": {
         "en": {
-          "title": "Deep Keyboard - Full Features",
-          "summary": "Custom themes, voice typing, text shortcuts, emoji search &amp; Drive backup",
-          "genre": "Personalization",
-          "featureGraphic": "https://play-lh.googleusercontent.com/rW3wlhuH0xUc9zCG3B20yTpXEbNxIrLI5J7EitQdbpQnmnBmLT4b_4o5ptPQY188Upf-m22YwUwSwRGv67315Q"
+          "title": "Deep Video Downloader & saver",
+          "summary": "Find and download videos from any website in all resolutions — super fast.",
+          "genre": "Tools",
+          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
         },
         "ar": {
-          "title": "Deep Keyboard - Full Features",
-          "summary": "سمات مخصصة، كتابة صوتية، اختصارات نصية، بحث عن الرموز التعبيرية، ونسخ احتياطي لمحرك الأقراص",
-          "genre": "تخصيص",
-          "featureGraphic": "https://play-lh.googleusercontent.com/rW3wlhuH0xUc9zCG3B20yTpXEbNxIrLI5J7EitQdbpQnmnBmLT4b_4o5ptPQY188Upf-m22YwUwSwRGv67315Q"
+          "title": "Deep Video Downloader & saver",
+          "summary": "ابحث عن مقاطع الفيديو وقم بتنزيلها من أي موقع ويب بجميع الدقة - بسرعة فائقة.",
+          "genre": "الأدوات",
+          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
         },
         "es": {
-          "title": "Deep Keyboard - Full Features",
-          "summary": "Temas personalizados, dictado por voz, accesos directos de texto, búsqueda de emojis y copia de seguridad de Drive.",
-          "genre": "Personalización",
-          "featureGraphic": "https://play-lh.googleusercontent.com/rW3wlhuH0xUc9zCG3B20yTpXEbNxIrLI5J7EitQdbpQnmnBmLT4b_4o5ptPQY188Upf-m22YwUwSwRGv67315Q"
+          "title": "Deep Video Downloader & saver",
+          "summary": "Encuentra y descarga vídeos de cualquier sitio web en todas las resoluciones, ¡súper rápido!",
+          "genre": "Herramientas",
+          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
         },
         "pt": {
-          "title": "Deep Keyboard - Full Features",
-          "summary": "Temas personalizados, digitação por voz, atalhos de texto, busca por emojis e backup do Drive.",
-          "genre": "Personalização",
-          "featureGraphic": "https://play-lh.googleusercontent.com/rW3wlhuH0xUc9zCG3B20yTpXEbNxIrLI5J7EitQdbpQnmnBmLT4b_4o5ptPQY188Upf-m22YwUwSwRGv67315Q"
+          "title": "Deep Video Downloader & saver",
+          "summary": "Encontre e baixe vídeos de qualquer site em todas as resoluções — super-rápido.",
+          "genre": "Ferramentas",
+          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
         },
         "fr": {
-          "title": "Deep Keyboard - Full Features",
-          "summary": "Thèmes personnalisés, saisie vocale, raccourcis texte, recherche d'émojis et sauvegarde Drive",
-          "genre": "Personnalisation",
-          "featureGraphic": "https://play-lh.googleusercontent.com/rW3wlhuH0xUc9zCG3B20yTpXEbNxIrLI5J7EitQdbpQnmnBmLT4b_4o5ptPQY188Upf-m22YwUwSwRGv67315Q"
+          "title": "Deep Video Downloader & saver",
+          "summary": "Trouvez et téléchargez des vidéos depuis n'importe quel site web dans toutes les résolutions — ultra-rapidement.",
+          "genre": "Outils",
+          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
         },
         "de": {
-          "title": "Deep Keyboard - Full Features",
-          "summary": "Benutzerdefinierte Designs, Spracheingabe, Textkürzel, Emoji-Suche und Drive-Backup",
-          "genre": "Personalisierung",
-          "featureGraphic": "https://play-lh.googleusercontent.com/rW3wlhuH0xUc9zCG3B20yTpXEbNxIrLI5J7EitQdbpQnmnBmLT4b_4o5ptPQY188Upf-m22YwUwSwRGv67315Q"
+          "title": "Deep Video Downloader & saver",
+          "summary": "Videos von jeder Website in allen Auflösungen finden und herunterladen – superschnell.",
+          "genre": "Tools",
+          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
         },
         "tr": {
-          "title": "Deep Keyboard - Full Features",
-          "summary": "Özel temalar, sesli yazma, metin kısayolları, emoji arama ve Drive yedekleme",
-          "genre": "Kişiselleştirme",
-          "featureGraphic": "https://play-lh.googleusercontent.com/rW3wlhuH0xUc9zCG3B20yTpXEbNxIrLI5J7EitQdbpQnmnBmLT4b_4o5ptPQY188Upf-m22YwUwSwRGv67315Q"
+          "title": "Deep Video Downloader & saver",
+          "summary": "Herhangi bir web sitesinden, tüm çözünürlüklerde videoları bulun ve indirin — süper hızlı.",
+          "genre": "Araçlar",
+          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
         },
         "ru": {
-          "title": "Deep Keyboard - Full Features",
-          "summary": "Пользовательские темы, голосовой ввод, текстовые сочетания клавиш, поиск эмодзи и резервное копирование в Google Диск.",
-          "genre": "Персонализация",
-          "featureGraphic": "https://play-lh.googleusercontent.com/rW3wlhuH0xUc9zCG3B20yTpXEbNxIrLI5J7EitQdbpQnmnBmLT4b_4o5ptPQY188Upf-m22YwUwSwRGv67315Q"
+          "title": "Deep Video Downloader & saver",
+          "summary": "Находите и скачивайте видео с любых сайтов во всех разрешениях — невероятно быстро.",
+          "genre": "Инструменты",
+          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
         },
         "id": {
-          "title": "Deep Keyboard - Full Features",
-          "summary": "Tema kustom, pengetikan suara, pintasan teks, pencarian emoji &amp; pencadangan Drive",
-          "genre": "Personalisasi",
-          "featureGraphic": "https://play-lh.googleusercontent.com/rW3wlhuH0xUc9zCG3B20yTpXEbNxIrLI5J7EitQdbpQnmnBmLT4b_4o5ptPQY188Upf-m22YwUwSwRGv67315Q"
+          "title": "Deep Video Downloader & saver",
+          "summary": "Temukan dan unduh video dari situs web mana pun dalam semua resolusi — sangat cepat.",
+          "genre": "Alat ",
+          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
         },
         "hi": {
-          "title": "Deep Keyboard - Full Features",
-          "summary": "कस्टम थीम, वॉइस टाइपिंग, टेक्स्ट शॉर्टकट, इमोजी सर्च और ड्राइव बैकअप",
-          "genre": "मनमुताबिक बनाना",
-          "featureGraphic": "https://play-lh.googleusercontent.com/rW3wlhuH0xUc9zCG3B20yTpXEbNxIrLI5J7EitQdbpQnmnBmLT4b_4o5ptPQY188Upf-m22YwUwSwRGv67315Q"
-        }
-      }
-    },
-    {
-      "id": "com.balooters",
-      "url": "https://play.google.com/store/apps/details?id=com.balooters",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbk9-Bp9z0_Ae_7ZIKL7WDpqNk0mGsBKjkiNJq0DqrM1eelZg43_QTEjJ5Z6BsCnHpkDqLHWaEZ4njbUw3z_NpM44zl6g",
-      "installs": 0,
-      "title": "Balooters - Baloot Online",
-      "summary": "Play Baloot online, with friends over Wi-Fi &amp; Bluetooth, or vs the computer",
-      "genre": "Card",
-      "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M",
-      "i18n": {
-        "en": {
-          "title": "Balooters - Baloot Online",
-          "summary": "Play Baloot online, with friends over Wi-Fi &amp; Bluetooth, or vs the computer",
-          "genre": "Card",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M"
-        },
-        "ar": {
-          "title": "Balooters - Baloot Online",
-          "summary": "العب لعبة بالوت عبر الإنترنت، مع الأصدقاء عبر الواي فاي والبلوتوث، أو ضد الكمبيوتر",
-          "genre": "الورق",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M"
-        },
-        "es": {
-          "title": "Balooters - Baloot Online",
-          "summary": "Juega Baloot en línea, con amigos a través de Wi-Fi y Bluetooth, o contra la computadora.",
-          "genre": "Cartas",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M"
-        },
-        "pt": {
-          "title": "Balooters - Baloot Online",
-          "summary": "Jogue Baloot online com amigos via Wi-Fi e Bluetooth, ou contra o computador.",
-          "genre": "Cartas",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M"
-        },
-        "fr": {
-          "title": "Balooters - Baloot Online",
-          "summary": "Jouez à Baloot en ligne, avec vos amis via Wi-Fi et Bluetooth, ou contre l'ordinateur.",
-          "genre": "Cartes",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M"
-        },
-        "de": {
-          "title": "Balooters - Baloot Online",
-          "summary": "Spiele Baloot online, mit Freunden über WLAN und Bluetooth oder gegen den Computer.",
-          "genre": "Karten",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M"
-        },
-        "tr": {
-          "title": "Balooters - Baloot Online",
-          "summary": "Baloot oyununu arkadaşlarınızla Wi-Fi ve Bluetooth üzerinden çevrimiçi oynayın veya bilgisayara karşı oynayın.",
-          "genre": "Kart",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M"
-        },
-        "ru": {
-          "title": "Balooters - Baloot Online",
-          "summary": "Играйте в Baloot онлайн с друзьями по Wi-Fi и Bluetooth или против компьютера.",
-          "genre": "Карточные",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M"
-        },
-        "id": {
-          "title": "Balooters - Baloot Online",
-          "summary": "Mainkan Baloot secara online, bersama teman melalui Wi-Fi &amp; Bluetooth, atau melawan komputer.",
-          "genre": "Kartu",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M"
-        },
-        "hi": {
-          "title": "Balooters - Baloot Online",
-          "summary": "बालूट गेम ऑनलाइन खेलें, दोस्तों के साथ वाई-फाई और ब्लूटूथ के ज़रिए खेलें या कंप्यूटर के खिलाफ खेलें.",
-          "genre": "कार्ड",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M"
+          "title": "Deep Video Downloader & saver",
+          "summary": "किसी भी वेबसाइट से सभी रेज़ोल्यूशन में वीडियो ढूंढें और डाउनलोड करें — बेहद तेज़ गति से।",
+          "genre": "टूल",
+          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
         }
       }
     },
@@ -295,7 +223,7 @@
       "id": "com.deeppdfdownloader.app",
       "url": "https://play.google.com/store/apps/details?id=com.deeppdfdownloader.app",
       "icon": "https://play-lh.googleusercontent.com/FiHF9rWkWLgR5mPfli8-CUGIqi8xBOj46H0Y_x05yBMughJANhSvYBMsziDLc2jUSymBHlxvRULc51c-hmibrg",
-      "installs": 6,
+      "installs": 8,
       "title": "Deep PDF Downloader & Saver",
       "summary": "Save any PDF from any website – image pages, flipbooks &amp; online PDF readers",
       "genre": "Productivity",
@@ -367,7 +295,7 @@
       "id": "com.deeplauncher.app",
       "url": "https://play.google.com/store/apps/details?id=com.deeplauncher.app",
       "icon": "https://play-lh.googleusercontent.com/FOteJDZOZe4QCbJwgjHdV8WWp1MnR17o7TjHC79dpmyuXd886W-IEDwIbj9x96GirlsEQ_SRyqmRMWvRy_V4dw",
-      "installs": 346,
+      "installs": 404,
       "title": "Deep Launcher: Light & Fast",
       "summary": "Full customization, smooth speed and a light launcher that saves battery",
       "genre": "Personalization",
@@ -508,74 +436,146 @@
       }
     },
     {
-      "id": "com.machdm.app",
-      "url": "https://play.google.com/store/apps/details?id=com.machdm.app",
-      "icon": "https://play-lh.googleusercontent.com/ouUvMdmNm8ZBaf-JpQti9u9EvWIhX5pXuVXKso5mntUSo6FmRP-Y2fzhUzQC3Q1_M2UFmD_Gz410l-dMvYLr",
-      "installs": 134,
-      "title": "Deep Video Downloader & saver",
-      "summary": "Find and download videos from any website in all resolutions — super fast.",
-      "genre": "Tools",
-      "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y",
+      "id": "com.deepkeyboard.app",
+      "url": "https://play.google.com/store/apps/details?id=com.deepkeyboard.app",
+      "icon": "https://play-lh.googleusercontent.com/jE6bwHwllbcH8Tu3dYLbtTnxwv5rAOiYt85zODt9gGrsrgghWmgCLxogaAu3EXvA6bcgzHht6OZbELBhZt9G",
+      "installs": 11,
+      "title": "Deep Keyboard - Full Features",
+      "summary": "Custom themes, voice typing, text shortcuts, emoji search &amp; Drive backup",
+      "genre": "Personalization",
+      "featureGraphic": "https://play-lh.googleusercontent.com/rW3wlhuH0xUc9zCG3B20yTpXEbNxIrLI5J7EitQdbpQnmnBmLT4b_4o5ptPQY188Upf-m22YwUwSwRGv67315Q",
       "i18n": {
         "en": {
-          "title": "Deep Video Downloader & saver",
-          "summary": "Find and download videos from any website in all resolutions — super fast.",
-          "genre": "Tools",
-          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
+          "title": "Deep Keyboard - Full Features",
+          "summary": "Custom themes, voice typing, text shortcuts, emoji search &amp; Drive backup",
+          "genre": "Personalization",
+          "featureGraphic": "https://play-lh.googleusercontent.com/rW3wlhuH0xUc9zCG3B20yTpXEbNxIrLI5J7EitQdbpQnmnBmLT4b_4o5ptPQY188Upf-m22YwUwSwRGv67315Q"
         },
         "ar": {
-          "title": "Deep Video Downloader & saver",
-          "summary": "ابحث عن مقاطع الفيديو وقم بتنزيلها من أي موقع ويب بجميع الدقة - بسرعة فائقة.",
-          "genre": "الأدوات",
-          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
+          "title": "Deep Keyboard - Full Features",
+          "summary": "سمات مخصصة، كتابة صوتية، اختصارات نصية، بحث عن الرموز التعبيرية، ونسخ احتياطي لمحرك الأقراص",
+          "genre": "تخصيص",
+          "featureGraphic": "https://play-lh.googleusercontent.com/rW3wlhuH0xUc9zCG3B20yTpXEbNxIrLI5J7EitQdbpQnmnBmLT4b_4o5ptPQY188Upf-m22YwUwSwRGv67315Q"
         },
         "es": {
-          "title": "Deep Video Downloader & saver",
-          "summary": "Encuentra y descarga vídeos de cualquier sitio web en todas las resoluciones, ¡súper rápido!",
-          "genre": "Herramientas",
-          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
+          "title": "Deep Keyboard - Full Features",
+          "summary": "Temas personalizados, dictado por voz, accesos directos de texto, búsqueda de emojis y copia de seguridad de Drive.",
+          "genre": "Personalización",
+          "featureGraphic": "https://play-lh.googleusercontent.com/rW3wlhuH0xUc9zCG3B20yTpXEbNxIrLI5J7EitQdbpQnmnBmLT4b_4o5ptPQY188Upf-m22YwUwSwRGv67315Q"
         },
         "pt": {
-          "title": "Deep Video Downloader & saver",
-          "summary": "Encontre e baixe vídeos de qualquer site em todas as resoluções — super-rápido.",
-          "genre": "Ferramentas",
-          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
+          "title": "Deep Keyboard - Full Features",
+          "summary": "Temas personalizados, digitação por voz, atalhos de texto, busca por emojis e backup do Drive.",
+          "genre": "Personalização",
+          "featureGraphic": "https://play-lh.googleusercontent.com/rW3wlhuH0xUc9zCG3B20yTpXEbNxIrLI5J7EitQdbpQnmnBmLT4b_4o5ptPQY188Upf-m22YwUwSwRGv67315Q"
         },
         "fr": {
-          "title": "Deep Video Downloader & saver",
-          "summary": "Trouvez et téléchargez des vidéos depuis n'importe quel site web dans toutes les résolutions — ultra-rapidement.",
-          "genre": "Outils",
-          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
+          "title": "Deep Keyboard - Full Features",
+          "summary": "Thèmes personnalisés, saisie vocale, raccourcis texte, recherche d'émojis et sauvegarde Drive",
+          "genre": "Personnalisation",
+          "featureGraphic": "https://play-lh.googleusercontent.com/rW3wlhuH0xUc9zCG3B20yTpXEbNxIrLI5J7EitQdbpQnmnBmLT4b_4o5ptPQY188Upf-m22YwUwSwRGv67315Q"
         },
         "de": {
-          "title": "Deep Video Downloader & saver",
-          "summary": "Videos von jeder Website in allen Auflösungen finden und herunterladen – superschnell.",
-          "genre": "Tools",
-          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
+          "title": "Deep Keyboard - Full Features",
+          "summary": "Benutzerdefinierte Designs, Spracheingabe, Textkürzel, Emoji-Suche und Drive-Backup",
+          "genre": "Personalisierung",
+          "featureGraphic": "https://play-lh.googleusercontent.com/rW3wlhuH0xUc9zCG3B20yTpXEbNxIrLI5J7EitQdbpQnmnBmLT4b_4o5ptPQY188Upf-m22YwUwSwRGv67315Q"
         },
         "tr": {
-          "title": "Deep Video Downloader & saver",
-          "summary": "Herhangi bir web sitesinden, tüm çözünürlüklerde videoları bulun ve indirin — süper hızlı.",
-          "genre": "Araçlar",
-          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
+          "title": "Deep Keyboard - Full Features",
+          "summary": "Özel temalar, sesli yazma, metin kısayolları, emoji arama ve Drive yedekleme",
+          "genre": "Kişiselleştirme",
+          "featureGraphic": "https://play-lh.googleusercontent.com/rW3wlhuH0xUc9zCG3B20yTpXEbNxIrLI5J7EitQdbpQnmnBmLT4b_4o5ptPQY188Upf-m22YwUwSwRGv67315Q"
         },
         "ru": {
-          "title": "Deep Video Downloader & saver",
-          "summary": "Находите и скачивайте видео с любых сайтов во всех разрешениях — невероятно быстро.",
-          "genre": "Инструменты",
-          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
+          "title": "Deep Keyboard - Full Features",
+          "summary": "Пользовательские темы, голосовой ввод, текстовые сочетания клавиш, поиск эмодзи и резервное копирование в Google Диск.",
+          "genre": "Персонализация",
+          "featureGraphic": "https://play-lh.googleusercontent.com/rW3wlhuH0xUc9zCG3B20yTpXEbNxIrLI5J7EitQdbpQnmnBmLT4b_4o5ptPQY188Upf-m22YwUwSwRGv67315Q"
         },
         "id": {
-          "title": "Deep Video Downloader & saver",
-          "summary": "Temukan dan unduh video dari situs web mana pun dalam semua resolusi — sangat cepat.",
-          "genre": "Alat ",
-          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
+          "title": "Deep Keyboard - Full Features",
+          "summary": "Tema kustom, pengetikan suara, pintasan teks, pencarian emoji &amp; pencadangan Drive",
+          "genre": "Personalisasi",
+          "featureGraphic": "https://play-lh.googleusercontent.com/rW3wlhuH0xUc9zCG3B20yTpXEbNxIrLI5J7EitQdbpQnmnBmLT4b_4o5ptPQY188Upf-m22YwUwSwRGv67315Q"
         },
         "hi": {
-          "title": "Deep Video Downloader & saver",
-          "summary": "किसी भी वेबसाइट से सभी रेज़ोल्यूशन में वीडियो ढूंढें और डाउनलोड करें — बेहद तेज़ गति से।",
-          "genre": "टूल",
-          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
+          "title": "Deep Keyboard - Full Features",
+          "summary": "कस्टम थीम, वॉइस टाइपिंग, टेक्स्ट शॉर्टकट, इमोजी सर्च और ड्राइव बैकअप",
+          "genre": "मनमुताबिक बनाना",
+          "featureGraphic": "https://play-lh.googleusercontent.com/rW3wlhuH0xUc9zCG3B20yTpXEbNxIrLI5J7EitQdbpQnmnBmLT4b_4o5ptPQY188Upf-m22YwUwSwRGv67315Q"
+        }
+      }
+    },
+    {
+      "id": "com.balooters",
+      "url": "https://play.google.com/store/apps/details?id=com.balooters",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbk9-Bp9z0_Ae_7ZIKL7WDpqNk0mGsBKjkiNJq0DqrM1eelZg43_QTEjJ5Z6BsCnHpkDqLHWaEZ4njbUw3z_NpM44zl6g",
+      "installs": 0,
+      "title": "Balooters - Baloot Online",
+      "summary": "Play Baloot online, with friends over Wi-Fi &amp; Bluetooth, or vs the computer",
+      "genre": "Card",
+      "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M",
+      "i18n": {
+        "en": {
+          "title": "Balooters - Baloot Online",
+          "summary": "Play Baloot online, with friends over Wi-Fi &amp; Bluetooth, or vs the computer",
+          "genre": "Card",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M"
+        },
+        "ar": {
+          "title": "Balooters - Baloot Online",
+          "summary": "العب لعبة بالوت عبر الإنترنت، مع الأصدقاء عبر الواي فاي والبلوتوث، أو ضد الكمبيوتر",
+          "genre": "الورق",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M"
+        },
+        "es": {
+          "title": "Balooters - Baloot Online",
+          "summary": "Juega Baloot en línea, con amigos a través de Wi-Fi y Bluetooth, o contra la computadora.",
+          "genre": "Cartas",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M"
+        },
+        "pt": {
+          "title": "Balooters - Baloot Online",
+          "summary": "Jogue Baloot online com amigos via Wi-Fi e Bluetooth, ou contra o computador.",
+          "genre": "Cartas",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M"
+        },
+        "fr": {
+          "title": "Balooters - Baloot Online",
+          "summary": "Jouez à Baloot en ligne, avec vos amis via Wi-Fi et Bluetooth, ou contre l'ordinateur.",
+          "genre": "Cartes",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M"
+        },
+        "de": {
+          "title": "Balooters - Baloot Online",
+          "summary": "Spiele Baloot online, mit Freunden über WLAN und Bluetooth oder gegen den Computer.",
+          "genre": "Karten",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M"
+        },
+        "tr": {
+          "title": "Balooters - Baloot Online",
+          "summary": "Baloot oyununu arkadaşlarınızla Wi-Fi ve Bluetooth üzerinden çevrimiçi oynayın veya bilgisayara karşı oynayın.",
+          "genre": "Kart",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M"
+        },
+        "ru": {
+          "title": "Balooters - Baloot Online",
+          "summary": "Играйте в Baloot онлайн с друзьями по Wi-Fi и Bluetooth или против компьютера.",
+          "genre": "Карточные",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M"
+        },
+        "id": {
+          "title": "Balooters - Baloot Online",
+          "summary": "Mainkan Baloot secara online, bersama teman melalui Wi-Fi &amp; Bluetooth, atau melawan komputer.",
+          "genre": "Kartu",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M"
+        },
+        "hi": {
+          "title": "Balooters - Baloot Online",
+          "summary": "बालूट गेम ऑनलाइन खेलें, दोस्तों के साथ वाई-फाई और ब्लूटूथ के ज़रिए खेलें या कंप्यूटर के खिलाफ खेलें.",
+          "genre": "कार्ड",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M"
         }
       }
     },
@@ -727,7 +727,7 @@
       "id": "com.extranotibar.app",
       "url": "https://play.google.com/store/apps/details?id=com.extranotibar.app",
       "icon": "https://play-lh.googleusercontent.com/QSUU8XFgk_SF5XSxQirhfRJ_-SCShFEzANB1vs6AzkIr7NrgVI5bGdeqwCA31XxulAYV7LOZIAQHWTF-hqG0fA",
-      "installs": 34,
+      "installs": 38,
       "title": "Extra Notification Bar",
       "summary": "All your notifications in a neat bar under the status bar. Tap, read &amp; reply.",
       "genre": "Personalization",
