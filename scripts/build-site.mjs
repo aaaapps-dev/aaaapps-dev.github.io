@@ -13,6 +13,9 @@ const DEV_URL = 'https://play.google.com/store/apps/developer?id=AAAAPPS';
 const cname = existsSync(new URL('CNAME', ROOT)) ? read('CNAME').trim() : '';
 const SITE = cname ? `https://${cname}` : 'https://aaaapps-dev.github.io';
 const YEAR = new Date().getFullYear();
+const IOS_APPS = (DATA.apps || []).filter(a => a.ios);
+// App Store developer page when Apple gives it, otherwise the first iPhone app.
+const IOS_URL = (IOS_APPS.find(a => a.iosDev) || {}).iosDev || (IOS_APPS[0] || {}).ios || '';
 
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const shortName = t => String(t).split(/\s[:\-–|]\s?|:\s/)[0].trim();
@@ -34,8 +37,12 @@ const ICON = {
   mail: `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#14322F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>`,
   copy: `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/></svg>`,
   menu: `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#18252A" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>`,
+  apple: (s, c = '#fff') => `<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="${c}" aria-hidden="true"><path d="M16.37 12.6c-.02-2.2 1.8-3.26 1.88-3.31-1.02-1.5-2.62-1.7-3.19-1.72-1.36-.14-2.65.8-3.34.8-.69 0-1.75-.78-2.88-.76-1.48.02-2.85.86-3.61 2.19-1.54 2.67-.39 6.62 1.1 8.79.73 1.06 1.6 2.25 2.74 2.21 1.1-.04 1.51-.71 2.84-.71 1.33 0 1.7.71 2.86.69 1.18-.02 1.93-1.08 2.65-2.15.84-1.23 1.18-2.42 1.2-2.48-.03-.01-2.3-.88-2.35-3.55zM14.2 6.13c.6-.73 1.01-1.75.9-2.76-.87.04-1.92.58-2.54 1.31-.56.64-1.05 1.68-.92 2.67.97.07 1.96-.49 2.56-1.22z"/></svg>`,
   globe: `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>`
 };
+
+const playBadge = (L, href, sm) => `<a class="play${sm ? ' sm' : ''}" href="${esc(href)}" target="_blank" rel="noopener">${ICON.play(sm ? 18 : 20)}<span><small>${esc(L.getItOn)}</small><b>Google Play</b></span></a>`;
+const iosBadge = (L, href, sm) => `<a class="play${sm ? ' sm' : ''}" href="${esc(href)}" target="_blank" rel="noopener">${ICON.apple(sm ? 18 : 20)}<span><small>${esc(L.downloadOn)}</small><b>App Store</b></span></a>`;
 
 const iconHtml = (app, t) => app.icon
   ? `<img src="${esc(app.icon)}" alt="${esc(shortName(t.title))} icon" width="64" height="64" loading="lazy">`
@@ -75,7 +82,7 @@ nav a:hover{background:var(--ground)}nav a.on{background:var(--accent);color:#ff
 .hero{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;padding:48px 0 88px}
 .hero h1{margin:0;font-size:60px;line-height:1.08;font-weight:800;letter-spacing:-.02em}
 .hero p{margin:22px 0 28px;font-size:19px;line-height:1.6;color:var(--muted);max-width:520px}
-.cta{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.cta{display:flex;gap:12px 14px;align-items:center;flex-wrap:wrap}
 .stat{display:inline-flex;align-items:center;gap:14px;margin-top:28px;padding:14px 22px;background:#fff;border-radius:18px;box-shadow:var(--shadow)}
 .stat b{font-size:34px;font-weight:800;color:var(--accent-dark);line-height:1;font-variant-numeric:tabular-nums}
 .stat span{display:flex;flex-direction:column;font-weight:700;font-size:15px;line-height:1.3}
@@ -102,7 +109,8 @@ section h2{margin:0;font-size:40px;font-weight:800}
 .card h3{margin:4px 0 0;font-size:19px;line-height:1.35}
 .card .genre{font-size:13px;font-weight:700;color:var(--accent-dark)}
 .card p{margin:0;font-size:15px;line-height:1.55;color:var(--muted)}
-.card .foot{margin-top:auto;padding-top:8px}
+.card{position:relative}.card .cover{position:absolute;inset:0;z-index:1;border-radius:inherit}
+.card .foot{margin-top:auto;padding-top:8px;display:flex;gap:8px;flex-wrap:wrap;position:relative;z-index:2}
 .ph{width:100%;height:100%;display:grid;place-items:center;background:linear-gradient(135deg,#DCEFEC,#F4FAF9);color:var(--accent-dark);font-weight:800;font-size:22px;text-align:center;padding:12px}
 .ph.icon{font-size:24px;background:var(--accent);color:#fff}
 .contact{background:var(--accent);color:#fff;padding:72px 0;margin-top:88px}
@@ -157,15 +165,15 @@ function page(code) {
   const jsonld = {
     '@context': 'https://schema.org',
     '@graph': [
-      { '@type': 'Organization', '@id': `${SITE}/#org`, name: 'AAAAPPS', url: `${SITE}/`, email: EMAIL, sameAs: [DEV_URL] },
+      { '@type': 'Organization', '@id': `${SITE}/#org`, name: 'AAAAPPS', url: `${SITE}/`, email: EMAIL, sameAs: IOS_URL ? [DEV_URL, IOS_URL] : [DEV_URL] },
       { '@type': 'WebSite', url, name: 'AAAAPPS', inLanguage: code, publisher: { '@id': `${SITE}/#org` } },
       {
         '@type': 'ItemList', name: L.appsH2,
         itemListElement: apps.map((a, i) => ({
           '@type': 'ListItem', position: i + 1,
           item: {
-            '@type': 'SoftwareApplication', name: texts[i].title, operatingSystem: 'ANDROID',
-            applicationCategory: texts[i].genre || undefined, url: a.url, image: a.icon || undefined,
+            '@type': 'SoftwareApplication', name: texts[i].title, operatingSystem: a.ios ? 'ANDROID, IOS' : 'ANDROID',
+            applicationCategory: texts[i].genre || undefined, url: a.url, sameAs: a.ios || undefined, image: a.icon || undefined,
             description: texts[i].summary || undefined, publisher: { '@id': `${SITE}/#org` },
             offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }
           }
@@ -179,14 +187,14 @@ function page(code) {
 
   const cards = apps.map((a, i) => {
     const t = texts[i];
-    return `<a class="card" href="${esc(a.url)}" target="_blank" rel="noopener">
+    return `<div class="card"><a class="cover" href="${esc(a.url)}" target="_blank" rel="noopener" aria-label="${esc(t.title)}"></a>
 <div class="banner">${bannerHtml(t)}</div>
 <div class="body">
 <div class="ic">${iconHtml(a, t)}</div>
 <div><h3>${esc(t.title)}</h3>${t.genre ? `<span class="genre">${esc(t.genre)}</span>` : ''}</div>
 ${t.summary ? `<p>${esc(t.summary)}</p>` : ''}
-<div class="foot"><span class="play sm">${ICON.play(18)}<span><small>${esc(L.getItOn)}</small><b>Google Play</b></span></span></div>
-</div></a>`;
+<div class="foot">${playBadge(L, a.url, true)}${a.ios ? iosBadge(L, a.ios, true) : ''}</div>
+</div></div>`;
   }).join('\n');
 
   const heroIcons = apps.map((a, i) =>
@@ -236,6 +244,7 @@ ${texts[0] && texts[0].featureGraphic ? `<meta property="og:image" content="${es
 <a href="#apps" class="on">${esc(L.navApps)}</a>
 <a href="#contact">${esc(L.navContact)}</a>
 <a href="${DEV_URL}" target="_blank" rel="noopener">Google Play</a>
+${IOS_URL ? `<a href="${esc(IOS_URL)}" target="_blank" rel="noopener">App Store</a>` : ''}
 </nav>
 <details class="lang"><summary aria-label="${esc(L.language)}">${ICON.globe}${code}</summary><ul>${langMenu}</ul></details>
 <button class="menu-btn" id="menuBtn" type="button" aria-label="${esc(L.menu)}" aria-expanded="false" aria-controls="nav">${ICON.menu}</button>
@@ -248,7 +257,7 @@ ${texts[0] && texts[0].featureGraphic ? `<meta property="og:image" content="${es
 <h1>${esc(L.h1)}</h1>
 <p>${esc(L.hero)}</p>
 <div class="cta">
-<a class="play" href="${DEV_URL}" target="_blank" rel="noopener">${ICON.play(20)}<span><small>${esc(L.getItOn)}</small><b>Google Play</b></span></a>
+${playBadge(L, DEV_URL)}${IOS_URL ? iosBadge(L, IOS_URL) : ''}
 <a class="link" href="#apps">${esc(L.seeAll)}</a>
 </div>
 ${statHtml}

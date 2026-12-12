@@ -22,7 +22,8 @@
     "language": "Language",
     "downloads": "downloads",
     "across": "across {n} apps",
-    "tagline": "New ideas every day.|Professionally built Android apps."
+    "tagline": "New ideas every day.|Professionally built Android apps.",
+    "downloadOn": "Download on the"
   },
   "ar": {
     "name": "العربية",
@@ -47,7 +48,8 @@
     "language": "اللغة",
     "downloads": "تنزيل",
     "across": "عبر {n} تطبيقات",
-    "tagline": "أفكار جديدة كل يوم.|تطبيقات أندرويد بجودة احترافية."
+    "tagline": "أفكار جديدة كل يوم.|تطبيقات أندرويد بجودة احترافية.",
+    "downloadOn": "حمّله من"
   },
   "es": {
     "name": "Español",
@@ -72,7 +74,8 @@
     "language": "Idioma",
     "downloads": "descargas",
     "across": "en {n} apps",
-    "tagline": "Nuevas ideas cada día.|Apps Android hechas con calidad profesional."
+    "tagline": "Nuevas ideas cada día.|Apps Android hechas con calidad profesional.",
+    "downloadOn": "Descárgalo en el"
   },
   "pt": {
     "name": "Português",
@@ -97,7 +100,8 @@
     "language": "Idioma",
     "downloads": "downloads",
     "across": "em {n} apps",
-    "tagline": "Novas ideias todos os dias.|Apps Android feitos com qualidade profissional."
+    "tagline": "Novas ideias todos os dias.|Apps Android feitos com qualidade profissional.",
+    "downloadOn": "Baixar na"
   },
   "fr": {
     "name": "Français",
@@ -122,7 +126,8 @@
     "language": "Langue",
     "downloads": "téléchargements",
     "across": "sur {n} applis",
-    "tagline": "De nouvelles idées chaque jour.|Des applis Android conçues avec professionnalisme."
+    "tagline": "De nouvelles idées chaque jour.|Des applis Android conçues avec professionnalisme.",
+    "downloadOn": "Télécharger dans l’"
   },
   "de": {
     "name": "Deutsch",
@@ -147,7 +152,8 @@
     "language": "Sprache",
     "downloads": "Downloads",
     "across": "über {n} Apps",
-    "tagline": "Jeden Tag neue Ideen.|Professionell entwickelte Android-Apps."
+    "tagline": "Jeden Tag neue Ideen.|Professionell entwickelte Android-Apps.",
+    "downloadOn": "Laden im"
   },
   "tr": {
     "name": "Türkçe",
@@ -172,7 +178,8 @@
     "language": "Dil",
     "downloads": "indirme",
     "across": "{n} uygulamada",
-    "tagline": "Her gün yeni fikirler.|Profesyonelce geliştirilmiş Android uygulamaları."
+    "tagline": "Her gün yeni fikirler.|Profesyonelce geliştirilmiş Android uygulamaları.",
+    "downloadOn": "Hemen indirin"
   },
   "ru": {
     "name": "Русский",
@@ -197,7 +204,8 @@
     "language": "Язык",
     "downloads": "загрузок",
     "across": "в {n} приложениях",
-    "tagline": "Новые идеи каждый день.|Профессионально созданные Android-приложения."
+    "tagline": "Новые идеи каждый день.|Профессионально созданные Android-приложения.",
+    "downloadOn": "Загрузите в"
   },
   "id": {
     "name": "Bahasa Indonesia",
@@ -222,7 +230,8 @@
     "language": "Bahasa",
     "downloads": "unduhan",
     "across": "dari {n} aplikasi",
-    "tagline": "Ide baru setiap hari.|Aplikasi Android yang dibuat secara profesional."
+    "tagline": "Ide baru setiap hari.|Aplikasi Android yang dibuat secara profesional.",
+    "downloadOn": "Unduh di"
   },
   "hi": {
     "name": "हिन्दी",
@@ -247,6 +256,7 @@
     "language": "भाषा",
     "downloads": "डाउनलोड",
     "across": "{n} ऐप्स में",
-    "tagline": "हर दिन नए आइडिया।|पेशेवर तरीके से बने Android ऐप्स।"
+    "tagline": "हर दिन नए आइडिया।|पेशेवर तरीके से बने Android ऐप्स।",
+    "downloadOn": "डाउनलोड करें"
   }
 }

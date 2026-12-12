@@ -8,6 +8,26 @@ const DEV_ID = 'AAAAPPS';
 const FILE = new URL('../apps.json', import.meta.url);
 const LANGS = JSON.parse(readFileSync(new URL('./i18n.json', import.meta.url), 'utf8'));
 const sleep = ms => new Promise(r => setTimeout(r, ms));
+// Manual App Store links (bundle ID -> link) for apps whose iPhone bundle ID differs from the Android one.
+const IOS_FILE = new URL('./appstore.json', import.meta.url);
+const IOS_MANUAL = existsSync(IOS_FILE) ? JSON.parse(readFileSync(IOS_FILE, 'utf8')) : {};
+
+// Looks the app up on the App Store by bundle ID (same as the Android package name).
+// Returns { url, devUrl } when the iPhone app is live, null when it isn't, undefined when Apple can't be reached.
+async function appStore(appId) {
+  let reached = false;
+  for (const country of ['us', 'sa']) {
+    try {
+      const r = await fetch(`https://itunes.apple.com/lookup?bundleId=${encodeURIComponent(appId)}&country=${country}`);
+      if (!r.ok) continue;
+      reached = true;
+      const j = await r.json();
+      const a = j.results && j.results[0];
+      if (a && a.trackId) return { url: `https://apps.apple.com/app/id${a.trackId}`, devUrl: a.artistId ? `https://apps.apple.com/developer/id${a.artistId}` : '' };
+    } catch (e) { /* try next country */ }
+  }
+  return reached ? null : undefined;
+}
 
 const old = existsSync(FILE) ? JSON.parse(readFileSync(FILE, 'utf8')) : { apps: [] };
 const oldById = Object.fromEntries((old.apps || []).map(a => [a.id, a]));
@@ -55,14 +75,18 @@ async function main() {
       if (code === 'en' && d && d.icon) icon = d.icon;
       if (code === 'en' && d) installs = d.maxInstalls || d.minInstalls || installs;
     }
+    let ios = await appStore(item.appId);
+    if (ios === undefined) ios = prev.ios ? { url: prev.ios, devUrl: prev.iosDev || '' } : null; // Apple unreachable: keep last known
+    if (!ios && IOS_MANUAL[item.appId]) ios = { url: IOS_MANUAL[item.appId], devUrl: '' };
     const en = i18n.en;
     apps.push({
       id: item.appId, url, icon, installs,
+      ios: ios ? ios.url : '', iosDev: ios ? ios.devUrl : '',
       // English fields kept at top level for compatibility
       title: en.title, summary: en.summary, genre: en.genre, featureGraphic: en.featureGraphic,
       i18n
     });
-    console.log(`✓ ${item.appId}`);
+    console.log(`✓ ${item.appId}${ios ? '  + App Store' : ''}`);
   }
 
   if (JSON.stringify(apps) === JSON.stringify(old.apps)) {
