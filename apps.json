@@ -1,7 +1,7 @@
 {
   "developer": "AAAAPPS",
   "developerUrl": "https://play.google.com/store/apps/developer?id=AAAAPPS",
-  "updated": "2026-12-13T00:17:21.365Z",
+  "updated": "2026-12-13T10:51:20.181Z",
   "apps": [
     {
       "id": "com.deepplan.app",
@@ -81,7 +81,7 @@
       "id": "com.telegroupadmin.app",
       "url": "https://play.google.com/store/apps/details?id=com.telegroupadmin.app",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZb_UneVDhv1u6haV_MHN-Gwtm_m0TESa0N7UvaU7tFxb3tAndgcb8D60_ztzIufscRE16-bsqyxVti57BPm8p8nDz7PGWl",
-      "installs": 8,
+      "installs": 10,
       "ios": "",
       "iosDev": "",
       "title": "TeleGroup Admin: Group Manager",
@@ -226,10 +226,84 @@
       }
     },
     {
+      "id": "com.balooters",
+      "url": "https://play.google.com/store/apps/details?id=com.balooters",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbk9-Bp9z0_Ae_7ZIKL7WDpqNk0mGsBKjkiNJq0DqrM1eelZg43_QTEjJ5Z6BsCnHpkDqLHWaEZ4njbUw3z_NpM44zl6g",
+      "installs": 0,
+      "ios": "",
+      "iosDev": "",
+      "title": "Balooters - Baloot Online",
+      "summary": "Play Baloot online, with friends over Wi-Fi &amp; Bluetooth, or vs the computer",
+      "genre": "Card",
+      "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M",
+      "i18n": {
+        "en": {
+          "title": "Balooters - Baloot Online",
+          "summary": "Play Baloot online, with friends over Wi-Fi &amp; Bluetooth, or vs the computer",
+          "genre": "Card",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M"
+        },
+        "ar": {
+          "title": "Balooters - Baloot Online",
+          "summary": "العب لعبة بالوت عبر الإنترنت، مع الأصدقاء عبر الواي فاي والبلوتوث، أو ضد الكمبيوتر",
+          "genre": "الورق",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M"
+        },
+        "es": {
+          "title": "Balooters - Baloot Online",
+          "summary": "Juega Baloot en línea, con amigos a través de Wi-Fi y Bluetooth, o contra la computadora.",
+          "genre": "Cartas",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M"
+        },
+        "pt": {
+          "title": "Balooters - Baloot Online",
+          "summary": "Jogue Baloot online com amigos via Wi-Fi e Bluetooth, ou contra o computador.",
+          "genre": "Cartas",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M"
+        },
+        "fr": {
+          "title": "Balooters - Baloot Online",
+          "summary": "Jouez à Baloot en ligne, avec vos amis via Wi-Fi et Bluetooth, ou contre l'ordinateur.",
+          "genre": "Cartes",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M"
+        },
+        "de": {
+          "title": "Balooters - Baloot Online",
+          "summary": "Spiele Baloot online, mit Freunden über WLAN und Bluetooth oder gegen den Computer.",
+          "genre": "Karten",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M"
+        },
+        "tr": {
+          "title": "Balooters - Baloot Online",
+          "summary": "Baloot oyununu arkadaşlarınızla Wi-Fi ve Bluetooth üzerinden çevrimiçi oynayın veya bilgisayara karşı oynayın.",
+          "genre": "Kart",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M"
+        },
+        "ru": {
+          "title": "Balooters - Baloot Online",
+          "summary": "Играйте в Baloot онлайн с друзьями по Wi-Fi и Bluetooth или против компьютера.",
+          "genre": "Карточные",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M"
+        },
+        "id": {
+          "title": "Balooters - Baloot Online",
+          "summary": "Mainkan Baloot secara online, bersama teman melalui Wi-Fi &amp; Bluetooth, atau melawan komputer.",
+          "genre": "Kartu",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M"
+        },
+        "hi": {
+          "title": "Balooters - Baloot Online",
+          "summary": "बालूट गेम ऑनलाइन खेलें, दोस्तों के साथ वाई-फाई और ब्लूटूथ के ज़रिए खेलें या कंप्यूटर के खिलाफ खेलें.",
+          "genre": "कार्ड",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M"
+        }
+      }
+    },
+    {
       "id": "com.deeppdfdownloader.app",
       "url": "https://play.google.com/store/apps/details?id=com.deeppdfdownloader.app",
       "icon": "https://play-lh.googleusercontent.com/FiHF9rWkWLgR5mPfli8-CUGIqi8xBOj46H0Y_x05yBMughJANhSvYBMsziDLc2jUSymBHlxvRULc51c-hmibrg",
-      "installs": 9,
+      "installs": 10,
       "ios": "",
       "iosDev": "",
       "title": "Deep PDF Downloader & Saver",
@@ -448,80 +522,6 @@
       }
     },
     {
-      "id": "com.deepkeyboard.app",
-      "url": "https://play.google.com/store/apps/details?id=com.deepkeyboard.app",
-      "icon": "https://play-lh.googleusercontent.com/jE6bwHwllbcH8Tu3dYLbtTnxwv5rAOiYt85zODt9gGrsrgghWmgCLxogaAu3EXvA6bcgzHht6OZbELBhZt9G",
-      "installs": 13,
-      "ios": "",
-      "iosDev": "",
-      "title": "Deep Keyboard - Full Features",
-      "summary": "Custom themes, voice typing, text shortcuts, emoji search &amp; Drive backup",
-      "genre": "Personalization",
-      "featureGraphic": "https://play-lh.googleusercontent.com/rW3wlhuH0xUc9zCG3B20yTpXEbNxIrLI5J7EitQdbpQnmnBmLT4b_4o5ptPQY188Upf-m22YwUwSwRGv67315Q",
-      "i18n": {
-        "en": {
-          "title": "Deep Keyboard - Full Features",
-          "summary": "Custom themes, voice typing, text shortcuts, emoji search &amp; Drive backup",
-          "genre": "Personalization",
-          "featureGraphic": "https://play-lh.googleusercontent.com/rW3wlhuH0xUc9zCG3B20yTpXEbNxIrLI5J7EitQdbpQnmnBmLT4b_4o5ptPQY188Upf-m22YwUwSwRGv67315Q"
-        },
-        "ar": {
-          "title": "Deep Keyboard - Full Features",
-          "summary": "سمات مخصصة، كتابة صوتية، اختصارات نصية، بحث عن الرموز التعبيرية، ونسخ احتياطي لمحرك الأقراص",
-          "genre": "تخصيص",
-          "featureGraphic": "https://play-lh.googleusercontent.com/rW3wlhuH0xUc9zCG3B20yTpXEbNxIrLI5J7EitQdbpQnmnBmLT4b_4o5ptPQY188Upf-m22YwUwSwRGv67315Q"
-        },
-        "es": {
-          "title": "Deep Keyboard - Full Features",
-          "summary": "Temas personalizados, dictado por voz, accesos directos de texto, búsqueda de emojis y copia de seguridad de Drive.",
-          "genre": "Personalización",
-          "featureGraphic": "https://play-lh.googleusercontent.com/rW3wlhuH0xUc9zCG3B20yTpXEbNxIrLI5J7EitQdbpQnmnBmLT4b_4o5ptPQY188Upf-m22YwUwSwRGv67315Q"
-        },
-        "pt": {
-          "title": "Deep Keyboard - Full Features",
-          "summary": "Temas personalizados, digitação por voz, atalhos de texto, busca por emojis e backup do Drive.",
-          "genre": "Personalização",
-          "featureGraphic": "https://play-lh.googleusercontent.com/rW3wlhuH0xUc9zCG3B20yTpXEbNxIrLI5J7EitQdbpQnmnBmLT4b_4o5ptPQY188Upf-m22YwUwSwRGv67315Q"
-        },
-        "fr": {
-          "title": "Deep Keyboard - Full Features",
-          "summary": "Thèmes personnalisés, saisie vocale, raccourcis texte, recherche d'émojis et sauvegarde Drive",
-          "genre": "Personnalisation",
-          "featureGraphic": "https://play-lh.googleusercontent.com/rW3wlhuH0xUc9zCG3B20yTpXEbNxIrLI5J7EitQdbpQnmnBmLT4b_4o5ptPQY188Upf-m22YwUwSwRGv67315Q"
-        },
-        "de": {
-          "title": "Deep Keyboard - Full Features",
-          "summary": "Benutzerdefinierte Designs, Spracheingabe, Textkürzel, Emoji-Suche und Drive-Backup",
-          "genre": "Personalisierung",
-          "featureGraphic": "https://play-lh.googleusercontent.com/rW3wlhuH0xUc9zCG3B20yTpXEbNxIrLI5J7EitQdbpQnmnBmLT4b_4o5ptPQY188Upf-m22YwUwSwRGv67315Q"
-        },
-        "tr": {
-          "title": "Deep Keyboard - Full Features",
-          "summary": "Özel temalar, sesli yazma, metin kısayolları, emoji arama ve Drive yedekleme",
-          "genre": "Kişiselleştirme",
-          "featureGraphic": "https://play-lh.googleusercontent.com/rW3wlhuH0xUc9zCG3B20yTpXEbNxIrLI5J7EitQdbpQnmnBmLT4b_4o5ptPQY188Upf-m22YwUwSwRGv67315Q"
-        },
-        "ru": {
-          "title": "Deep Keyboard - Full Features",
-          "summary": "Пользовательские темы, голосовой ввод, текстовые сочетания клавиш, поиск эмодзи и резервное копирование в Google Диск.",
-          "genre": "Персонализация",
-          "featureGraphic": "https://play-lh.googleusercontent.com/rW3wlhuH0xUc9zCG3B20yTpXEbNxIrLI5J7EitQdbpQnmnBmLT4b_4o5ptPQY188Upf-m22YwUwSwRGv67315Q"
-        },
-        "id": {
-          "title": "Deep Keyboard - Full Features",
-          "summary": "Tema kustom, pengetikan suara, pintasan teks, pencarian emoji &amp; pencadangan Drive",
-          "genre": "Personalisasi",
-          "featureGraphic": "https://play-lh.googleusercontent.com/rW3wlhuH0xUc9zCG3B20yTpXEbNxIrLI5J7EitQdbpQnmnBmLT4b_4o5ptPQY188Upf-m22YwUwSwRGv67315Q"
-        },
-        "hi": {
-          "title": "Deep Keyboard - Full Features",
-          "summary": "कस्टम थीम, वॉइस टाइपिंग, टेक्स्ट शॉर्टकट, इमोजी सर्च और ड्राइव बैकअप",
-          "genre": "मनमुताबिक बनाना",
-          "featureGraphic": "https://play-lh.googleusercontent.com/rW3wlhuH0xUc9zCG3B20yTpXEbNxIrLI5J7EitQdbpQnmnBmLT4b_4o5ptPQY188Upf-m22YwUwSwRGv67315Q"
-        }
-      }
-    },
-    {
       "id": "com.deepiptv.app",
       "url": "https://play.google.com/store/apps/details?id=com.deepiptv.app",
       "icon": "https://play-lh.googleusercontent.com/zGUaOoCd9lDLSxgKqjNoe3tHAhhOZeLXL8yRXO-DRPY97JV-cl3fqTR5aLH-DF-kp2pBmFAL-f4ETa6rb8RivTc",
@@ -596,76 +596,76 @@
       }
     },
     {
-      "id": "com.balooters",
-      "url": "https://play.google.com/store/apps/details?id=com.balooters",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbk9-Bp9z0_Ae_7ZIKL7WDpqNk0mGsBKjkiNJq0DqrM1eelZg43_QTEjJ5Z6BsCnHpkDqLHWaEZ4njbUw3z_NpM44zl6g",
-      "installs": 0,
+      "id": "com.deepkeyboard.app",
+      "url": "https://play.google.com/store/apps/details?id=com.deepkeyboard.app",
+      "icon": "https://play-lh.googleusercontent.com/jE6bwHwllbcH8Tu3dYLbtTnxwv5rAOiYt85zODt9gGrsrgghWmgCLxogaAu3EXvA6bcgzHht6OZbELBhZt9G",
+      "installs": 13,
       "ios": "",
       "iosDev": "",
-      "title": "Balooters - Baloot Online",
-      "summary": "Play Baloot online, with friends over Wi-Fi &amp; Bluetooth, or vs the computer",
-      "genre": "Card",
-      "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M",
+      "title": "Deep Keyboard - Full Features",
+      "summary": "Custom themes, voice typing, text shortcuts, emoji search &amp; Drive backup",
+      "genre": "Personalization",
+      "featureGraphic": "https://play-lh.googleusercontent.com/rW3wlhuH0xUc9zCG3B20yTpXEbNxIrLI5J7EitQdbpQnmnBmLT4b_4o5ptPQY188Upf-m22YwUwSwRGv67315Q",
       "i18n": {
         "en": {
-          "title": "Balooters - Baloot Online",
-          "summary": "Play Baloot online, with friends over Wi-Fi &amp; Bluetooth, or vs the computer",
-          "genre": "Card",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M"
+          "title": "Deep Keyboard - Full Features",
+          "summary": "Custom themes, voice typing, text shortcuts, emoji search &amp; Drive backup",
+          "genre": "Personalization",
+          "featureGraphic": "https://play-lh.googleusercontent.com/rW3wlhuH0xUc9zCG3B20yTpXEbNxIrLI5J7EitQdbpQnmnBmLT4b_4o5ptPQY188Upf-m22YwUwSwRGv67315Q"
         },
         "ar": {
-          "title": "Balooters - Baloot Online",
-          "summary": "العب لعبة بالوت عبر الإنترنت، مع الأصدقاء عبر الواي فاي والبلوتوث، أو ضد الكمبيوتر",
-          "genre": "الورق",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M"
+          "title": "Deep Keyboard - Full Features",
+          "summary": "سمات مخصصة، كتابة صوتية، اختصارات نصية، بحث عن الرموز التعبيرية، ونسخ احتياطي لمحرك الأقراص",
+          "genre": "تخصيص",
+          "featureGraphic": "https://play-lh.googleusercontent.com/rW3wlhuH0xUc9zCG3B20yTpXEbNxIrLI5J7EitQdbpQnmnBmLT4b_4o5ptPQY188Upf-m22YwUwSwRGv67315Q"
         },
         "es": {
-          "title": "Balooters - Baloot Online",
-          "summary": "Juega Baloot en línea, con amigos a través de Wi-Fi y Bluetooth, o contra la computadora.",
-          "genre": "Cartas",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M"
+          "title": "Deep Keyboard - Full Features",
+          "summary": "Temas personalizados, dictado por voz, accesos directos de texto, búsqueda de emojis y copia de seguridad de Drive.",
+          "genre": "Personalización",
+          "featureGraphic": "https://play-lh.googleusercontent.com/rW3wlhuH0xUc9zCG3B20yTpXEbNxIrLI5J7EitQdbpQnmnBmLT4b_4o5ptPQY188Upf-m22YwUwSwRGv67315Q"
         },
         "pt": {
-          "title": "Balooters - Baloot Online",
-          "summary": "Jogue Baloot online com amigos via Wi-Fi e Bluetooth, ou contra o computador.",
-          "genre": "Cartas",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M"
+          "title": "Deep Keyboard - Full Features",
+          "summary": "Temas personalizados, digitação por voz, atalhos de texto, busca por emojis e backup do Drive.",
+          "genre": "Personalização",
+          "featureGraphic": "https://play-lh.googleusercontent.com/rW3wlhuH0xUc9zCG3B20yTpXEbNxIrLI5J7EitQdbpQnmnBmLT4b_4o5ptPQY188Upf-m22YwUwSwRGv67315Q"
         },
         "fr": {
-          "title": "Balooters - Baloot Online",
-          "summary": "Jouez à Baloot en ligne, avec vos amis via Wi-Fi et Bluetooth, ou contre l'ordinateur.",
-          "genre": "Cartes",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M"
+          "title": "Deep Keyboard - Full Features",
+          "summary": "Thèmes personnalisés, saisie vocale, raccourcis texte, recherche d'émojis et sauvegarde Drive",
+          "genre": "Personnalisation",
+          "featureGraphic": "https://play-lh.googleusercontent.com/rW3wlhuH0xUc9zCG3B20yTpXEbNxIrLI5J7EitQdbpQnmnBmLT4b_4o5ptPQY188Upf-m22YwUwSwRGv67315Q"
         },
         "de": {
-          "title": "Balooters - Baloot Online",
-          "summary": "Spiele Baloot online, mit Freunden über WLAN und Bluetooth oder gegen den Computer.",
-          "genre": "Karten",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M"
+          "title": "Deep Keyboard - Full Features",
+          "summary": "Benutzerdefinierte Designs, Spracheingabe, Textkürzel, Emoji-Suche und Drive-Backup",
+          "genre": "Personalisierung",
+          "featureGraphic": "https://play-lh.googleusercontent.com/rW3wlhuH0xUc9zCG3B20yTpXEbNxIrLI5J7EitQdbpQnmnBmLT4b_4o5ptPQY188Upf-m22YwUwSwRGv67315Q"
         },
         "tr": {
-          "title": "Balooters - Baloot Online",
-          "summary": "Baloot oyununu arkadaşlarınızla Wi-Fi ve Bluetooth üzerinden çevrimiçi oynayın veya bilgisayara karşı oynayın.",
-          "genre": "Kart",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M"
+          "title": "Deep Keyboard - Full Features",
+          "summary": "Özel temalar, sesli yazma, metin kısayolları, emoji arama ve Drive yedekleme",
+          "genre": "Kişiselleştirme",
+          "featureGraphic": "https://play-lh.googleusercontent.com/rW3wlhuH0xUc9zCG3B20yTpXEbNxIrLI5J7EitQdbpQnmnBmLT4b_4o5ptPQY188Upf-m22YwUwSwRGv67315Q"
         },
         "ru": {
-          "title": "Balooters - Baloot Online",
-          "summary": "Играйте в Baloot онлайн с друзьями по Wi-Fi и Bluetooth или против компьютера.",
-          "genre": "Карточные",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M"
+          "title": "Deep Keyboard - Full Features",
+          "summary": "Пользовательские темы, голосовой ввод, текстовые сочетания клавиш, поиск эмодзи и резервное копирование в Google Диск.",
+          "genre": "Персонализация",
+          "featureGraphic": "https://play-lh.googleusercontent.com/rW3wlhuH0xUc9zCG3B20yTpXEbNxIrLI5J7EitQdbpQnmnBmLT4b_4o5ptPQY188Upf-m22YwUwSwRGv67315Q"
         },
         "id": {
-          "title": "Balooters - Baloot Online",
-          "summary": "Mainkan Baloot secara online, bersama teman melalui Wi-Fi &amp; Bluetooth, atau melawan komputer.",
-          "genre": "Kartu",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M"
+          "title": "Deep Keyboard - Full Features",
+          "summary": "Tema kustom, pengetikan suara, pintasan teks, pencarian emoji &amp; pencadangan Drive",
+          "genre": "Personalisasi",
+          "featureGraphic": "https://play-lh.googleusercontent.com/rW3wlhuH0xUc9zCG3B20yTpXEbNxIrLI5J7EitQdbpQnmnBmLT4b_4o5ptPQY188Upf-m22YwUwSwRGv67315Q"
         },
         "hi": {
-          "title": "Balooters - Baloot Online",
-          "summary": "बालूट गेम ऑनलाइन खेलें, दोस्तों के साथ वाई-फाई और ब्लूटूथ के ज़रिए खेलें या कंप्यूटर के खिलाफ खेलें.",
-          "genre": "कार्ड",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M"
+          "title": "Deep Keyboard - Full Features",
+          "summary": "कस्टम थीम, वॉइस टाइपिंग, टेक्स्ट शॉर्टकट, इमोजी सर्च और ड्राइव बैकअप",
+          "genre": "मनमुताबिक बनाना",
+          "featureGraphic": "https://play-lh.googleusercontent.com/rW3wlhuH0xUc9zCG3B20yTpXEbNxIrLI5J7EitQdbpQnmnBmLT4b_4o5ptPQY188Upf-m22YwUwSwRGv67315Q"
         }
       }
     },
@@ -673,7 +673,7 @@
       "id": "com.deepcrosshair.app",
       "url": "https://play.google.com/store/apps/details?id=com.deepcrosshair.app",
       "icon": "https://play-lh.googleusercontent.com/L4fFyyB1EBCylqkPvqkxzQelIeFELqfQbgdDRQKwenSd_YTKluZ_3WPD0iC-Eue3w3NZP4cQTsB_-KsS1FRgaA",
-      "installs": 488,
+      "installs": 509,
       "ios": "",
       "iosDev": "",
       "title": "Deep Crosshair: Aim Overlay",
