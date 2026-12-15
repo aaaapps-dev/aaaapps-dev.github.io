@@ -1,7 +1,7 @@
 {
   "developer": "AAAAPPS",
   "developerUrl": "https://play.google.com/store/apps/developer?id=AAAAPPS",
-  "updated": "2026-12-14T19:07:49.572Z",
+  "updated": "2026-12-15T13:41:37.466Z",
   "apps": [
     {
       "id": "com.deepplan.app",
@@ -226,80 +226,6 @@
       }
     },
     {
-      "id": "com.deeppdfdownloader.app",
-      "url": "https://play.google.com/store/apps/details?id=com.deeppdfdownloader.app",
-      "icon": "https://play-lh.googleusercontent.com/FiHF9rWkWLgR5mPfli8-CUGIqi8xBOj46H0Y_x05yBMughJANhSvYBMsziDLc2jUSymBHlxvRULc51c-hmibrg",
-      "installs": 10,
-      "ios": "",
-      "iosDev": "",
-      "title": "Deep PDF Downloader & Saver",
-      "summary": "Save any PDF from any website – image pages, flipbooks &amp; online PDF readers",
-      "genre": "Productivity",
-      "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA",
-      "i18n": {
-        "en": {
-          "title": "Deep PDF Downloader & Saver",
-          "summary": "Save any PDF from any website – image pages, flipbooks &amp; online PDF readers",
-          "genre": "Productivity",
-          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
-        },
-        "ar": {
-          "title": "Deep PDF Downloader & Saver",
-          "summary": "احفظ أي ملف PDF من أي موقع ويب – صفحات الصور، والكتب التفاعلية، وقارئات ملفات PDF عبر الإنترنت",
-          "genre": "الإنتاجية",
-          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
-        },
-        "es": {
-          "title": "Deep PDF Downloader & Saver",
-          "summary": "Guarda cualquier PDF de cualquier sitio web: páginas de imágenes, libros interactivos y lectores de PDF en línea.",
-          "genre": "Productividad",
-          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
-        },
-        "pt": {
-          "title": "Deep PDF Downloader & Saver",
-          "summary": "Salve qualquer PDF de qualquer site – páginas de imagens, flipbooks e leitores de PDF online.",
-          "genre": "Produtividade",
-          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
-        },
-        "fr": {
-          "title": "Deep PDF Downloader & Saver",
-          "summary": "Enregistrez n'importe quel PDF depuis n'importe quel site web – pages d'images, flipbooks et lecteurs PDF en ligne",
-          "genre": "Productivité",
-          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
-        },
-        "de": {
-          "title": "Deep PDF Downloader & Saver",
-          "summary": "Speichern Sie beliebige PDFs von beliebigen Websites – Bildseiten, Blätterbücher und Online-PDF-Reader.",
-          "genre": "Effizienz",
-          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
-        },
-        "tr": {
-          "title": "Deep PDF Downloader & Saver",
-          "summary": "Herhangi bir web sitesinden herhangi bir PDF dosyasını kaydedin – resim sayfaları, dijital kitapçıklar ve çevrimiçi PDF okuyucuları",
-          "genre": "Verimlilik",
-          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
-        },
-        "ru": {
-          "title": "Deep PDF Downloader & Saver",
-          "summary": "Сохраняйте любые PDF-файлы с любых веб-сайтов — страницы с изображениями, электронные книги и онлайн-программы для чтения PDF.",
-          "genre": "Работа",
-          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
-        },
-        "id": {
-          "title": "Deep PDF Downloader & Saver",
-          "summary": "Simpan PDF apa pun dari situs web mana pun – halaman gambar, buku digital, dan pembaca PDF online.",
-          "genre": "Produktivitas",
-          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
-        },
-        "hi": {
-          "title": "Deep PDF Downloader & Saver",
-          "summary": "किसी भी वेबसाइट से कोई भी पीडीएफ फाइल सेव करें – इमेज पेज, फ्लिपबुक और ऑनलाइन पीडीएफ रीडर।",
-          "genre": "प्रॉडक्टिविटी",
-          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
-        }
-      }
-    },
-    {
       "id": "com.balooters",
       "url": "https://play.google.com/store/apps/details?id=com.balooters",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbk9-Bp9z0_Ae_7ZIKL7WDpqNk0mGsBKjkiNJq0DqrM1eelZg43_QTEjJ5Z6BsCnHpkDqLHWaEZ4njbUw3z_NpM44zl6g",
@@ -448,6 +374,80 @@
       }
     },
     {
+      "id": "com.deeppdfdownloader.app",
+      "url": "https://play.google.com/store/apps/details?id=com.deeppdfdownloader.app",
+      "icon": "https://play-lh.googleusercontent.com/FiHF9rWkWLgR5mPfli8-CUGIqi8xBOj46H0Y_x05yBMughJANhSvYBMsziDLc2jUSymBHlxvRULc51c-hmibrg",
+      "installs": 10,
+      "ios": "",
+      "iosDev": "",
+      "title": "Deep PDF Downloader & Saver",
+      "summary": "Save any PDF from any website – image pages, flipbooks &amp; online PDF readers",
+      "genre": "Productivity",
+      "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA",
+      "i18n": {
+        "en": {
+          "title": "Deep PDF Downloader & Saver",
+          "summary": "Save any PDF from any website – image pages, flipbooks &amp; online PDF readers",
+          "genre": "Productivity",
+          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
+        },
+        "ar": {
+          "title": "Deep PDF Downloader & Saver",
+          "summary": "احفظ أي ملف PDF من أي موقع ويب – صفحات الصور، والكتب التفاعلية، وقارئات ملفات PDF عبر الإنترنت",
+          "genre": "الإنتاجية",
+          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
+        },
+        "es": {
+          "title": "Deep PDF Downloader & Saver",
+          "summary": "Guarda cualquier PDF de cualquier sitio web: páginas de imágenes, libros interactivos y lectores de PDF en línea.",
+          "genre": "Productividad",
+          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
+        },
+        "pt": {
+          "title": "Deep PDF Downloader & Saver",
+          "summary": "Salve qualquer PDF de qualquer site – páginas de imagens, flipbooks e leitores de PDF online.",
+          "genre": "Produtividade",
+          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
+        },
+        "fr": {
+          "title": "Deep PDF Downloader & Saver",
+          "summary": "Enregistrez n'importe quel PDF depuis n'importe quel site web – pages d'images, flipbooks et lecteurs PDF en ligne",
+          "genre": "Productivité",
+          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
+        },
+        "de": {
+          "title": "Deep PDF Downloader & Saver",
+          "summary": "Speichern Sie beliebige PDFs von beliebigen Websites – Bildseiten, Blätterbücher und Online-PDF-Reader.",
+          "genre": "Effizienz",
+          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
+        },
+        "tr": {
+          "title": "Deep PDF Downloader & Saver",
+          "summary": "Herhangi bir web sitesinden herhangi bir PDF dosyasını kaydedin – resim sayfaları, dijital kitapçıklar ve çevrimiçi PDF okuyucuları",
+          "genre": "Verimlilik",
+          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
+        },
+        "ru": {
+          "title": "Deep PDF Downloader & Saver",
+          "summary": "Сохраняйте любые PDF-файлы с любых веб-сайтов — страницы с изображениями, электронные книги и онлайн-программы для чтения PDF.",
+          "genre": "Работа",
+          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
+        },
+        "id": {
+          "title": "Deep PDF Downloader & Saver",
+          "summary": "Simpan PDF apa pun dari situs web mana pun – halaman gambar, buku digital, dan pembaca PDF online.",
+          "genre": "Produktivitas",
+          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
+        },
+        "hi": {
+          "title": "Deep PDF Downloader & Saver",
+          "summary": "किसी भी वेबसाइट से कोई भी पीडीएफ फाइल सेव करें – इमेज पेज, फ्लिपबुक और ऑनलाइन पीडीएफ रीडर।",
+          "genre": "प्रॉडक्टिविटी",
+          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
+        }
+      }
+    },
+    {
       "id": "com.deeplauncher.app",
       "url": "https://play.google.com/store/apps/details?id=com.deeplauncher.app",
       "icon": "https://play-lh.googleusercontent.com/FOteJDZOZe4QCbJwgjHdV8WWp1MnR17o7TjHC79dpmyuXd886W-IEDwIbj9x96GirlsEQ_SRyqmRMWvRy_V4dw",
@@ -525,7 +525,7 @@
       "id": "com.deepiptv.app",
       "url": "https://play.google.com/store/apps/details?id=com.deepiptv.app",
       "icon": "https://play-lh.googleusercontent.com/zGUaOoCd9lDLSxgKqjNoe3tHAhhOZeLXL8yRXO-DRPY97JV-cl3fqTR5aLH-DF-kp2pBmFAL-f4ETa6rb8RivTc",
-      "installs": 10,
+      "installs": 11,
       "ios": "",
       "iosDev": "",
       "title": "DEEP IPTV",
@@ -599,7 +599,7 @@
       "id": "com.deepcrosshair.app",
       "url": "https://play.google.com/store/apps/details?id=com.deepcrosshair.app",
       "icon": "https://play-lh.googleusercontent.com/L4fFyyB1EBCylqkPvqkxzQelIeFELqfQbgdDRQKwenSd_YTKluZ_3WPD0iC-Eue3w3NZP4cQTsB_-KsS1FRgaA",
-      "installs": 538,
+      "installs": 562,
       "ios": "",
       "iosDev": "",
       "title": "Deep Crosshair: Aim Overlay",
