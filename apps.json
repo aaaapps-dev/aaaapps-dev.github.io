@@ -1,7 +1,7 @@
 {
   "developer": "AAAAPPS",
   "developerUrl": "https://play.google.com/store/apps/developer?id=AAAAPPS",
-  "updated": "2026-12-17T09:51:27.156Z",
+  "updated": "2026-12-17T15:25:51.017Z",
   "apps": [
     {
       "id": "com.deepplan.app",
@@ -303,7 +303,7 @@
       "id": "com.deepoffice.app",
       "url": "https://play.google.com/store/apps/details?id=com.deepoffice.app",
       "icon": "https://play-lh.googleusercontent.com/NaXZCHFekrojiJKImSo6zsfpHEOO4OWvDQp64NvxCzUR0x9nz1c_HlVyNBBQVbKHem5zSJIaokRkLJ0ib-CH",
-      "installs": 13,
+      "installs": 14,
       "ios": "https://apps.apple.com/app/id6845001805",
       "iosDev": "https://apps.apple.com/developer/id6843651273",
       "title": "Deep Office: Viewer & Editor",
@@ -377,7 +377,7 @@
       "id": "com.deeplauncher.app",
       "url": "https://play.google.com/store/apps/details?id=com.deeplauncher.app",
       "icon": "https://play-lh.googleusercontent.com/FOteJDZOZe4QCbJwgjHdV8WWp1MnR17o7TjHC79dpmyuXd886W-IEDwIbj9x96GirlsEQ_SRyqmRMWvRy_V4dw",
-      "installs": 729,
+      "installs": 730,
       "ios": "",
       "iosDev": "",
       "title": "Deep Launcher: Light & Fast",
@@ -444,80 +444,6 @@
           "summary": "पूर्ण अनुकूलन, सहज गति और बैटरी बचाने वाला हल्का लॉन्चर",
           "genre": "मनमुताबिक बनाना",
           "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
-        }
-      }
-    },
-    {
-      "id": "com.deepiptv.app",
-      "url": "https://play.google.com/store/apps/details?id=com.deepiptv.app",
-      "icon": "https://play-lh.googleusercontent.com/zGUaOoCd9lDLSxgKqjNoe3tHAhhOZeLXL8yRXO-DRPY97JV-cl3fqTR5aLH-DF-kp2pBmFAL-f4ETa6rb8RivTc",
-      "installs": 12,
-      "ios": "",
-      "iosDev": "",
-      "title": "DEEP IPTV",
-      "summary": "Advanced IPTV player with DEEP Shield, offline downloads, casting .",
-      "genre": "Entertainment",
-      "featureGraphic": "https://play-lh.googleusercontent.com/272vQLTIo7SBLgTR7qHlbt8rXRBCgqGqs9B8wbQFkzuYXMQ0epi9Sr1hNfOwMajcTPlbBlQGNx-zen0hA66tkw",
-      "i18n": {
-        "en": {
-          "title": "DEEP IPTV",
-          "summary": "Advanced IPTV player with DEEP Shield, offline downloads, casting .",
-          "genre": "Entertainment",
-          "featureGraphic": "https://play-lh.googleusercontent.com/272vQLTIo7SBLgTR7qHlbt8rXRBCgqGqs9B8wbQFkzuYXMQ0epi9Sr1hNfOwMajcTPlbBlQGNx-zen0hA66tkw"
-        },
-        "ar": {
-          "title": "DEEP IPTV",
-          "summary": "مشغل IPTV متطور مزود بتقنية DEEP Shield، وإمكانية التنزيل دون اتصال بالإنترنت، والبث.",
-          "genre": "ترفيه",
-          "featureGraphic": "https://play-lh.googleusercontent.com/272vQLTIo7SBLgTR7qHlbt8rXRBCgqGqs9B8wbQFkzuYXMQ0epi9Sr1hNfOwMajcTPlbBlQGNx-zen0hA66tkw"
-        },
-        "es": {
-          "title": "DEEP IPTV",
-          "summary": "Reproductor IPTV avanzado con DEEP Shield, descargas sin conexión y transmisión de contenido.",
-          "genre": "Entretenimiento",
-          "featureGraphic": "https://play-lh.googleusercontent.com/272vQLTIo7SBLgTR7qHlbt8rXRBCgqGqs9B8wbQFkzuYXMQ0epi9Sr1hNfOwMajcTPlbBlQGNx-zen0hA66tkw"
-        },
-        "pt": {
-          "title": "DEEP IPTV",
-          "summary": "Reprodutor IPTV avançado com DEEP Shield, downloads offline e transmissão.",
-          "genre": "Entretenimento",
-          "featureGraphic": "https://play-lh.googleusercontent.com/272vQLTIo7SBLgTR7qHlbt8rXRBCgqGqs9B8wbQFkzuYXMQ0epi9Sr1hNfOwMajcTPlbBlQGNx-zen0hA66tkw"
-        },
-        "fr": {
-          "title": "DEEP IPTV",
-          "summary": "Lecteur IPTV avancé avec DEEP Shield, téléchargements hors ligne, diffusion.",
-          "genre": "Divertissement",
-          "featureGraphic": "https://play-lh.googleusercontent.com/272vQLTIo7SBLgTR7qHlbt8rXRBCgqGqs9B8wbQFkzuYXMQ0epi9Sr1hNfOwMajcTPlbBlQGNx-zen0hA66tkw"
-        },
-        "de": {
-          "title": "DEEP IPTV",
-          "summary": "Fortschrittlicher IPTV-Player mit DEEP Shield, Offline-Downloads und Casting-Funktion.",
-          "genre": "Unterhaltung",
-          "featureGraphic": "https://play-lh.googleusercontent.com/272vQLTIo7SBLgTR7qHlbt8rXRBCgqGqs9B8wbQFkzuYXMQ0epi9Sr1hNfOwMajcTPlbBlQGNx-zen0hA66tkw"
-        },
-        "tr": {
-          "title": "DEEP IPTV",
-          "summary": "DEEP Shield özellikli, çevrimdışı indirme ve yayınlama özelliklerine sahip gelişmiş IPTV oynatıcısı.",
-          "genre": "Eğlence",
-          "featureGraphic": "https://play-lh.googleusercontent.com/272vQLTIo7SBLgTR7qHlbt8rXRBCgqGqs9B8wbQFkzuYXMQ0epi9Sr1hNfOwMajcTPlbBlQGNx-zen0hA66tkw"
-        },
-        "ru": {
-          "title": "DEEP IPTV",
-          "summary": "Усовершенствованный IPTV-плеер с DEEP Shield, возможностью загрузки контента для просмотра в автономном режиме и функцией трансляции экрана.",
-          "genre": "Развлечения",
-          "featureGraphic": "https://play-lh.googleusercontent.com/272vQLTIo7SBLgTR7qHlbt8rXRBCgqGqs9B8wbQFkzuYXMQ0epi9Sr1hNfOwMajcTPlbBlQGNx-zen0hA66tkw"
-        },
-        "id": {
-          "title": "DEEP IPTV",
-          "summary": "Pemutar IPTV canggih dengan DEEP Shield, unduhan offline, dan casting.",
-          "genre": "Hiburan",
-          "featureGraphic": "https://play-lh.googleusercontent.com/272vQLTIo7SBLgTR7qHlbt8rXRBCgqGqs9B8wbQFkzuYXMQ0epi9Sr1hNfOwMajcTPlbBlQGNx-zen0hA66tkw"
-        },
-        "hi": {
-          "title": "DEEP IPTV",
-          "summary": "डीप शील्ड, ऑफलाइन डाउनलोड और कास्टिंग की सुविधा वाला उन्नत आईपीटीवी प्लेयर।",
-          "genre": "मनोरंजन",
-          "featureGraphic": "https://play-lh.googleusercontent.com/272vQLTIo7SBLgTR7qHlbt8rXRBCgqGqs9B8wbQFkzuYXMQ0epi9Sr1hNfOwMajcTPlbBlQGNx-zen0hA66tkw"
         }
       }
     },
@@ -596,10 +522,84 @@
       }
     },
     {
+      "id": "com.deepiptv.app",
+      "url": "https://play.google.com/store/apps/details?id=com.deepiptv.app",
+      "icon": "https://play-lh.googleusercontent.com/zGUaOoCd9lDLSxgKqjNoe3tHAhhOZeLXL8yRXO-DRPY97JV-cl3fqTR5aLH-DF-kp2pBmFAL-f4ETa6rb8RivTc",
+      "installs": 12,
+      "ios": "",
+      "iosDev": "",
+      "title": "DEEP IPTV",
+      "summary": "Advanced IPTV player with DEEP Shield, offline downloads, casting .",
+      "genre": "Entertainment",
+      "featureGraphic": "https://play-lh.googleusercontent.com/272vQLTIo7SBLgTR7qHlbt8rXRBCgqGqs9B8wbQFkzuYXMQ0epi9Sr1hNfOwMajcTPlbBlQGNx-zen0hA66tkw",
+      "i18n": {
+        "en": {
+          "title": "DEEP IPTV",
+          "summary": "Advanced IPTV player with DEEP Shield, offline downloads, casting .",
+          "genre": "Entertainment",
+          "featureGraphic": "https://play-lh.googleusercontent.com/272vQLTIo7SBLgTR7qHlbt8rXRBCgqGqs9B8wbQFkzuYXMQ0epi9Sr1hNfOwMajcTPlbBlQGNx-zen0hA66tkw"
+        },
+        "ar": {
+          "title": "DEEP IPTV",
+          "summary": "مشغل IPTV متطور مزود بتقنية DEEP Shield، وإمكانية التنزيل دون اتصال بالإنترنت، والبث.",
+          "genre": "ترفيه",
+          "featureGraphic": "https://play-lh.googleusercontent.com/272vQLTIo7SBLgTR7qHlbt8rXRBCgqGqs9B8wbQFkzuYXMQ0epi9Sr1hNfOwMajcTPlbBlQGNx-zen0hA66tkw"
+        },
+        "es": {
+          "title": "DEEP IPTV",
+          "summary": "Reproductor IPTV avanzado con DEEP Shield, descargas sin conexión y transmisión de contenido.",
+          "genre": "Entretenimiento",
+          "featureGraphic": "https://play-lh.googleusercontent.com/272vQLTIo7SBLgTR7qHlbt8rXRBCgqGqs9B8wbQFkzuYXMQ0epi9Sr1hNfOwMajcTPlbBlQGNx-zen0hA66tkw"
+        },
+        "pt": {
+          "title": "DEEP IPTV",
+          "summary": "Reprodutor IPTV avançado com DEEP Shield, downloads offline e transmissão.",
+          "genre": "Entretenimento",
+          "featureGraphic": "https://play-lh.googleusercontent.com/272vQLTIo7SBLgTR7qHlbt8rXRBCgqGqs9B8wbQFkzuYXMQ0epi9Sr1hNfOwMajcTPlbBlQGNx-zen0hA66tkw"
+        },
+        "fr": {
+          "title": "DEEP IPTV",
+          "summary": "Lecteur IPTV avancé avec DEEP Shield, téléchargements hors ligne, diffusion.",
+          "genre": "Divertissement",
+          "featureGraphic": "https://play-lh.googleusercontent.com/272vQLTIo7SBLgTR7qHlbt8rXRBCgqGqs9B8wbQFkzuYXMQ0epi9Sr1hNfOwMajcTPlbBlQGNx-zen0hA66tkw"
+        },
+        "de": {
+          "title": "DEEP IPTV",
+          "summary": "Fortschrittlicher IPTV-Player mit DEEP Shield, Offline-Downloads und Casting-Funktion.",
+          "genre": "Unterhaltung",
+          "featureGraphic": "https://play-lh.googleusercontent.com/272vQLTIo7SBLgTR7qHlbt8rXRBCgqGqs9B8wbQFkzuYXMQ0epi9Sr1hNfOwMajcTPlbBlQGNx-zen0hA66tkw"
+        },
+        "tr": {
+          "title": "DEEP IPTV",
+          "summary": "DEEP Shield özellikli, çevrimdışı indirme ve yayınlama özelliklerine sahip gelişmiş IPTV oynatıcısı.",
+          "genre": "Eğlence",
+          "featureGraphic": "https://play-lh.googleusercontent.com/272vQLTIo7SBLgTR7qHlbt8rXRBCgqGqs9B8wbQFkzuYXMQ0epi9Sr1hNfOwMajcTPlbBlQGNx-zen0hA66tkw"
+        },
+        "ru": {
+          "title": "DEEP IPTV",
+          "summary": "Усовершенствованный IPTV-плеер с DEEP Shield, возможностью загрузки контента для просмотра в автономном режиме и функцией трансляции экрана.",
+          "genre": "Развлечения",
+          "featureGraphic": "https://play-lh.googleusercontent.com/272vQLTIo7SBLgTR7qHlbt8rXRBCgqGqs9B8wbQFkzuYXMQ0epi9Sr1hNfOwMajcTPlbBlQGNx-zen0hA66tkw"
+        },
+        "id": {
+          "title": "DEEP IPTV",
+          "summary": "Pemutar IPTV canggih dengan DEEP Shield, unduhan offline, dan casting.",
+          "genre": "Hiburan",
+          "featureGraphic": "https://play-lh.googleusercontent.com/272vQLTIo7SBLgTR7qHlbt8rXRBCgqGqs9B8wbQFkzuYXMQ0epi9Sr1hNfOwMajcTPlbBlQGNx-zen0hA66tkw"
+        },
+        "hi": {
+          "title": "DEEP IPTV",
+          "summary": "डीप शील्ड, ऑफलाइन डाउनलोड और कास्टिंग की सुविधा वाला उन्नत आईपीटीवी प्लेयर।",
+          "genre": "मनोरंजन",
+          "featureGraphic": "https://play-lh.googleusercontent.com/272vQLTIo7SBLgTR7qHlbt8rXRBCgqGqs9B8wbQFkzuYXMQ0epi9Sr1hNfOwMajcTPlbBlQGNx-zen0hA66tkw"
+        }
+      }
+    },
+    {
       "id": "com.deeppdfdownloader.app",
       "url": "https://play.google.com/store/apps/details?id=com.deeppdfdownloader.app",
       "icon": "https://play-lh.googleusercontent.com/FiHF9rWkWLgR5mPfli8-CUGIqi8xBOj46H0Y_x05yBMughJANhSvYBMsziDLc2jUSymBHlxvRULc51c-hmibrg",
-      "installs": 10,
+      "installs": 13,
       "ios": "",
       "iosDev": "",
       "title": "Deep PDF Downloader & Saver",
@@ -673,7 +673,7 @@
       "id": "com.extranotibar.app",
       "url": "https://play.google.com/store/apps/details?id=com.extranotibar.app",
       "icon": "https://play-lh.googleusercontent.com/QSUU8XFgk_SF5XSxQirhfRJ_-SCShFEzANB1vs6AzkIr7NrgVI5bGdeqwCA31XxulAYV7LOZIAQHWTF-hqG0fA",
-      "installs": 46,
+      "installs": 48,
       "ios": "",
       "iosDev": "",
       "title": "Extra Notification Bar",
@@ -895,7 +895,7 @@
       "id": "com.aimpro.app",
       "url": "https://play.google.com/store/apps/details?id=com.aimpro.app",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZS8tDjvWVBdaG72dPmt5hyBt0wjxAon-w8RUwzCVgIMQYGF7byGaEhl6XBFH1IH9uDHoQcFImQS0hejD3JGA54GSBUxrMY",
-      "installs": 120,
+      "installs": 129,
       "ios": "",
       "iosDev": "",
       "title": "AimPro - Pool Game Tool",
