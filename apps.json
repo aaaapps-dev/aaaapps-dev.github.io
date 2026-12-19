@@ -1,13 +1,13 @@
 {
   "developer": "AAAAPPS",
   "developerUrl": "https://play.google.com/store/apps/developer?id=AAAAPPS",
-  "updated": "2026-12-19T02:00:58.819Z",
+  "updated": "2026-12-19T09:20:39.600Z",
   "apps": [
     {
       "id": "com.deepplan.app",
       "url": "https://play.google.com/store/apps/details?id=com.deepplan.app",
       "icon": "https://play-lh.googleusercontent.com/IGUYeZXvI7MbiGP8eUp1S_ntByHWOVw647ilxrfcbiS3EbdVX-i6FKjhD8AyHEXbJuXWZtRmHV5MNv2P0Wdu3A",
-      "installs": 244,
+      "installs": 248,
       "ios": "https://apps.apple.com/app/id6845247119",
       "iosDev": "https://apps.apple.com/developer/id6843651273",
       "title": "DEEP Plan: 3D Floor Plan Maker",
@@ -81,7 +81,7 @@
       "id": "com.balooters",
       "url": "https://play.google.com/store/apps/details?id=com.balooters",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbk9-Bp9z0_Ae_7ZIKL7WDpqNk0mGsBKjkiNJq0DqrM1eelZg43_QTEjJ5Z6BsCnHpkDqLHWaEZ4njbUw3z_NpM44zl6g",
-      "installs": 0,
+      "installs": 1,
       "ios": "",
       "iosDev": "",
       "title": "Balooters - Baloot Online",
@@ -148,80 +148,6 @@
           "summary": "बालूट गेम ऑनलाइन खेलें, दोस्तों के साथ वाई-फाई और ब्लूटूथ के ज़रिए खेलें या कंप्यूटर के खिलाफ खेलें.",
           "genre": "कार्ड",
           "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M"
-        }
-      }
-    },
-    {
-      "id": "com.telegroupadmin.app",
-      "url": "https://play.google.com/store/apps/details?id=com.telegroupadmin.app",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZb_UneVDhv1u6haV_MHN-Gwtm_m0TESa0N7UvaU7tFxb3tAndgcb8D60_ztzIufscRE16-bsqyxVti57BPm8p8nDz7PGWl",
-      "installs": 13,
-      "ios": "",
-      "iosDev": "",
-      "title": "TeleGroup Admin: Group Manager",
-      "summary": "Protect and manage your Telegram groups and channels from one simple app.",
-      "genre": "Communication",
-      "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ",
-      "i18n": {
-        "en": {
-          "title": "TeleGroup Admin: Group Manager",
-          "summary": "Protect and manage your Telegram groups and channels from one simple app.",
-          "genre": "Communication",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
-        },
-        "ar": {
-          "title": "TeleGroup Admin: Group Manager",
-          "summary": "احمِ مجموعاتك وقنواتك على تيليجرام وقم بإدارتها من خلال تطبيق واحد بسيط.",
-          "genre": "الاتصال",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
-        },
-        "es": {
-          "title": "TeleGroup Admin: Group Manager",
-          "summary": "Protege y gestiona tus grupos y canales de Telegram desde una sencilla aplicación.",
-          "genre": "Comunicación",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
-        },
-        "pt": {
-          "title": "TeleGroup Admin: Group Manager",
-          "summary": "Proteja e gerencie seus grupos e canais do Telegram a partir de um aplicativo simples.",
-          "genre": "Comunicação",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
-        },
-        "fr": {
-          "title": "TeleGroup Admin: Group Manager",
-          "summary": "Protégez et gérez vos groupes et chaînes Telegram depuis une seule application simple.",
-          "genre": "Communication",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
-        },
-        "de": {
-          "title": "TeleGroup Admin: Group Manager",
-          "summary": "Schützen und verwalten Sie Ihre Telegram-Gruppen und -Kanäle mit einer einzigen, einfachen App.",
-          "genre": "Kommunikation",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
-        },
-        "tr": {
-          "title": "TeleGroup Admin: Group Manager",
-          "summary": "Telegram gruplarınızı ve kanallarınızı tek bir basit uygulamayla koruyun ve yönetin.",
-          "genre": "Haberleşme",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
-        },
-        "ru": {
-          "title": "TeleGroup Admin: Group Manager",
-          "summary": "Защитите и управляйте своими группами и каналами в Telegram с помощью одного простого приложения.",
-          "genre": "Связь",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
-        },
-        "id": {
-          "title": "TeleGroup Admin: Group Manager",
-          "summary": "Lindungi dan kelola grup dan saluran Telegram Anda dari satu aplikasi sederhana.",
-          "genre": "Komunikasi",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
-        },
-        "hi": {
-          "title": "TeleGroup Admin: Group Manager",
-          "summary": "एक ही सरल ऐप से अपने टेलीग्राम ग्रुप और चैनल को सुरक्षित और प्रबंधित करें।",
-          "genre": "संचार",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
         }
       }
     },
@@ -296,6 +222,80 @@
           "summary": "किसी भी वेबसाइट से सभी रेज़ोल्यूशन में वीडियो ढूंढें और डाउनलोड करें — बेहद तेज़ गति से।",
           "genre": "टूल",
           "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
+        }
+      }
+    },
+    {
+      "id": "com.telegroupadmin.app",
+      "url": "https://play.google.com/store/apps/details?id=com.telegroupadmin.app",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZb_UneVDhv1u6haV_MHN-Gwtm_m0TESa0N7UvaU7tFxb3tAndgcb8D60_ztzIufscRE16-bsqyxVti57BPm8p8nDz7PGWl",
+      "installs": 17,
+      "ios": "",
+      "iosDev": "",
+      "title": "TeleGroup Admin: Group Manager",
+      "summary": "Protect and manage your Telegram groups and channels from one simple app.",
+      "genre": "Communication",
+      "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ",
+      "i18n": {
+        "en": {
+          "title": "TeleGroup Admin: Group Manager",
+          "summary": "Protect and manage your Telegram groups and channels from one simple app.",
+          "genre": "Communication",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
+        },
+        "ar": {
+          "title": "TeleGroup Admin: Group Manager",
+          "summary": "احمِ مجموعاتك وقنواتك على تيليجرام وقم بإدارتها من خلال تطبيق واحد بسيط.",
+          "genre": "الاتصال",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
+        },
+        "es": {
+          "title": "TeleGroup Admin: Group Manager",
+          "summary": "Protege y gestiona tus grupos y canales de Telegram desde una sencilla aplicación.",
+          "genre": "Comunicación",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
+        },
+        "pt": {
+          "title": "TeleGroup Admin: Group Manager",
+          "summary": "Proteja e gerencie seus grupos e canais do Telegram a partir de um aplicativo simples.",
+          "genre": "Comunicação",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
+        },
+        "fr": {
+          "title": "TeleGroup Admin: Group Manager",
+          "summary": "Protégez et gérez vos groupes et chaînes Telegram depuis une seule application simple.",
+          "genre": "Communication",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
+        },
+        "de": {
+          "title": "TeleGroup Admin: Group Manager",
+          "summary": "Schützen und verwalten Sie Ihre Telegram-Gruppen und -Kanäle mit einer einzigen, einfachen App.",
+          "genre": "Kommunikation",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
+        },
+        "tr": {
+          "title": "TeleGroup Admin: Group Manager",
+          "summary": "Telegram gruplarınızı ve kanallarınızı tek bir basit uygulamayla koruyun ve yönetin.",
+          "genre": "Haberleşme",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
+        },
+        "ru": {
+          "title": "TeleGroup Admin: Group Manager",
+          "summary": "Защитите и управляйте своими группами и каналами в Telegram с помощью одного простого приложения.",
+          "genre": "Связь",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
+        },
+        "id": {
+          "title": "TeleGroup Admin: Group Manager",
+          "summary": "Lindungi dan kelola grup dan saluran Telegram Anda dari satu aplikasi sederhana.",
+          "genre": "Komunikasi",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
+        },
+        "hi": {
+          "title": "TeleGroup Admin: Group Manager",
+          "summary": "एक ही सरल ऐप से अपने टेलीग्राम ग्रुप और चैनल को सुरक्षित और प्रबंधित करें।",
+          "genre": "संचार",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
         }
       }
     },
@@ -895,7 +895,7 @@
       "id": "com.mediavar.app",
       "url": "https://play.google.com/store/apps/details?id=com.mediavar.app",
       "icon": "https://play-lh.googleusercontent.com/n7zFsJeyBntXPgOVxHKI7YIXbvnK1tN6at1R2761vyThA-3__AoV2WiHK35MASZpTKJSQhkX46CAAj_DGt4mC8U",
-      "installs": 8,
+      "installs": 10,
       "ios": "",
       "iosDev": "",
       "title": "Media VAR : Deleted Messages",
