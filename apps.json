@@ -1,13 +1,13 @@
 {
   "developer": "AAAAPPS",
   "developerUrl": "https://play.google.com/store/apps/developer?id=AAAAPPS",
-  "updated": "2026-12-18T14:05:04.426Z",
+  "updated": "2026-12-19T02:00:58.819Z",
   "apps": [
     {
       "id": "com.deepplan.app",
       "url": "https://play.google.com/store/apps/details?id=com.deepplan.app",
       "icon": "https://play-lh.googleusercontent.com/IGUYeZXvI7MbiGP8eUp1S_ntByHWOVw647ilxrfcbiS3EbdVX-i6FKjhD8AyHEXbJuXWZtRmHV5MNv2P0Wdu3A",
-      "installs": 236,
+      "installs": 244,
       "ios": "https://apps.apple.com/app/id6845247119",
       "iosDev": "https://apps.apple.com/developer/id6843651273",
       "title": "DEEP Plan: 3D Floor Plan Maker",
@@ -303,7 +303,7 @@
       "id": "com.deepoffice.app",
       "url": "https://play.google.com/store/apps/details?id=com.deepoffice.app",
       "icon": "https://play-lh.googleusercontent.com/NaXZCHFekrojiJKImSo6zsfpHEOO4OWvDQp64NvxCzUR0x9nz1c_HlVyNBBQVbKHem5zSJIaokRkLJ0ib-CH",
-      "installs": 14,
+      "installs": 15,
       "ios": "https://apps.apple.com/app/id6845001805",
       "iosDev": "https://apps.apple.com/developer/id6843651273",
       "title": "Deep Office: Viewer & Editor",
@@ -676,67 +676,67 @@
       "installs": 15,
       "ios": "",
       "iosDev": "",
-      "title": "Deep PDF Downloader & Saver",
+      "title": "Deep Web PDF Downloader",
       "summary": "Save any PDF from any website – image pages, flipbooks &amp; online PDF readers",
       "genre": "Productivity",
       "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA",
       "i18n": {
         "en": {
-          "title": "Deep PDF Downloader & Saver",
+          "title": "Deep Web PDF Downloader",
           "summary": "Save any PDF from any website – image pages, flipbooks &amp; online PDF readers",
           "genre": "Productivity",
           "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
         },
         "ar": {
-          "title": "Deep PDF Downloader & Saver",
+          "title": "Deep Web PDF Downloader",
           "summary": "احفظ أي ملف PDF من أي موقع ويب – صفحات الصور، والكتب التفاعلية، وقارئات ملفات PDF عبر الإنترنت",
           "genre": "الإنتاجية",
           "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
         },
         "es": {
-          "title": "Deep PDF Downloader & Saver",
+          "title": "Deep Web PDF Downloader",
           "summary": "Guarda cualquier PDF de cualquier sitio web: páginas de imágenes, libros interactivos y lectores de PDF en línea.",
           "genre": "Productividad",
           "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
         },
         "pt": {
-          "title": "Deep PDF Downloader & Saver",
+          "title": "Deep Web PDF Downloader",
           "summary": "Salve qualquer PDF de qualquer site – páginas de imagens, flipbooks e leitores de PDF online.",
           "genre": "Produtividade",
           "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
         },
         "fr": {
-          "title": "Deep PDF Downloader & Saver",
+          "title": "Deep Web PDF Downloader",
           "summary": "Enregistrez n'importe quel PDF depuis n'importe quel site web – pages d'images, flipbooks et lecteurs PDF en ligne",
           "genre": "Productivité",
           "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
         },
         "de": {
-          "title": "Deep PDF Downloader & Saver",
+          "title": "Deep Web PDF Downloader",
           "summary": "Speichern Sie beliebige PDFs von beliebigen Websites – Bildseiten, Blätterbücher und Online-PDF-Reader.",
           "genre": "Effizienz",
           "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
         },
         "tr": {
-          "title": "Deep PDF Downloader & Saver",
+          "title": "Deep Web PDF Downloader",
           "summary": "Herhangi bir web sitesinden herhangi bir PDF dosyasını kaydedin – resim sayfaları, dijital kitapçıklar ve çevrimiçi PDF okuyucuları",
           "genre": "Verimlilik",
           "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
         },
         "ru": {
-          "title": "Deep PDF Downloader & Saver",
+          "title": "Deep Web PDF Downloader",
           "summary": "Сохраняйте любые PDF-файлы с любых веб-сайтов — страницы с изображениями, электронные книги и онлайн-программы для чтения PDF.",
           "genre": "Работа",
           "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
         },
         "id": {
-          "title": "Deep PDF Downloader & Saver",
+          "title": "Deep Web PDF Downloader",
           "summary": "Simpan PDF apa pun dari situs web mana pun – halaman gambar, buku digital, dan pembaca PDF online.",
           "genre": "Produktivitas",
           "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
         },
         "hi": {
-          "title": "Deep PDF Downloader & Saver",
+          "title": "Deep Web PDF Downloader",
           "summary": "किसी भी वेबसाइट से कोई भी पीडीएफ फाइल सेव करें – इमेज पेज, फ्लिपबुक और ऑनलाइन पीडीएफ रीडर।",
           "genre": "प्रॉडक्टिविटी",
           "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
@@ -969,7 +969,7 @@
       "id": "com.aimpro.app",
       "url": "https://play.google.com/store/apps/details?id=com.aimpro.app",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZS8tDjvWVBdaG72dPmt5hyBt0wjxAon-w8RUwzCVgIMQYGF7byGaEhl6XBFH1IH9uDHoQcFImQS0hejD3JGA54GSBUxrMY",
-      "installs": 129,
+      "installs": 133,
       "ios": "",
       "iosDev": "",
       "title": "AimPro - Pool Game Tool",
