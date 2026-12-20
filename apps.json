@@ -1,7 +1,7 @@
 {
   "developer": "AAAAPPS",
   "developerUrl": "https://play.google.com/store/apps/developer?id=AAAAPPS",
-  "updated": "2026-12-20T00:07:50.381Z",
+  "updated": "2026-12-20T09:29:50.231Z",
   "apps": [
     {
       "id": "com.deepplan.app",
@@ -81,7 +81,7 @@
       "id": "com.balooters",
       "url": "https://play.google.com/store/apps/details?id=com.balooters",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbk9-Bp9z0_Ae_7ZIKL7WDpqNk0mGsBKjkiNJq0DqrM1eelZg43_QTEjJ5Z6BsCnHpkDqLHWaEZ4njbUw3z_NpM44zl6g",
-      "installs": 1,
+      "installs": 2,
       "ios": "",
       "iosDev": "",
       "title": "Balooters - Baloot Online",
@@ -226,80 +226,6 @@
       }
     },
     {
-      "id": "com.telegroupadmin.app",
-      "url": "https://play.google.com/store/apps/details?id=com.telegroupadmin.app",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZb_UneVDhv1u6haV_MHN-Gwtm_m0TESa0N7UvaU7tFxb3tAndgcb8D60_ztzIufscRE16-bsqyxVti57BPm8p8nDz7PGWl",
-      "installs": 17,
-      "ios": "",
-      "iosDev": "",
-      "title": "TeleGroup Admin: Group Manager",
-      "summary": "Protect and manage your Telegram groups and channels from one simple app.",
-      "genre": "Communication",
-      "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ",
-      "i18n": {
-        "en": {
-          "title": "TeleGroup Admin: Group Manager",
-          "summary": "Protect and manage your Telegram groups and channels from one simple app.",
-          "genre": "Communication",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
-        },
-        "ar": {
-          "title": "TeleGroup Admin: Group Manager",
-          "summary": "احمِ مجموعاتك وقنواتك على تيليجرام وقم بإدارتها من خلال تطبيق واحد بسيط.",
-          "genre": "الاتصال",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
-        },
-        "es": {
-          "title": "TeleGroup Admin: Group Manager",
-          "summary": "Protege y gestiona tus grupos y canales de Telegram desde una sencilla aplicación.",
-          "genre": "Comunicación",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
-        },
-        "pt": {
-          "title": "TeleGroup Admin: Group Manager",
-          "summary": "Proteja e gerencie seus grupos e canais do Telegram a partir de um aplicativo simples.",
-          "genre": "Comunicação",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
-        },
-        "fr": {
-          "title": "TeleGroup Admin: Group Manager",
-          "summary": "Protégez et gérez vos groupes et chaînes Telegram depuis une seule application simple.",
-          "genre": "Communication",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
-        },
-        "de": {
-          "title": "TeleGroup Admin: Group Manager",
-          "summary": "Schützen und verwalten Sie Ihre Telegram-Gruppen und -Kanäle mit einer einzigen, einfachen App.",
-          "genre": "Kommunikation",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
-        },
-        "tr": {
-          "title": "TeleGroup Admin: Group Manager",
-          "summary": "Telegram gruplarınızı ve kanallarınızı tek bir basit uygulamayla koruyun ve yönetin.",
-          "genre": "Haberleşme",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
-        },
-        "ru": {
-          "title": "TeleGroup Admin: Group Manager",
-          "summary": "Защитите и управляйте своими группами и каналами в Telegram с помощью одного простого приложения.",
-          "genre": "Связь",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
-        },
-        "id": {
-          "title": "TeleGroup Admin: Group Manager",
-          "summary": "Lindungi dan kelola grup dan saluran Telegram Anda dari satu aplikasi sederhana.",
-          "genre": "Komunikasi",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
-        },
-        "hi": {
-          "title": "TeleGroup Admin: Group Manager",
-          "summary": "एक ही सरल ऐप से अपने टेलीग्राम ग्रुप और चैनल को सुरक्षित और प्रबंधित करें।",
-          "genre": "संचार",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
-        }
-      }
-    },
-    {
       "id": "com.deepoffice.app",
       "url": "https://play.google.com/store/apps/details?id=com.deepoffice.app",
       "icon": "https://play-lh.googleusercontent.com/NaXZCHFekrojiJKImSo6zsfpHEOO4OWvDQp64NvxCzUR0x9nz1c_HlVyNBBQVbKHem5zSJIaokRkLJ0ib-CH",
@@ -370,6 +296,80 @@
           "summary": "ऑल-इन-वन ऑफिस: वर्ड, एक्सेल, पॉवरपॉइंट और पीडीएफ में संपादन करें। स्कैन करें, हस्ताक्षर करें, ओसीआर का उपयोग करें। कोई विज्ञापन नहीं!",
           "genre": "प्रॉडक्टिविटी",
           "featureGraphic": "https://play-lh.googleusercontent.com/Lx-uNzbUkmvuP1rQCE8xBNTe5w9Z_lsaH2rN_h_T8czCyMWBRUiW6CGIKYmRciWi-jmJQdMjKH25nzGM0uIN8A"
+        }
+      }
+    },
+    {
+      "id": "com.telegroupadmin.app",
+      "url": "https://play.google.com/store/apps/details?id=com.telegroupadmin.app",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZb_UneVDhv1u6haV_MHN-Gwtm_m0TESa0N7UvaU7tFxb3tAndgcb8D60_ztzIufscRE16-bsqyxVti57BPm8p8nDz7PGWl",
+      "installs": 17,
+      "ios": "",
+      "iosDev": "",
+      "title": "TeleGroup Admin: Group Manager",
+      "summary": "Protect and manage your Telegram groups and channels from one simple app.",
+      "genre": "Communication",
+      "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ",
+      "i18n": {
+        "en": {
+          "title": "TeleGroup Admin: Group Manager",
+          "summary": "Protect and manage your Telegram groups and channels from one simple app.",
+          "genre": "Communication",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
+        },
+        "ar": {
+          "title": "TeleGroup Admin: Group Manager",
+          "summary": "احمِ مجموعاتك وقنواتك على تيليجرام وقم بإدارتها من خلال تطبيق واحد بسيط.",
+          "genre": "الاتصال",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
+        },
+        "es": {
+          "title": "TeleGroup Admin: Group Manager",
+          "summary": "Protege y gestiona tus grupos y canales de Telegram desde una sencilla aplicación.",
+          "genre": "Comunicación",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
+        },
+        "pt": {
+          "title": "TeleGroup Admin: Group Manager",
+          "summary": "Proteja e gerencie seus grupos e canais do Telegram a partir de um aplicativo simples.",
+          "genre": "Comunicação",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
+        },
+        "fr": {
+          "title": "TeleGroup Admin: Group Manager",
+          "summary": "Protégez et gérez vos groupes et chaînes Telegram depuis une seule application simple.",
+          "genre": "Communication",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
+        },
+        "de": {
+          "title": "TeleGroup Admin: Group Manager",
+          "summary": "Schützen und verwalten Sie Ihre Telegram-Gruppen und -Kanäle mit einer einzigen, einfachen App.",
+          "genre": "Kommunikation",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
+        },
+        "tr": {
+          "title": "TeleGroup Admin: Group Manager",
+          "summary": "Telegram gruplarınızı ve kanallarınızı tek bir basit uygulamayla koruyun ve yönetin.",
+          "genre": "Haberleşme",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
+        },
+        "ru": {
+          "title": "TeleGroup Admin: Group Manager",
+          "summary": "Защитите и управляйте своими группами и каналами в Telegram с помощью одного простого приложения.",
+          "genre": "Связь",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
+        },
+        "id": {
+          "title": "TeleGroup Admin: Group Manager",
+          "summary": "Lindungi dan kelola grup dan saluran Telegram Anda dari satu aplikasi sederhana.",
+          "genre": "Komunikasi",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
+        },
+        "hi": {
+          "title": "TeleGroup Admin: Group Manager",
+          "summary": "एक ही सरल ऐप से अपने टेलीग्राम ग्रुप और चैनल को सुरक्षित और प्रबंधित करें।",
+          "genre": "संचार",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
         }
       }
     },
@@ -525,7 +525,7 @@
       "id": "com.carromaimpro.app",
       "url": "https://play.google.com/store/apps/details?id=com.carromaimpro.app",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecpham6Qg9eM37oruwz1poHxOILNxW6eRzKEm04R1tniHKPhY4fOWSIZUtPmqkBb6zyZ66-4oB2Mx6XBlzdmqTV47lNu7ANM8",
-      "installs": 0,
+      "installs": 20,
       "ios": "",
       "iosDev": "",
       "title": "Carrom AimPro",
@@ -592,80 +592,6 @@
           "summary": "कैरम के लिए लक्ष्य रेखाएँ: देखें कि स्ट्राइकर और हर मोहरा कहाँ जाएगा।",
           "genre": "टूल",
           "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYxy3Sz0A2cePylmGKlh8LohHhRGq3MAXFxCZ_KVdCDzZRBlmY52E_fKb9RYrYpgfCOw49L3veixvdKGNvSw6uRVhlWdw"
-        }
-      }
-    },
-    {
-      "id": "com.deeppdfdownloader.app",
-      "url": "https://play.google.com/store/apps/details?id=com.deeppdfdownloader.app",
-      "icon": "https://play-lh.googleusercontent.com/FiHF9rWkWLgR5mPfli8-CUGIqi8xBOj46H0Y_x05yBMughJANhSvYBMsziDLc2jUSymBHlxvRULc51c-hmibrg",
-      "installs": 16,
-      "ios": "",
-      "iosDev": "",
-      "title": "Deep Web PDF Downloader",
-      "summary": "Save any PDF from any website – image pages, flipbooks &amp; online PDF readers",
-      "genre": "Productivity",
-      "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA",
-      "i18n": {
-        "en": {
-          "title": "Deep Web PDF Downloader",
-          "summary": "Save any PDF from any website – image pages, flipbooks &amp; online PDF readers",
-          "genre": "Productivity",
-          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
-        },
-        "ar": {
-          "title": "Deep Web PDF Downloader",
-          "summary": "احفظ أي ملف PDF من أي موقع ويب – صفحات الصور، والكتب التفاعلية، وقارئات ملفات PDF عبر الإنترنت",
-          "genre": "الإنتاجية",
-          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
-        },
-        "es": {
-          "title": "Deep Web PDF Downloader",
-          "summary": "Guarda cualquier PDF de cualquier sitio web: páginas de imágenes, libros interactivos y lectores de PDF en línea.",
-          "genre": "Productividad",
-          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
-        },
-        "pt": {
-          "title": "Deep Web PDF Downloader",
-          "summary": "Salve qualquer PDF de qualquer site – páginas de imagens, flipbooks e leitores de PDF online.",
-          "genre": "Produtividade",
-          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
-        },
-        "fr": {
-          "title": "Deep Web PDF Downloader",
-          "summary": "Enregistrez n'importe quel PDF depuis n'importe quel site web – pages d'images, flipbooks et lecteurs PDF en ligne",
-          "genre": "Productivité",
-          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
-        },
-        "de": {
-          "title": "Deep Web PDF Downloader",
-          "summary": "Speichern Sie beliebige PDFs von beliebigen Websites – Bildseiten, Blätterbücher und Online-PDF-Reader.",
-          "genre": "Effizienz",
-          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
-        },
-        "tr": {
-          "title": "Deep Web PDF Downloader",
-          "summary": "Herhangi bir web sitesinden herhangi bir PDF dosyasını kaydedin – resim sayfaları, dijital kitapçıklar ve çevrimiçi PDF okuyucuları",
-          "genre": "Verimlilik",
-          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
-        },
-        "ru": {
-          "title": "Deep Web PDF Downloader",
-          "summary": "Сохраняйте любые PDF-файлы с любых веб-сайтов — страницы с изображениями, электронные книги и онлайн-программы для чтения PDF.",
-          "genre": "Работа",
-          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
-        },
-        "id": {
-          "title": "Deep Web PDF Downloader",
-          "summary": "Simpan PDF apa pun dari situs web mana pun – halaman gambar, buku digital, dan pembaca PDF online.",
-          "genre": "Produktivitas",
-          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
-        },
-        "hi": {
-          "title": "Deep Web PDF Downloader",
-          "summary": "किसी भी वेबसाइट से कोई भी पीडीएफ फाइल सेव करें – इमेज पेज, फ्लिपबुक और ऑनलाइन पीडीएफ रीडर।",
-          "genre": "प्रॉडक्टिविटी",
-          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
         }
       }
     },
@@ -740,6 +666,80 @@
           "summary": "डीप शील्ड, ऑफलाइन डाउनलोड और कास्टिंग की सुविधा वाला उन्नत आईपीटीवी प्लेयर।",
           "genre": "मनोरंजन",
           "featureGraphic": "https://play-lh.googleusercontent.com/272vQLTIo7SBLgTR7qHlbt8rXRBCgqGqs9B8wbQFkzuYXMQ0epi9Sr1hNfOwMajcTPlbBlQGNx-zen0hA66tkw"
+        }
+      }
+    },
+    {
+      "id": "com.deeppdfdownloader.app",
+      "url": "https://play.google.com/store/apps/details?id=com.deeppdfdownloader.app",
+      "icon": "https://play-lh.googleusercontent.com/FiHF9rWkWLgR5mPfli8-CUGIqi8xBOj46H0Y_x05yBMughJANhSvYBMsziDLc2jUSymBHlxvRULc51c-hmibrg",
+      "installs": 16,
+      "ios": "",
+      "iosDev": "",
+      "title": "Deep Web PDF Downloader",
+      "summary": "Save any PDF from any website – image pages, flipbooks &amp; online PDF readers",
+      "genre": "Productivity",
+      "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA",
+      "i18n": {
+        "en": {
+          "title": "Deep Web PDF Downloader",
+          "summary": "Save any PDF from any website – image pages, flipbooks &amp; online PDF readers",
+          "genre": "Productivity",
+          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
+        },
+        "ar": {
+          "title": "Deep Web PDF Downloader",
+          "summary": "احفظ أي ملف PDF من أي موقع ويب – صفحات الصور، والكتب التفاعلية، وقارئات ملفات PDF عبر الإنترنت",
+          "genre": "الإنتاجية",
+          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
+        },
+        "es": {
+          "title": "Deep Web PDF Downloader",
+          "summary": "Guarda cualquier PDF de cualquier sitio web: páginas de imágenes, libros interactivos y lectores de PDF en línea.",
+          "genre": "Productividad",
+          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
+        },
+        "pt": {
+          "title": "Deep Web PDF Downloader",
+          "summary": "Salve qualquer PDF de qualquer site – páginas de imagens, flipbooks e leitores de PDF online.",
+          "genre": "Produtividade",
+          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
+        },
+        "fr": {
+          "title": "Deep Web PDF Downloader",
+          "summary": "Enregistrez n'importe quel PDF depuis n'importe quel site web – pages d'images, flipbooks et lecteurs PDF en ligne",
+          "genre": "Productivité",
+          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
+        },
+        "de": {
+          "title": "Deep Web PDF Downloader",
+          "summary": "Speichern Sie beliebige PDFs von beliebigen Websites – Bildseiten, Blätterbücher und Online-PDF-Reader.",
+          "genre": "Effizienz",
+          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
+        },
+        "tr": {
+          "title": "Deep Web PDF Downloader",
+          "summary": "Herhangi bir web sitesinden herhangi bir PDF dosyasını kaydedin – resim sayfaları, dijital kitapçıklar ve çevrimiçi PDF okuyucuları",
+          "genre": "Verimlilik",
+          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
+        },
+        "ru": {
+          "title": "Deep Web PDF Downloader",
+          "summary": "Сохраняйте любые PDF-файлы с любых веб-сайтов — страницы с изображениями, электронные книги и онлайн-программы для чтения PDF.",
+          "genre": "Работа",
+          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
+        },
+        "id": {
+          "title": "Deep Web PDF Downloader",
+          "summary": "Simpan PDF apa pun dari situs web mana pun – halaman gambar, buku digital, dan pembaca PDF online.",
+          "genre": "Produktivitas",
+          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
+        },
+        "hi": {
+          "title": "Deep Web PDF Downloader",
+          "summary": "किसी भी वेबसाइट से कोई भी पीडीएफ फाइल सेव करें – इमेज पेज, फ्लिपबुक और ऑनलाइन पीडीएफ रीडर।",
+          "genre": "प्रॉडक्टिविटी",
+          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
         }
       }
     },
