@@ -1,7 +1,7 @@
 {
   "developer": "AAAAPPS",
   "developerUrl": "https://play.google.com/store/apps/developer?id=AAAAPPS",
-  "updated": "2026-12-22T10:23:33.609Z",
+  "updated": "2026-12-22T23:28:15.902Z",
   "apps": [
     {
       "id": "com.deepplan.app",
@@ -78,80 +78,6 @@
       }
     },
     {
-      "id": "com.balooters",
-      "url": "https://play.google.com/store/apps/details?id=com.balooters",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbk9-Bp9z0_Ae_7ZIKL7WDpqNk0mGsBKjkiNJq0DqrM1eelZg43_QTEjJ5Z6BsCnHpkDqLHWaEZ4njbUw3z_NpM44zl6g",
-      "installs": 2,
-      "ios": "",
-      "iosDev": "",
-      "title": "Balooters - Baloot Online",
-      "summary": "Play Baloot online, with friends over Wi-Fi &amp; Bluetooth, or vs the computer",
-      "genre": "Card",
-      "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M",
-      "i18n": {
-        "en": {
-          "title": "Balooters - Baloot Online",
-          "summary": "Play Baloot online, with friends over Wi-Fi &amp; Bluetooth, or vs the computer",
-          "genre": "Card",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M"
-        },
-        "ar": {
-          "title": "Balooters - Baloot Online",
-          "summary": "العب لعبة بالوت عبر الإنترنت، مع الأصدقاء عبر الواي فاي والبلوتوث، أو ضد الكمبيوتر",
-          "genre": "الورق",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M"
-        },
-        "es": {
-          "title": "Balooters - Baloot Online",
-          "summary": "Juega Baloot en línea, con amigos a través de Wi-Fi y Bluetooth, o contra la computadora.",
-          "genre": "Cartas",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M"
-        },
-        "pt": {
-          "title": "Balooters - Baloot Online",
-          "summary": "Jogue Baloot online com amigos via Wi-Fi e Bluetooth, ou contra o computador.",
-          "genre": "Cartas",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M"
-        },
-        "fr": {
-          "title": "Balooters - Baloot Online",
-          "summary": "Jouez à Baloot en ligne, avec vos amis via Wi-Fi et Bluetooth, ou contre l'ordinateur.",
-          "genre": "Cartes",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M"
-        },
-        "de": {
-          "title": "Balooters - Baloot Online",
-          "summary": "Spiele Baloot online, mit Freunden über WLAN und Bluetooth oder gegen den Computer.",
-          "genre": "Karten",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M"
-        },
-        "tr": {
-          "title": "Balooters - Baloot Online",
-          "summary": "Baloot oyununu arkadaşlarınızla Wi-Fi ve Bluetooth üzerinden çevrimiçi oynayın veya bilgisayara karşı oynayın.",
-          "genre": "Kart",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M"
-        },
-        "ru": {
-          "title": "Balooters - Baloot Online",
-          "summary": "Играйте в Baloot онлайн с друзьями по Wi-Fi и Bluetooth или против компьютера.",
-          "genre": "Карточные",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M"
-        },
-        "id": {
-          "title": "Balooters - Baloot Online",
-          "summary": "Mainkan Baloot secara online, bersama teman melalui Wi-Fi &amp; Bluetooth, atau melawan komputer.",
-          "genre": "Kartu",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M"
-        },
-        "hi": {
-          "title": "Balooters - Baloot Online",
-          "summary": "बालूट गेम ऑनलाइन खेलें, दोस्तों के साथ वाई-फाई और ब्लूटूथ के ज़रिए खेलें या कंप्यूटर के खिलाफ खेलें.",
-          "genre": "कार्ड",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M"
-        }
-      }
-    },
-    {
       "id": "com.pokeepro.app",
       "url": "https://play.google.com/store/apps/details?id=com.pokeepro.app",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecpha11GUnnIVKzQlgAMutDz1s1h2h7FAlRFK0_whiMHbmPQ_FRUjE26brArpGSa2WEOhFpFfzZBc2W9ZuOgkzkNvVmEOD7w",
@@ -222,6 +148,80 @@
           "summary": "फ्लोटिंग आईवी चेकर की मदद से एक ही टैप में सटीक आईवी, पीवीपी रैंक और रेड काउंटर देखें।",
           "genre": "टूल",
           "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphZZx3GS36SgT6SLfRb0jVbcBzalc4k24fcZqENn5vMUJpuD5DimSaqsoirmNzyV5CX_HZTY2Q7aGHBcrza2O_iTiTW9F8vw"
+        }
+      }
+    },
+    {
+      "id": "com.balooters",
+      "url": "https://play.google.com/store/apps/details?id=com.balooters",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbk9-Bp9z0_Ae_7ZIKL7WDpqNk0mGsBKjkiNJq0DqrM1eelZg43_QTEjJ5Z6BsCnHpkDqLHWaEZ4njbUw3z_NpM44zl6g",
+      "installs": 2,
+      "ios": "",
+      "iosDev": "",
+      "title": "Balooters - Baloot Online",
+      "summary": "Play Baloot online, with friends over Wi-Fi &amp; Bluetooth, or vs the computer",
+      "genre": "Card",
+      "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M",
+      "i18n": {
+        "en": {
+          "title": "Balooters - Baloot Online",
+          "summary": "Play Baloot online, with friends over Wi-Fi &amp; Bluetooth, or vs the computer",
+          "genre": "Card",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M"
+        },
+        "ar": {
+          "title": "Balooters - Baloot Online",
+          "summary": "العب لعبة بالوت عبر الإنترنت، مع الأصدقاء عبر الواي فاي والبلوتوث، أو ضد الكمبيوتر",
+          "genre": "الورق",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M"
+        },
+        "es": {
+          "title": "Balooters - Baloot Online",
+          "summary": "Juega Baloot en línea, con amigos a través de Wi-Fi y Bluetooth, o contra la computadora.",
+          "genre": "Cartas",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M"
+        },
+        "pt": {
+          "title": "Balooters - Baloot Online",
+          "summary": "Jogue Baloot online com amigos via Wi-Fi e Bluetooth, ou contra o computador.",
+          "genre": "Cartas",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M"
+        },
+        "fr": {
+          "title": "Balooters - Baloot Online",
+          "summary": "Jouez à Baloot en ligne, avec vos amis via Wi-Fi et Bluetooth, ou contre l'ordinateur.",
+          "genre": "Cartes",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M"
+        },
+        "de": {
+          "title": "Balooters - Baloot Online",
+          "summary": "Spiele Baloot online, mit Freunden über WLAN und Bluetooth oder gegen den Computer.",
+          "genre": "Karten",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M"
+        },
+        "tr": {
+          "title": "Balooters - Baloot Online",
+          "summary": "Baloot oyununu arkadaşlarınızla Wi-Fi ve Bluetooth üzerinden çevrimiçi oynayın veya bilgisayara karşı oynayın.",
+          "genre": "Kart",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M"
+        },
+        "ru": {
+          "title": "Balooters - Baloot Online",
+          "summary": "Играйте в Baloot онлайн с друзьями по Wi-Fi и Bluetooth или против компьютера.",
+          "genre": "Карточные",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M"
+        },
+        "id": {
+          "title": "Balooters - Baloot Online",
+          "summary": "Mainkan Baloot secara online, bersama teman melalui Wi-Fi &amp; Bluetooth, atau melawan komputer.",
+          "genre": "Kartu",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M"
+        },
+        "hi": {
+          "title": "Balooters - Baloot Online",
+          "summary": "बालूट गेम ऑनलाइन खेलें, दोस्तों के साथ वाई-फाई और ब्लूटूथ के ज़रिए खेलें या कंप्यूटर के खिलाफ खेलें.",
+          "genre": "कार्ड",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M"
         }
       }
     },
@@ -303,7 +303,7 @@
       "id": "com.deepcrosshair.app",
       "url": "https://play.google.com/store/apps/details?id=com.deepcrosshair.app",
       "icon": "https://play-lh.googleusercontent.com/L4fFyyB1EBCylqkPvqkxzQelIeFELqfQbgdDRQKwenSd_YTKluZ_3WPD0iC-Eue3w3NZP4cQTsB_-KsS1FRgaA",
-      "installs": 668,
+      "installs": 670,
       "ios": "",
       "iosDev": "",
       "title": "Deep Crosshair: Aim Overlay",
@@ -522,6 +522,80 @@
       }
     },
     {
+      "id": "com.carromaimpro.app",
+      "url": "https://play.google.com/store/apps/details?id=com.carromaimpro.app",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecpham6Qg9eM37oruwz1poHxOILNxW6eRzKEm04R1tniHKPhY4fOWSIZUtPmqkBb6zyZ66-4oB2Mx6XBlzdmqTV47lNu7ANM8",
+      "installs": 172,
+      "ios": "",
+      "iosDev": "",
+      "title": "Carrom AimPro",
+      "summary": "Aim lines for carrom: see where the striker and every piece will go.",
+      "genre": "Tools",
+      "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYxy3Sz0A2cePylmGKlh8LohHhRGq3MAXFxCZ_KVdCDzZRBlmY52E_fKb9RYrYpgfCOw49L3veixvdKGNvSw6uRVhlWdw",
+      "i18n": {
+        "en": {
+          "title": "Carrom AimPro",
+          "summary": "Aim lines for carrom: see where the striker and every piece will go.",
+          "genre": "Tools",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYxy3Sz0A2cePylmGKlh8LohHhRGq3MAXFxCZ_KVdCDzZRBlmY52E_fKb9RYrYpgfCOw49L3veixvdKGNvSw6uRVhlWdw"
+        },
+        "ar": {
+          "title": "Carrom AimPro",
+          "summary": "خطوط التصويب في لعبة الكاروم: انظر إلى أين ستذهب المضربة وكل قطعة.",
+          "genre": "الأدوات",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYxy3Sz0A2cePylmGKlh8LohHhRGq3MAXFxCZ_KVdCDzZRBlmY52E_fKb9RYrYpgfCOw49L3veixvdKGNvSw6uRVhlWdw"
+        },
+        "es": {
+          "title": "Carrom AimPro",
+          "summary": "Líneas de puntería para el carrom: visualiza hacia dónde se dirigirán el percutor y cada pieza.",
+          "genre": "Herramientas",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYxy3Sz0A2cePylmGKlh8LohHhRGq3MAXFxCZ_KVdCDzZRBlmY52E_fKb9RYrYpgfCOw49L3veixvdKGNvSw6uRVhlWdw"
+        },
+        "pt": {
+          "title": "Carrom AimPro",
+          "summary": "Linhas de mira no carrom: veja para onde o atacante e cada peça irão.",
+          "genre": "Ferramentas",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYxy3Sz0A2cePylmGKlh8LohHhRGq3MAXFxCZ_KVdCDzZRBlmY52E_fKb9RYrYpgfCOw49L3veixvdKGNvSw6uRVhlWdw"
+        },
+        "fr": {
+          "title": "Carrom AimPro",
+          "summary": "Lignes de visée au carrom : visualisez l’emplacement du palet et de chaque pièce.",
+          "genre": "Outils",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYxy3Sz0A2cePylmGKlh8LohHhRGq3MAXFxCZ_KVdCDzZRBlmY52E_fKb9RYrYpgfCOw49L3veixvdKGNvSw6uRVhlWdw"
+        },
+        "de": {
+          "title": "Carrom AimPro",
+          "summary": "Ziellinien beim Carrom: Sieh dir an, wo der Spielstein und alle anderen Figuren landen werden.",
+          "genre": "Tools",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYxy3Sz0A2cePylmGKlh8LohHhRGq3MAXFxCZ_KVdCDzZRBlmY52E_fKb9RYrYpgfCOw49L3veixvdKGNvSw6uRVhlWdw"
+        },
+        "tr": {
+          "title": "Carrom AimPro",
+          "summary": "Carrom oyununda hedef çizgileri: Vurucu taşın ve her bir taşın nereye gideceğini görün.",
+          "genre": "Araçlar",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYxy3Sz0A2cePylmGKlh8LohHhRGq3MAXFxCZ_KVdCDzZRBlmY52E_fKb9RYrYpgfCOw49L3veixvdKGNvSw6uRVhlWdw"
+        },
+        "ru": {
+          "title": "Carrom AimPro",
+          "summary": "В карроме ориентируйтесь на линии удара: следите за тем, куда полетит биток и каждая другая фигура.",
+          "genre": "Инструменты",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYxy3Sz0A2cePylmGKlh8LohHhRGq3MAXFxCZ_KVdCDzZRBlmY52E_fKb9RYrYpgfCOw49L3veixvdKGNvSw6uRVhlWdw"
+        },
+        "id": {
+          "title": "Carrom AimPro",
+          "summary": "Garis bidik untuk permainan karambol: lihat ke mana pemukul dan setiap bidak akan pergi.",
+          "genre": "Alat ",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYxy3Sz0A2cePylmGKlh8LohHhRGq3MAXFxCZ_KVdCDzZRBlmY52E_fKb9RYrYpgfCOw49L3veixvdKGNvSw6uRVhlWdw"
+        },
+        "hi": {
+          "title": "Carrom AimPro",
+          "summary": "कैरम के लिए लक्ष्य रेखाएँ: देखें कि स्ट्राइकर और हर मोहरा कहाँ जाएगा।",
+          "genre": "टूल",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYxy3Sz0A2cePylmGKlh8LohHhRGq3MAXFxCZ_KVdCDzZRBlmY52E_fKb9RYrYpgfCOw49L3veixvdKGNvSw6uRVhlWdw"
+        }
+      }
+    },
+    {
       "id": "com.telegroupadmin.app",
       "url": "https://play.google.com/store/apps/details?id=com.telegroupadmin.app",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZb_UneVDhv1u6haV_MHN-Gwtm_m0TESa0N7UvaU7tFxb3tAndgcb8D60_ztzIufscRE16-bsqyxVti57BPm8p8nDz7PGWl",
@@ -666,80 +740,6 @@
           "summary": "किसी भी वेबसाइट से कोई भी पीडीएफ फाइल सेव करें – इमेज पेज, फ्लिपबुक और ऑनलाइन पीडीएफ रीडर।",
           "genre": "प्रॉडक्टिविटी",
           "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
-        }
-      }
-    },
-    {
-      "id": "com.carromaimpro.app",
-      "url": "https://play.google.com/store/apps/details?id=com.carromaimpro.app",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecpham6Qg9eM37oruwz1poHxOILNxW6eRzKEm04R1tniHKPhY4fOWSIZUtPmqkBb6zyZ66-4oB2Mx6XBlzdmqTV47lNu7ANM8",
-      "installs": 171,
-      "ios": "",
-      "iosDev": "",
-      "title": "Carrom AimPro",
-      "summary": "Aim lines for carrom: see where the striker and every piece will go.",
-      "genre": "Tools",
-      "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYxy3Sz0A2cePylmGKlh8LohHhRGq3MAXFxCZ_KVdCDzZRBlmY52E_fKb9RYrYpgfCOw49L3veixvdKGNvSw6uRVhlWdw",
-      "i18n": {
-        "en": {
-          "title": "Carrom AimPro",
-          "summary": "Aim lines for carrom: see where the striker and every piece will go.",
-          "genre": "Tools",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYxy3Sz0A2cePylmGKlh8LohHhRGq3MAXFxCZ_KVdCDzZRBlmY52E_fKb9RYrYpgfCOw49L3veixvdKGNvSw6uRVhlWdw"
-        },
-        "ar": {
-          "title": "Carrom AimPro",
-          "summary": "خطوط التصويب في لعبة الكاروم: انظر إلى أين ستذهب المضربة وكل قطعة.",
-          "genre": "الأدوات",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYxy3Sz0A2cePylmGKlh8LohHhRGq3MAXFxCZ_KVdCDzZRBlmY52E_fKb9RYrYpgfCOw49L3veixvdKGNvSw6uRVhlWdw"
-        },
-        "es": {
-          "title": "Carrom AimPro",
-          "summary": "Líneas de puntería para el carrom: visualiza hacia dónde se dirigirán el percutor y cada pieza.",
-          "genre": "Herramientas",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYxy3Sz0A2cePylmGKlh8LohHhRGq3MAXFxCZ_KVdCDzZRBlmY52E_fKb9RYrYpgfCOw49L3veixvdKGNvSw6uRVhlWdw"
-        },
-        "pt": {
-          "title": "Carrom AimPro",
-          "summary": "Linhas de mira no carrom: veja para onde o atacante e cada peça irão.",
-          "genre": "Ferramentas",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYxy3Sz0A2cePylmGKlh8LohHhRGq3MAXFxCZ_KVdCDzZRBlmY52E_fKb9RYrYpgfCOw49L3veixvdKGNvSw6uRVhlWdw"
-        },
-        "fr": {
-          "title": "Carrom AimPro",
-          "summary": "Lignes de visée au carrom : visualisez l’emplacement du palet et de chaque pièce.",
-          "genre": "Outils",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYxy3Sz0A2cePylmGKlh8LohHhRGq3MAXFxCZ_KVdCDzZRBlmY52E_fKb9RYrYpgfCOw49L3veixvdKGNvSw6uRVhlWdw"
-        },
-        "de": {
-          "title": "Carrom AimPro",
-          "summary": "Ziellinien beim Carrom: Sieh dir an, wo der Spielstein und alle anderen Figuren landen werden.",
-          "genre": "Tools",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYxy3Sz0A2cePylmGKlh8LohHhRGq3MAXFxCZ_KVdCDzZRBlmY52E_fKb9RYrYpgfCOw49L3veixvdKGNvSw6uRVhlWdw"
-        },
-        "tr": {
-          "title": "Carrom AimPro",
-          "summary": "Carrom oyununda hedef çizgileri: Vurucu taşın ve her bir taşın nereye gideceğini görün.",
-          "genre": "Araçlar",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYxy3Sz0A2cePylmGKlh8LohHhRGq3MAXFxCZ_KVdCDzZRBlmY52E_fKb9RYrYpgfCOw49L3veixvdKGNvSw6uRVhlWdw"
-        },
-        "ru": {
-          "title": "Carrom AimPro",
-          "summary": "В карроме ориентируйтесь на линии удара: следите за тем, куда полетит биток и каждая другая фигура.",
-          "genre": "Инструменты",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYxy3Sz0A2cePylmGKlh8LohHhRGq3MAXFxCZ_KVdCDzZRBlmY52E_fKb9RYrYpgfCOw49L3veixvdKGNvSw6uRVhlWdw"
-        },
-        "id": {
-          "title": "Carrom AimPro",
-          "summary": "Garis bidik untuk permainan karambol: lihat ke mana pemukul dan setiap bidak akan pergi.",
-          "genre": "Alat ",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYxy3Sz0A2cePylmGKlh8LohHhRGq3MAXFxCZ_KVdCDzZRBlmY52E_fKb9RYrYpgfCOw49L3veixvdKGNvSw6uRVhlWdw"
-        },
-        "hi": {
-          "title": "Carrom AimPro",
-          "summary": "कैरम के लिए लक्ष्य रेखाएँ: देखें कि स्ट्राइकर और हर मोहरा कहाँ जाएगा।",
-          "genre": "टूल",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYxy3Sz0A2cePylmGKlh8LohHhRGq3MAXFxCZ_KVdCDzZRBlmY52E_fKb9RYrYpgfCOw49L3veixvdKGNvSw6uRVhlWdw"
         }
       }
     },
