@@ -1,13 +1,13 @@
 {
   "developer": "AAAAPPS",
   "developerUrl": "https://play.google.com/store/apps/developer?id=AAAAPPS",
-  "updated": "2026-12-22T01:57:50.937Z",
+  "updated": "2026-12-22T10:23:33.609Z",
   "apps": [
     {
       "id": "com.deepplan.app",
       "url": "https://play.google.com/store/apps/details?id=com.deepplan.app",
       "icon": "https://play-lh.googleusercontent.com/IGUYeZXvI7MbiGP8eUp1S_ntByHWOVw647ilxrfcbiS3EbdVX-i6FKjhD8AyHEXbJuXWZtRmHV5MNv2P0Wdu3A",
-      "installs": 250,
+      "installs": 252,
       "ios": "https://apps.apple.com/app/id6845247119",
       "iosDev": "https://apps.apple.com/developer/id6843651273",
       "title": "DEEP Plan: 3D Floor Plan Maker",
@@ -152,80 +152,6 @@
       }
     },
     {
-      "id": "com.machdm.app",
-      "url": "https://play.google.com/store/apps/details?id=com.machdm.app",
-      "icon": "https://play-lh.googleusercontent.com/ouUvMdmNm8ZBaf-JpQti9u9EvWIhX5pXuVXKso5mntUSo6FmRP-Y2fzhUzQC3Q1_M2UFmD_Gz410l-dMvYLr",
-      "installs": 142,
-      "ios": "",
-      "iosDev": "",
-      "title": "Deep Video Downloader & saver",
-      "summary": "Pro video downloader. New tech finds every video on the page, fast &amp; ad-free.",
-      "genre": "Tools",
-      "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y",
-      "i18n": {
-        "en": {
-          "title": "Deep Video Downloader & saver",
-          "summary": "Pro video downloader. New tech finds every video on the page, fast &amp; ad-free.",
-          "genre": "Tools",
-          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
-        },
-        "ar": {
-          "title": "Deep Video Downloader & saver",
-          "summary": "برنامج تنزيل فيديوهات احترافي. تقنية جديدة تعثر على كل فيديو في الصفحة، بسرعة وبدون إعلانات.",
-          "genre": "الأدوات",
-          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
-        },
-        "es": {
-          "title": "Deep Video Downloader & saver",
-          "summary": "Descargador de vídeos profesional. La nueva tecnología encuentra todos los vídeos de la página, de forma rápida y sin anuncios.",
-          "genre": "Herramientas",
-          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
-        },
-        "pt": {
-          "title": "Deep Video Downloader & saver",
-          "summary": "Baixador de vídeos profissional. Nova tecnologia encontra todos os vídeos da página, rápido e sem anúncios.",
-          "genre": "Ferramentas",
-          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
-        },
-        "fr": {
-          "title": "Deep Video Downloader & saver",
-          "summary": "Téléchargeur de vidéos professionnel. Une nouvelle technologie trouve toutes les vidéos de la page, rapidement et sans publicité.",
-          "genre": "Outils",
-          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
-        },
-        "de": {
-          "title": "Deep Video Downloader & saver",
-          "summary": "Professioneller Video-Downloader. Dank neuester Technologie findet er jedes Video auf der Seite – schnell und werbefrei.",
-          "genre": "Tools",
-          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
-        },
-        "tr": {
-          "title": "Deep Video Downloader & saver",
-          "summary": "Profesyonel video indirme programı. Yeni teknoloji, sayfadaki her videoyu hızlı ve reklamsız bir şekilde bulur.",
-          "genre": "Araçlar",
-          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
-        },
-        "ru": {
-          "title": "Deep Video Downloader & saver",
-          "summary": "Профессиональный загрузчик видео. Новые технологии быстро и без рекламы находят все видео на странице.",
-          "genre": "Инструменты",
-          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
-        },
-        "id": {
-          "title": "Deep Video Downloader & saver",
-          "summary": "Pengunduh video profesional. Teknologi baru menemukan setiap video di halaman, cepat &amp; tanpa iklan.",
-          "genre": "Alat ",
-          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
-        },
-        "hi": {
-          "title": "Deep Video Downloader & saver",
-          "summary": "प्रो वीडियो डाउनलोडर। नई तकनीक पेज पर मौजूद सभी वीडियो को तेजी से और बिना विज्ञापन के ढूंढ निकालती है।",
-          "genre": "टूल",
-          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
-        }
-      }
-    },
-    {
       "id": "com.pokeepro.app",
       "url": "https://play.google.com/store/apps/details?id=com.pokeepro.app",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecpha11GUnnIVKzQlgAMutDz1s1h2h7FAlRFK0_whiMHbmPQ_FRUjE26brArpGSa2WEOhFpFfzZBc2W9ZuOgkzkNvVmEOD7w",
@@ -300,10 +226,84 @@
       }
     },
     {
+      "id": "com.machdm.app",
+      "url": "https://play.google.com/store/apps/details?id=com.machdm.app",
+      "icon": "https://play-lh.googleusercontent.com/ouUvMdmNm8ZBaf-JpQti9u9EvWIhX5pXuVXKso5mntUSo6FmRP-Y2fzhUzQC3Q1_M2UFmD_Gz410l-dMvYLr",
+      "installs": 142,
+      "ios": "",
+      "iosDev": "",
+      "title": "Deep Video Downloader & saver",
+      "summary": "Pro video downloader. New tech finds every video on the page, fast &amp; ad-free.",
+      "genre": "Tools",
+      "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y",
+      "i18n": {
+        "en": {
+          "title": "Deep Video Downloader & saver",
+          "summary": "Pro video downloader. New tech finds every video on the page, fast &amp; ad-free.",
+          "genre": "Tools",
+          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
+        },
+        "ar": {
+          "title": "Deep Video Downloader & saver",
+          "summary": "برنامج تنزيل فيديوهات احترافي. تقنية جديدة تعثر على كل فيديو في الصفحة، بسرعة وبدون إعلانات.",
+          "genre": "الأدوات",
+          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
+        },
+        "es": {
+          "title": "Deep Video Downloader & saver",
+          "summary": "Descargador de vídeos profesional. La nueva tecnología encuentra todos los vídeos de la página, de forma rápida y sin anuncios.",
+          "genre": "Herramientas",
+          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
+        },
+        "pt": {
+          "title": "Deep Video Downloader & saver",
+          "summary": "Baixador de vídeos profissional. Nova tecnologia encontra todos os vídeos da página, rápido e sem anúncios.",
+          "genre": "Ferramentas",
+          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
+        },
+        "fr": {
+          "title": "Deep Video Downloader & saver",
+          "summary": "Téléchargeur de vidéos professionnel. Une nouvelle technologie trouve toutes les vidéos de la page, rapidement et sans publicité.",
+          "genre": "Outils",
+          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
+        },
+        "de": {
+          "title": "Deep Video Downloader & saver",
+          "summary": "Professioneller Video-Downloader. Dank neuester Technologie findet er jedes Video auf der Seite – schnell und werbefrei.",
+          "genre": "Tools",
+          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
+        },
+        "tr": {
+          "title": "Deep Video Downloader & saver",
+          "summary": "Profesyonel video indirme programı. Yeni teknoloji, sayfadaki her videoyu hızlı ve reklamsız bir şekilde bulur.",
+          "genre": "Araçlar",
+          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
+        },
+        "ru": {
+          "title": "Deep Video Downloader & saver",
+          "summary": "Профессиональный загрузчик видео. Новые технологии быстро и без рекламы находят все видео на странице.",
+          "genre": "Инструменты",
+          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
+        },
+        "id": {
+          "title": "Deep Video Downloader & saver",
+          "summary": "Pengunduh video profesional. Teknologi baru menemukan setiap video di halaman, cepat &amp; tanpa iklan.",
+          "genre": "Alat ",
+          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
+        },
+        "hi": {
+          "title": "Deep Video Downloader & saver",
+          "summary": "प्रो वीडियो डाउनलोडर। नई तकनीक पेज पर मौजूद सभी वीडियो को तेजी से और बिना विज्ञापन के ढूंढ निकालती है।",
+          "genre": "टूल",
+          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
+        }
+      }
+    },
+    {
       "id": "com.deepcrosshair.app",
       "url": "https://play.google.com/store/apps/details?id=com.deepcrosshair.app",
       "icon": "https://play-lh.googleusercontent.com/L4fFyyB1EBCylqkPvqkxzQelIeFELqfQbgdDRQKwenSd_YTKluZ_3WPD0iC-Eue3w3NZP4cQTsB_-KsS1FRgaA",
-      "installs": 655,
+      "installs": 668,
       "ios": "",
       "iosDev": "",
       "title": "Deep Crosshair: Aim Overlay",
@@ -377,7 +377,7 @@
       "id": "com.deeplauncher.app",
       "url": "https://play.google.com/store/apps/details?id=com.deeplauncher.app",
       "icon": "https://play-lh.googleusercontent.com/FOteJDZOZe4QCbJwgjHdV8WWp1MnR17o7TjHC79dpmyuXd886W-IEDwIbj9x96GirlsEQ_SRyqmRMWvRy_V4dw",
-      "installs": 904,
+      "installs": 934,
       "ios": "",
       "iosDev": "",
       "title": "Deep Launcher: Light & Fast",
@@ -451,7 +451,7 @@
       "id": "com.deepoffice.app",
       "url": "https://play.google.com/store/apps/details?id=com.deepoffice.app",
       "icon": "https://play-lh.googleusercontent.com/NaXZCHFekrojiJKImSo6zsfpHEOO4OWvDQp64NvxCzUR0x9nz1c_HlVyNBBQVbKHem5zSJIaokRkLJ0ib-CH",
-      "installs": 16,
+      "installs": 17,
       "ios": "https://apps.apple.com/app/id6845001805",
       "iosDev": "https://apps.apple.com/developer/id6843651273",
       "title": "Deep Office: Viewer & Editor",
@@ -673,7 +673,7 @@
       "id": "com.carromaimpro.app",
       "url": "https://play.google.com/store/apps/details?id=com.carromaimpro.app",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecpham6Qg9eM37oruwz1poHxOILNxW6eRzKEm04R1tniHKPhY4fOWSIZUtPmqkBb6zyZ66-4oB2Mx6XBlzdmqTV47lNu7ANM8",
-      "installs": 74,
+      "installs": 171,
       "ios": "",
       "iosDev": "",
       "title": "Carrom AimPro",
@@ -747,7 +747,7 @@
       "id": "com.deepiptv.app",
       "url": "https://play.google.com/store/apps/details?id=com.deepiptv.app",
       "icon": "https://play-lh.googleusercontent.com/zGUaOoCd9lDLSxgKqjNoe3tHAhhOZeLXL8yRXO-DRPY97JV-cl3fqTR5aLH-DF-kp2pBmFAL-f4ETa6rb8RivTc",
-      "installs": 16,
+      "installs": 17,
       "ios": "",
       "iosDev": "",
       "title": "DEEP IPTV",
@@ -821,7 +821,7 @@
       "id": "com.extranotibar.app",
       "url": "https://play.google.com/store/apps/details?id=com.extranotibar.app",
       "icon": "https://play-lh.googleusercontent.com/QSUU8XFgk_SF5XSxQirhfRJ_-SCShFEzANB1vs6AzkIr7NrgVI5bGdeqwCA31XxulAYV7LOZIAQHWTF-hqG0fA",
-      "installs": 56,
+      "installs": 60,
       "ios": "",
       "iosDev": "",
       "title": "Extra Notification Bar",
