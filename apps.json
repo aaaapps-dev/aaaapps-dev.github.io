@@ -1,7 +1,7 @@
 {
   "developer": "AAAAPPS",
   "developerUrl": "https://play.google.com/store/apps/developer?id=AAAAPPS",
-  "updated": "2026-12-23T17:33:14.855Z",
+  "updated": "2026-12-24T06:03:31.589Z",
   "apps": [
     {
       "id": "com.deepplan.app",
@@ -78,80 +78,6 @@
       }
     },
     {
-      "id": "com.pokeepro.app",
-      "url": "https://play.google.com/store/apps/details?id=com.pokeepro.app",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecpha11GUnnIVKzQlgAMutDz1s1h2h7FAlRFK0_whiMHbmPQ_FRUjE26brArpGSa2WEOhFpFfzZBc2W9ZuOgkzkNvVmEOD7w",
-      "installs": 0,
-      "ios": "",
-      "iosDev": "",
-      "title": "PokeePro: IV & PvP Checker",
-      "summary": "Exact IVs, PvP ranks and raid counters in one tap with a floating IV checker.",
-      "genre": "Tools",
-      "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphZZx3GS36SgT6SLfRb0jVbcBzalc4k24fcZqENn5vMUJpuD5DimSaqsoirmNzyV5CX_HZTY2Q7aGHBcrza2O_iTiTW9F8vw",
-      "i18n": {
-        "en": {
-          "title": "PokeePro: IV & PvP Checker",
-          "summary": "Exact IVs, PvP ranks and raid counters in one tap with a floating IV checker.",
-          "genre": "Tools",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphZZx3GS36SgT6SLfRb0jVbcBzalc4k24fcZqENn5vMUJpuD5DimSaqsoirmNzyV5CX_HZTY2Q7aGHBcrza2O_iTiTW9F8vw"
-        },
-        "ar": {
-          "title": "PokeePro: IV & PvP Checker",
-          "summary": "احصل على قيم IV الدقيقة، ورتب PvP، وعدادات الغارات بنقرة واحدة باستخدام مدقق IV العائم.",
-          "genre": "الأدوات",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphZZx3GS36SgT6SLfRb0jVbcBzalc4k24fcZqENn5vMUJpuD5DimSaqsoirmNzyV5CX_HZTY2Q7aGHBcrza2O_iTiTW9F8vw"
-        },
-        "es": {
-          "title": "PokeePro: IV & PvP Checker",
-          "summary": "Valores IV exactos, rangos PvP y contadores de incursiones en un solo toque con un verificador de IV flotante.",
-          "genre": "Herramientas",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphZZx3GS36SgT6SLfRb0jVbcBzalc4k24fcZqENn5vMUJpuD5DimSaqsoirmNzyV5CX_HZTY2Q7aGHBcrza2O_iTiTW9F8vw"
-        },
-        "pt": {
-          "title": "PokeePro: IV & PvP Checker",
-          "summary": "IVs exatos, classificações PvP e contadores de raids em um único toque com um verificador de IVs flutuante.",
-          "genre": "Ferramentas",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphZZx3GS36SgT6SLfRb0jVbcBzalc4k24fcZqENn5vMUJpuD5DimSaqsoirmNzyV5CX_HZTY2Q7aGHBcrza2O_iTiTW9F8vw"
-        },
-        "fr": {
-          "title": "PokeePro: IV & PvP Checker",
-          "summary": "Accédez en un clic aux IV exacts, aux rangs PvP et aux compteurs de raids grâce à un vérificateur d'IV flottant.",
-          "genre": "Outils",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphZZx3GS36SgT6SLfRb0jVbcBzalc4k24fcZqENn5vMUJpuD5DimSaqsoirmNzyV5CX_HZTY2Q7aGHBcrza2O_iTiTW9F8vw"
-        },
-        "de": {
-          "title": "PokeePro: IV & PvP Checker",
-          "summary": "Exakte IV-Werte, PvP-Ränge und Raid-Zähler mit einem Fingertipp dank schwebendem IV-Prüfer.",
-          "genre": "Tools",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphZZx3GS36SgT6SLfRb0jVbcBzalc4k24fcZqENn5vMUJpuD5DimSaqsoirmNzyV5CX_HZTY2Q7aGHBcrza2O_iTiTW9F8vw"
-        },
-        "tr": {
-          "title": "PokeePro: IV & PvP Checker",
-          "summary": "Yüzen IV denetleyicisi ile tek dokunuşla kesin IV değerlerine, PvP sıralamalarına ve baskın sayaçlarına ulaşın.",
-          "genre": "Araçlar",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphZZx3GS36SgT6SLfRb0jVbcBzalc4k24fcZqENn5vMUJpuD5DimSaqsoirmNzyV5CX_HZTY2Q7aGHBcrza2O_iTiTW9F8vw"
-        },
-        "ru": {
-          "title": "PokeePro: IV & PvP Checker",
-          "summary": "Точные значения IV, ранги в PvP и счетчики рейдов в одно касание с плавающим индикатором IV.",
-          "genre": "Инструменты",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphZZx3GS36SgT6SLfRb0jVbcBzalc4k24fcZqENn5vMUJpuD5DimSaqsoirmNzyV5CX_HZTY2Q7aGHBcrza2O_iTiTW9F8vw"
-        },
-        "id": {
-          "title": "PokeePro: IV & PvP Checker",
-          "summary": "Informasi IV yang tepat, peringkat PvP, dan penghitung raid dalam satu sentuhan dengan pemeriksa IV mengambang.",
-          "genre": "Alat ",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphZZx3GS36SgT6SLfRb0jVbcBzalc4k24fcZqENn5vMUJpuD5DimSaqsoirmNzyV5CX_HZTY2Q7aGHBcrza2O_iTiTW9F8vw"
-        },
-        "hi": {
-          "title": "PokeePro: IV & PvP Checker",
-          "summary": "फ्लोटिंग आईवी चेकर की मदद से एक ही टैप में सटीक आईवी, पीवीपी रैंक और रेड काउंटर देखें।",
-          "genre": "टूल",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphZZx3GS36SgT6SLfRb0jVbcBzalc4k24fcZqENn5vMUJpuD5DimSaqsoirmNzyV5CX_HZTY2Q7aGHBcrza2O_iTiTW9F8vw"
-        }
-      }
-    },
-    {
       "id": "com.balooters",
       "url": "https://play.google.com/store/apps/details?id=com.balooters",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbk9-Bp9z0_Ae_7ZIKL7WDpqNk0mGsBKjkiNJq0DqrM1eelZg43_QTEjJ5Z6BsCnHpkDqLHWaEZ4njbUw3z_NpM44zl6g",
@@ -222,6 +148,80 @@
           "summary": "बालूट गेम ऑनलाइन खेलें, दोस्तों के साथ वाई-फाई और ब्लूटूथ के ज़रिए खेलें या कंप्यूटर के खिलाफ खेलें.",
           "genre": "कार्ड",
           "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M"
+        }
+      }
+    },
+    {
+      "id": "com.pokeepro.app",
+      "url": "https://play.google.com/store/apps/details?id=com.pokeepro.app",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecpha11GUnnIVKzQlgAMutDz1s1h2h7FAlRFK0_whiMHbmPQ_FRUjE26brArpGSa2WEOhFpFfzZBc2W9ZuOgkzkNvVmEOD7w",
+      "installs": 0,
+      "ios": "",
+      "iosDev": "",
+      "title": "PokeePro: IV & PvP Checker",
+      "summary": "Exact IVs, PvP ranks and raid counters in one tap with a floating IV checker.",
+      "genre": "Tools",
+      "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphZZx3GS36SgT6SLfRb0jVbcBzalc4k24fcZqENn5vMUJpuD5DimSaqsoirmNzyV5CX_HZTY2Q7aGHBcrza2O_iTiTW9F8vw",
+      "i18n": {
+        "en": {
+          "title": "PokeePro: IV & PvP Checker",
+          "summary": "Exact IVs, PvP ranks and raid counters in one tap with a floating IV checker.",
+          "genre": "Tools",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphZZx3GS36SgT6SLfRb0jVbcBzalc4k24fcZqENn5vMUJpuD5DimSaqsoirmNzyV5CX_HZTY2Q7aGHBcrza2O_iTiTW9F8vw"
+        },
+        "ar": {
+          "title": "PokeePro: IV & PvP Checker",
+          "summary": "احصل على قيم IV الدقيقة، ورتب PvP، وعدادات الغارات بنقرة واحدة باستخدام مدقق IV العائم.",
+          "genre": "الأدوات",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphZZx3GS36SgT6SLfRb0jVbcBzalc4k24fcZqENn5vMUJpuD5DimSaqsoirmNzyV5CX_HZTY2Q7aGHBcrza2O_iTiTW9F8vw"
+        },
+        "es": {
+          "title": "PokeePro: IV & PvP Checker",
+          "summary": "Valores IV exactos, rangos PvP y contadores de incursiones en un solo toque con un verificador de IV flotante.",
+          "genre": "Herramientas",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphZZx3GS36SgT6SLfRb0jVbcBzalc4k24fcZqENn5vMUJpuD5DimSaqsoirmNzyV5CX_HZTY2Q7aGHBcrza2O_iTiTW9F8vw"
+        },
+        "pt": {
+          "title": "PokeePro: IV & PvP Checker",
+          "summary": "IVs exatos, classificações PvP e contadores de raids em um único toque com um verificador de IVs flutuante.",
+          "genre": "Ferramentas",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphZZx3GS36SgT6SLfRb0jVbcBzalc4k24fcZqENn5vMUJpuD5DimSaqsoirmNzyV5CX_HZTY2Q7aGHBcrza2O_iTiTW9F8vw"
+        },
+        "fr": {
+          "title": "PokeePro: IV & PvP Checker",
+          "summary": "Accédez en un clic aux IV exacts, aux rangs PvP et aux compteurs de raids grâce à un vérificateur d'IV flottant.",
+          "genre": "Outils",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphZZx3GS36SgT6SLfRb0jVbcBzalc4k24fcZqENn5vMUJpuD5DimSaqsoirmNzyV5CX_HZTY2Q7aGHBcrza2O_iTiTW9F8vw"
+        },
+        "de": {
+          "title": "PokeePro: IV & PvP Checker",
+          "summary": "Exakte IV-Werte, PvP-Ränge und Raid-Zähler mit einem Fingertipp dank schwebendem IV-Prüfer.",
+          "genre": "Tools",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphZZx3GS36SgT6SLfRb0jVbcBzalc4k24fcZqENn5vMUJpuD5DimSaqsoirmNzyV5CX_HZTY2Q7aGHBcrza2O_iTiTW9F8vw"
+        },
+        "tr": {
+          "title": "PokeePro: IV & PvP Checker",
+          "summary": "Yüzen IV denetleyicisi ile tek dokunuşla kesin IV değerlerine, PvP sıralamalarına ve baskın sayaçlarına ulaşın.",
+          "genre": "Araçlar",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphZZx3GS36SgT6SLfRb0jVbcBzalc4k24fcZqENn5vMUJpuD5DimSaqsoirmNzyV5CX_HZTY2Q7aGHBcrza2O_iTiTW9F8vw"
+        },
+        "ru": {
+          "title": "PokeePro: IV & PvP Checker",
+          "summary": "Точные значения IV, ранги в PvP и счетчики рейдов в одно касание с плавающим индикатором IV.",
+          "genre": "Инструменты",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphZZx3GS36SgT6SLfRb0jVbcBzalc4k24fcZqENn5vMUJpuD5DimSaqsoirmNzyV5CX_HZTY2Q7aGHBcrza2O_iTiTW9F8vw"
+        },
+        "id": {
+          "title": "PokeePro: IV & PvP Checker",
+          "summary": "Informasi IV yang tepat, peringkat PvP, dan penghitung raid dalam satu sentuhan dengan pemeriksa IV mengambang.",
+          "genre": "Alat ",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphZZx3GS36SgT6SLfRb0jVbcBzalc4k24fcZqENn5vMUJpuD5DimSaqsoirmNzyV5CX_HZTY2Q7aGHBcrza2O_iTiTW9F8vw"
+        },
+        "hi": {
+          "title": "PokeePro: IV & PvP Checker",
+          "summary": "फ्लोटिंग आईवी चेकर की मदद से एक ही टैप में सटीक आईवी, पीवीपी रैंक और रेड काउंटर देखें।",
+          "genre": "टूल",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphZZx3GS36SgT6SLfRb0jVbcBzalc4k24fcZqENn5vMUJpuD5DimSaqsoirmNzyV5CX_HZTY2Q7aGHBcrza2O_iTiTW9F8vw"
         }
       }
     },
@@ -377,7 +377,7 @@
       "id": "com.deeplauncher.app",
       "url": "https://play.google.com/store/apps/details?id=com.deeplauncher.app",
       "icon": "https://play-lh.googleusercontent.com/FOteJDZOZe4QCbJwgjHdV8WWp1MnR17o7TjHC79dpmyuXd886W-IEDwIbj9x96GirlsEQ_SRyqmRMWvRy_V4dw",
-      "installs": 964,
+      "installs": 985,
       "ios": "",
       "iosDev": "",
       "title": "Deep Launcher: Light & Fast",
@@ -518,6 +518,80 @@
           "summary": "ऑल-इन-वन ऑफिस: वर्ड, एक्सेल, पॉवरपॉइंट और पीडीएफ में संपादन करें। स्कैन करें, हस्ताक्षर करें, ओसीआर का उपयोग करें। कोई विज्ञापन नहीं!",
           "genre": "प्रॉडक्टिविटी",
           "featureGraphic": "https://play-lh.googleusercontent.com/Lx-uNzbUkmvuP1rQCE8xBNTe5w9Z_lsaH2rN_h_T8czCyMWBRUiW6CGIKYmRciWi-jmJQdMjKH25nzGM0uIN8A"
+        }
+      }
+    },
+    {
+      "id": "com.deeppdfdownloader.app",
+      "url": "https://play.google.com/store/apps/details?id=com.deeppdfdownloader.app",
+      "icon": "https://play-lh.googleusercontent.com/FiHF9rWkWLgR5mPfli8-CUGIqi8xBOj46H0Y_x05yBMughJANhSvYBMsziDLc2jUSymBHlxvRULc51c-hmibrg",
+      "installs": 17,
+      "ios": "",
+      "iosDev": "",
+      "title": "Deep Web PDF Downloader",
+      "summary": "Save any PDF from any website – image pages, flipbooks &amp; online PDF readers",
+      "genre": "Productivity",
+      "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA",
+      "i18n": {
+        "en": {
+          "title": "Deep Web PDF Downloader",
+          "summary": "Save any PDF from any website – image pages, flipbooks &amp; online PDF readers",
+          "genre": "Productivity",
+          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
+        },
+        "ar": {
+          "title": "Deep Web PDF Downloader",
+          "summary": "احفظ أي ملف PDF من أي موقع ويب – صفحات الصور، والكتب التفاعلية، وقارئات ملفات PDF عبر الإنترنت",
+          "genre": "الإنتاجية",
+          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
+        },
+        "es": {
+          "title": "Deep Web PDF Downloader",
+          "summary": "Guarda cualquier PDF de cualquier sitio web: páginas de imágenes, libros interactivos y lectores de PDF en línea.",
+          "genre": "Productividad",
+          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
+        },
+        "pt": {
+          "title": "Deep Web PDF Downloader",
+          "summary": "Salve qualquer PDF de qualquer site – páginas de imagens, flipbooks e leitores de PDF online.",
+          "genre": "Produtividade",
+          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
+        },
+        "fr": {
+          "title": "Deep Web PDF Downloader",
+          "summary": "Enregistrez n'importe quel PDF depuis n'importe quel site web – pages d'images, flipbooks et lecteurs PDF en ligne",
+          "genre": "Productivité",
+          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
+        },
+        "de": {
+          "title": "Deep Web PDF Downloader",
+          "summary": "Speichern Sie beliebige PDFs von beliebigen Websites – Bildseiten, Blätterbücher und Online-PDF-Reader.",
+          "genre": "Effizienz",
+          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
+        },
+        "tr": {
+          "title": "Deep Web PDF Downloader",
+          "summary": "Herhangi bir web sitesinden herhangi bir PDF dosyasını kaydedin – resim sayfaları, dijital kitapçıklar ve çevrimiçi PDF okuyucuları",
+          "genre": "Verimlilik",
+          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
+        },
+        "ru": {
+          "title": "Deep Web PDF Downloader",
+          "summary": "Сохраняйте любые PDF-файлы с любых веб-сайтов — страницы с изображениями, электронные книги и онлайн-программы для чтения PDF.",
+          "genre": "Работа",
+          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
+        },
+        "id": {
+          "title": "Deep Web PDF Downloader",
+          "summary": "Simpan PDF apa pun dari situs web mana pun – halaman gambar, buku digital, dan pembaca PDF online.",
+          "genre": "Produktivitas",
+          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
+        },
+        "hi": {
+          "title": "Deep Web PDF Downloader",
+          "summary": "किसी भी वेबसाइट से कोई भी पीडीएफ फाइल सेव करें – इमेज पेज, फ्लिपबुक और ऑनलाइन पीडीएफ रीडर।",
+          "genre": "प्रॉडक्टिविटी",
+          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
         }
       }
     },
@@ -670,80 +744,6 @@
       }
     },
     {
-      "id": "com.deeppdfdownloader.app",
-      "url": "https://play.google.com/store/apps/details?id=com.deeppdfdownloader.app",
-      "icon": "https://play-lh.googleusercontent.com/FiHF9rWkWLgR5mPfli8-CUGIqi8xBOj46H0Y_x05yBMughJANhSvYBMsziDLc2jUSymBHlxvRULc51c-hmibrg",
-      "installs": 17,
-      "ios": "",
-      "iosDev": "",
-      "title": "Deep Web PDF Downloader",
-      "summary": "Save any PDF from any website – image pages, flipbooks &amp; online PDF readers",
-      "genre": "Productivity",
-      "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA",
-      "i18n": {
-        "en": {
-          "title": "Deep Web PDF Downloader",
-          "summary": "Save any PDF from any website – image pages, flipbooks &amp; online PDF readers",
-          "genre": "Productivity",
-          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
-        },
-        "ar": {
-          "title": "Deep Web PDF Downloader",
-          "summary": "احفظ أي ملف PDF من أي موقع ويب – صفحات الصور، والكتب التفاعلية، وقارئات ملفات PDF عبر الإنترنت",
-          "genre": "الإنتاجية",
-          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
-        },
-        "es": {
-          "title": "Deep Web PDF Downloader",
-          "summary": "Guarda cualquier PDF de cualquier sitio web: páginas de imágenes, libros interactivos y lectores de PDF en línea.",
-          "genre": "Productividad",
-          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
-        },
-        "pt": {
-          "title": "Deep Web PDF Downloader",
-          "summary": "Salve qualquer PDF de qualquer site – páginas de imagens, flipbooks e leitores de PDF online.",
-          "genre": "Produtividade",
-          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
-        },
-        "fr": {
-          "title": "Deep Web PDF Downloader",
-          "summary": "Enregistrez n'importe quel PDF depuis n'importe quel site web – pages d'images, flipbooks et lecteurs PDF en ligne",
-          "genre": "Productivité",
-          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
-        },
-        "de": {
-          "title": "Deep Web PDF Downloader",
-          "summary": "Speichern Sie beliebige PDFs von beliebigen Websites – Bildseiten, Blätterbücher und Online-PDF-Reader.",
-          "genre": "Effizienz",
-          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
-        },
-        "tr": {
-          "title": "Deep Web PDF Downloader",
-          "summary": "Herhangi bir web sitesinden herhangi bir PDF dosyasını kaydedin – resim sayfaları, dijital kitapçıklar ve çevrimiçi PDF okuyucuları",
-          "genre": "Verimlilik",
-          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
-        },
-        "ru": {
-          "title": "Deep Web PDF Downloader",
-          "summary": "Сохраняйте любые PDF-файлы с любых веб-сайтов — страницы с изображениями, электронные книги и онлайн-программы для чтения PDF.",
-          "genre": "Работа",
-          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
-        },
-        "id": {
-          "title": "Deep Web PDF Downloader",
-          "summary": "Simpan PDF apa pun dari situs web mana pun – halaman gambar, buku digital, dan pembaca PDF online.",
-          "genre": "Produktivitas",
-          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
-        },
-        "hi": {
-          "title": "Deep Web PDF Downloader",
-          "summary": "किसी भी वेबसाइट से कोई भी पीडीएफ फाइल सेव करें – इमेज पेज, फ्लिपबुक और ऑनलाइन पीडीएफ रीडर।",
-          "genre": "प्रॉडक्टिविटी",
-          "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
-        }
-      }
-    },
-    {
       "id": "com.deepiptv.app",
       "url": "https://play.google.com/store/apps/details?id=com.deepiptv.app",
       "icon": "https://play-lh.googleusercontent.com/zGUaOoCd9lDLSxgKqjNoe3tHAhhOZeLXL8yRXO-DRPY97JV-cl3fqTR5aLH-DF-kp2pBmFAL-f4ETa6rb8RivTc",
@@ -892,80 +892,6 @@
       }
     },
     {
-      "id": "com.deepkeyboard.app",
-      "url": "https://play.google.com/store/apps/details?id=com.deepkeyboard.app",
-      "icon": "https://play-lh.googleusercontent.com/jE6bwHwllbcH8Tu3dYLbtTnxwv5rAOiYt85zODt9gGrsrgghWmgCLxogaAu3EXvA6bcgzHht6OZbELBhZt9G",
-      "installs": 15,
-      "ios": "",
-      "iosDev": "",
-      "title": "Deep Keyboard - Full Features",
-      "summary": "Custom themes, voice typing, text shortcuts, emoji search &amp; Drive backup",
-      "genre": "Personalization",
-      "featureGraphic": "https://play-lh.googleusercontent.com/rW3wlhuH0xUc9zCG3B20yTpXEbNxIrLI5J7EitQdbpQnmnBmLT4b_4o5ptPQY188Upf-m22YwUwSwRGv67315Q",
-      "i18n": {
-        "en": {
-          "title": "Deep Keyboard - Full Features",
-          "summary": "Custom themes, voice typing, text shortcuts, emoji search &amp; Drive backup",
-          "genre": "Personalization",
-          "featureGraphic": "https://play-lh.googleusercontent.com/rW3wlhuH0xUc9zCG3B20yTpXEbNxIrLI5J7EitQdbpQnmnBmLT4b_4o5ptPQY188Upf-m22YwUwSwRGv67315Q"
-        },
-        "ar": {
-          "title": "Deep Keyboard - Full Features",
-          "summary": "سمات مخصصة، كتابة صوتية، اختصارات نصية، بحث عن الرموز التعبيرية، ونسخ احتياطي لمحرك الأقراص",
-          "genre": "تخصيص",
-          "featureGraphic": "https://play-lh.googleusercontent.com/rW3wlhuH0xUc9zCG3B20yTpXEbNxIrLI5J7EitQdbpQnmnBmLT4b_4o5ptPQY188Upf-m22YwUwSwRGv67315Q"
-        },
-        "es": {
-          "title": "Deep Keyboard - Full Features",
-          "summary": "Temas personalizados, dictado por voz, accesos directos de texto, búsqueda de emojis y copia de seguridad de Drive.",
-          "genre": "Personalización",
-          "featureGraphic": "https://play-lh.googleusercontent.com/rW3wlhuH0xUc9zCG3B20yTpXEbNxIrLI5J7EitQdbpQnmnBmLT4b_4o5ptPQY188Upf-m22YwUwSwRGv67315Q"
-        },
-        "pt": {
-          "title": "Deep Keyboard - Full Features",
-          "summary": "Temas personalizados, digitação por voz, atalhos de texto, busca por emojis e backup do Drive.",
-          "genre": "Personalização",
-          "featureGraphic": "https://play-lh.googleusercontent.com/rW3wlhuH0xUc9zCG3B20yTpXEbNxIrLI5J7EitQdbpQnmnBmLT4b_4o5ptPQY188Upf-m22YwUwSwRGv67315Q"
-        },
-        "fr": {
-          "title": "Deep Keyboard - Full Features",
-          "summary": "Thèmes personnalisés, saisie vocale, raccourcis texte, recherche d'émojis et sauvegarde Drive",
-          "genre": "Personnalisation",
-          "featureGraphic": "https://play-lh.googleusercontent.com/rW3wlhuH0xUc9zCG3B20yTpXEbNxIrLI5J7EitQdbpQnmnBmLT4b_4o5ptPQY188Upf-m22YwUwSwRGv67315Q"
-        },
-        "de": {
-          "title": "Deep Keyboard - Full Features",
-          "summary": "Benutzerdefinierte Designs, Spracheingabe, Textkürzel, Emoji-Suche und Drive-Backup",
-          "genre": "Personalisierung",
-          "featureGraphic": "https://play-lh.googleusercontent.com/rW3wlhuH0xUc9zCG3B20yTpXEbNxIrLI5J7EitQdbpQnmnBmLT4b_4o5ptPQY188Upf-m22YwUwSwRGv67315Q"
-        },
-        "tr": {
-          "title": "Deep Keyboard - Full Features",
-          "summary": "Özel temalar, sesli yazma, metin kısayolları, emoji arama ve Drive yedekleme",
-          "genre": "Kişiselleştirme",
-          "featureGraphic": "https://play-lh.googleusercontent.com/rW3wlhuH0xUc9zCG3B20yTpXEbNxIrLI5J7EitQdbpQnmnBmLT4b_4o5ptPQY188Upf-m22YwUwSwRGv67315Q"
-        },
-        "ru": {
-          "title": "Deep Keyboard - Full Features",
-          "summary": "Пользовательские темы, голосовой ввод, текстовые сочетания клавиш, поиск эмодзи и резервное копирование в Google Диск.",
-          "genre": "Персонализация",
-          "featureGraphic": "https://play-lh.googleusercontent.com/rW3wlhuH0xUc9zCG3B20yTpXEbNxIrLI5J7EitQdbpQnmnBmLT4b_4o5ptPQY188Upf-m22YwUwSwRGv67315Q"
-        },
-        "id": {
-          "title": "Deep Keyboard - Full Features",
-          "summary": "Tema kustom, pengetikan suara, pintasan teks, pencarian emoji &amp; pencadangan Drive",
-          "genre": "Personalisasi",
-          "featureGraphic": "https://play-lh.googleusercontent.com/rW3wlhuH0xUc9zCG3B20yTpXEbNxIrLI5J7EitQdbpQnmnBmLT4b_4o5ptPQY188Upf-m22YwUwSwRGv67315Q"
-        },
-        "hi": {
-          "title": "Deep Keyboard - Full Features",
-          "summary": "कस्टम थीम, वॉइस टाइपिंग, टेक्स्ट शॉर्टकट, इमोजी सर्च और ड्राइव बैकअप",
-          "genre": "मनमुताबिक बनाना",
-          "featureGraphic": "https://play-lh.googleusercontent.com/rW3wlhuH0xUc9zCG3B20yTpXEbNxIrLI5J7EitQdbpQnmnBmLT4b_4o5ptPQY188Upf-m22YwUwSwRGv67315Q"
-        }
-      }
-    },
-    {
       "id": "com.mediavar.app",
       "url": "https://play.google.com/store/apps/details?id=com.mediavar.app",
       "icon": "https://play-lh.googleusercontent.com/n7zFsJeyBntXPgOVxHKI7YIXbvnK1tN6at1R2761vyThA-3__AoV2WiHK35MASZpTKJSQhkX46CAAj_DGt4mC8U",
@@ -1036,6 +962,80 @@
           "summary": "समर्थित सूचनाओं और मीडिया को स्थानीय रूप से सुरक्षित रखें ताकि उनकी समीक्षा और पहुंच आसान हो सके।",
           "genre": "टूल",
           "featureGraphic": "https://play-lh.googleusercontent.com/7ybESwmMOQi7HlRFaAUlUfKr6r8JY9MzJUrdLdhCTmY48bPxiuUZ9GOnrpXXtLIHOou8UfXY9sO_LqiOn8dRNbc"
+        }
+      }
+    },
+    {
+      "id": "com.deepkeyboard.app",
+      "url": "https://play.google.com/store/apps/details?id=com.deepkeyboard.app",
+      "icon": "https://play-lh.googleusercontent.com/jE6bwHwllbcH8Tu3dYLbtTnxwv5rAOiYt85zODt9gGrsrgghWmgCLxogaAu3EXvA6bcgzHht6OZbELBhZt9G",
+      "installs": 15,
+      "ios": "",
+      "iosDev": "",
+      "title": "Deep Keyboard - Full Features",
+      "summary": "Custom themes, voice typing, text shortcuts, emoji search &amp; Drive backup",
+      "genre": "Personalization",
+      "featureGraphic": "https://play-lh.googleusercontent.com/rW3wlhuH0xUc9zCG3B20yTpXEbNxIrLI5J7EitQdbpQnmnBmLT4b_4o5ptPQY188Upf-m22YwUwSwRGv67315Q",
+      "i18n": {
+        "en": {
+          "title": "Deep Keyboard - Full Features",
+          "summary": "Custom themes, voice typing, text shortcuts, emoji search &amp; Drive backup",
+          "genre": "Personalization",
+          "featureGraphic": "https://play-lh.googleusercontent.com/rW3wlhuH0xUc9zCG3B20yTpXEbNxIrLI5J7EitQdbpQnmnBmLT4b_4o5ptPQY188Upf-m22YwUwSwRGv67315Q"
+        },
+        "ar": {
+          "title": "Deep Keyboard - Full Features",
+          "summary": "سمات مخصصة، كتابة صوتية، اختصارات نصية، بحث عن الرموز التعبيرية، ونسخ احتياطي لمحرك الأقراص",
+          "genre": "تخصيص",
+          "featureGraphic": "https://play-lh.googleusercontent.com/rW3wlhuH0xUc9zCG3B20yTpXEbNxIrLI5J7EitQdbpQnmnBmLT4b_4o5ptPQY188Upf-m22YwUwSwRGv67315Q"
+        },
+        "es": {
+          "title": "Deep Keyboard - Full Features",
+          "summary": "Temas personalizados, dictado por voz, accesos directos de texto, búsqueda de emojis y copia de seguridad de Drive.",
+          "genre": "Personalización",
+          "featureGraphic": "https://play-lh.googleusercontent.com/rW3wlhuH0xUc9zCG3B20yTpXEbNxIrLI5J7EitQdbpQnmnBmLT4b_4o5ptPQY188Upf-m22YwUwSwRGv67315Q"
+        },
+        "pt": {
+          "title": "Deep Keyboard - Full Features",
+          "summary": "Temas personalizados, digitação por voz, atalhos de texto, busca por emojis e backup do Drive.",
+          "genre": "Personalização",
+          "featureGraphic": "https://play-lh.googleusercontent.com/rW3wlhuH0xUc9zCG3B20yTpXEbNxIrLI5J7EitQdbpQnmnBmLT4b_4o5ptPQY188Upf-m22YwUwSwRGv67315Q"
+        },
+        "fr": {
+          "title": "Deep Keyboard - Full Features",
+          "summary": "Thèmes personnalisés, saisie vocale, raccourcis texte, recherche d'émojis et sauvegarde Drive",
+          "genre": "Personnalisation",
+          "featureGraphic": "https://play-lh.googleusercontent.com/rW3wlhuH0xUc9zCG3B20yTpXEbNxIrLI5J7EitQdbpQnmnBmLT4b_4o5ptPQY188Upf-m22YwUwSwRGv67315Q"
+        },
+        "de": {
+          "title": "Deep Keyboard - Full Features",
+          "summary": "Benutzerdefinierte Designs, Spracheingabe, Textkürzel, Emoji-Suche und Drive-Backup",
+          "genre": "Personalisierung",
+          "featureGraphic": "https://play-lh.googleusercontent.com/rW3wlhuH0xUc9zCG3B20yTpXEbNxIrLI5J7EitQdbpQnmnBmLT4b_4o5ptPQY188Upf-m22YwUwSwRGv67315Q"
+        },
+        "tr": {
+          "title": "Deep Keyboard - Full Features",
+          "summary": "Özel temalar, sesli yazma, metin kısayolları, emoji arama ve Drive yedekleme",
+          "genre": "Kişiselleştirme",
+          "featureGraphic": "https://play-lh.googleusercontent.com/rW3wlhuH0xUc9zCG3B20yTpXEbNxIrLI5J7EitQdbpQnmnBmLT4b_4o5ptPQY188Upf-m22YwUwSwRGv67315Q"
+        },
+        "ru": {
+          "title": "Deep Keyboard - Full Features",
+          "summary": "Пользовательские темы, голосовой ввод, текстовые сочетания клавиш, поиск эмодзи и резервное копирование в Google Диск.",
+          "genre": "Персонализация",
+          "featureGraphic": "https://play-lh.googleusercontent.com/rW3wlhuH0xUc9zCG3B20yTpXEbNxIrLI5J7EitQdbpQnmnBmLT4b_4o5ptPQY188Upf-m22YwUwSwRGv67315Q"
+        },
+        "id": {
+          "title": "Deep Keyboard - Full Features",
+          "summary": "Tema kustom, pengetikan suara, pintasan teks, pencarian emoji &amp; pencadangan Drive",
+          "genre": "Personalisasi",
+          "featureGraphic": "https://play-lh.googleusercontent.com/rW3wlhuH0xUc9zCG3B20yTpXEbNxIrLI5J7EitQdbpQnmnBmLT4b_4o5ptPQY188Upf-m22YwUwSwRGv67315Q"
+        },
+        "hi": {
+          "title": "Deep Keyboard - Full Features",
+          "summary": "कस्टम थीम, वॉइस टाइपिंग, टेक्स्ट शॉर्टकट, इमोजी सर्च और ड्राइव बैकअप",
+          "genre": "मनमुताबिक बनाना",
+          "featureGraphic": "https://play-lh.googleusercontent.com/rW3wlhuH0xUc9zCG3B20yTpXEbNxIrLI5J7EitQdbpQnmnBmLT4b_4o5ptPQY188Upf-m22YwUwSwRGv67315Q"
         }
       }
     },
