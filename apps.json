@@ -1,7 +1,7 @@
 {
   "developer": "AAAAPPS",
   "developerUrl": "https://play.google.com/store/apps/developer?id=AAAAPPS",
-  "updated": "2026-12-24T06:03:31.589Z",
+  "updated": "2026-12-24T10:33:02.396Z",
   "apps": [
     {
       "id": "com.deepplan.app",
@@ -596,80 +596,6 @@
       }
     },
     {
-      "id": "com.carromaimpro.app",
-      "url": "https://play.google.com/store/apps/details?id=com.carromaimpro.app",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecpham6Qg9eM37oruwz1poHxOILNxW6eRzKEm04R1tniHKPhY4fOWSIZUtPmqkBb6zyZ66-4oB2Mx6XBlzdmqTV47lNu7ANM8",
-      "installs": 254,
-      "ios": "",
-      "iosDev": "",
-      "title": "Carrom AimPro",
-      "summary": "Aim lines for carrom: see where the striker and every piece will go.",
-      "genre": "Tools",
-      "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYxy3Sz0A2cePylmGKlh8LohHhRGq3MAXFxCZ_KVdCDzZRBlmY52E_fKb9RYrYpgfCOw49L3veixvdKGNvSw6uRVhlWdw",
-      "i18n": {
-        "en": {
-          "title": "Carrom AimPro",
-          "summary": "Aim lines for carrom: see where the striker and every piece will go.",
-          "genre": "Tools",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYxy3Sz0A2cePylmGKlh8LohHhRGq3MAXFxCZ_KVdCDzZRBlmY52E_fKb9RYrYpgfCOw49L3veixvdKGNvSw6uRVhlWdw"
-        },
-        "ar": {
-          "title": "Carrom AimPro",
-          "summary": "خطوط التصويب في لعبة الكاروم: انظر إلى أين ستذهب المضربة وكل قطعة.",
-          "genre": "الأدوات",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYxy3Sz0A2cePylmGKlh8LohHhRGq3MAXFxCZ_KVdCDzZRBlmY52E_fKb9RYrYpgfCOw49L3veixvdKGNvSw6uRVhlWdw"
-        },
-        "es": {
-          "title": "Carrom AimPro",
-          "summary": "Líneas de puntería para el carrom: visualiza hacia dónde se dirigirán el percutor y cada pieza.",
-          "genre": "Herramientas",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYxy3Sz0A2cePylmGKlh8LohHhRGq3MAXFxCZ_KVdCDzZRBlmY52E_fKb9RYrYpgfCOw49L3veixvdKGNvSw6uRVhlWdw"
-        },
-        "pt": {
-          "title": "Carrom AimPro",
-          "summary": "Linhas de mira no carrom: veja para onde o atacante e cada peça irão.",
-          "genre": "Ferramentas",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYxy3Sz0A2cePylmGKlh8LohHhRGq3MAXFxCZ_KVdCDzZRBlmY52E_fKb9RYrYpgfCOw49L3veixvdKGNvSw6uRVhlWdw"
-        },
-        "fr": {
-          "title": "Carrom AimPro",
-          "summary": "Lignes de visée au carrom : visualisez l’emplacement du palet et de chaque pièce.",
-          "genre": "Outils",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYxy3Sz0A2cePylmGKlh8LohHhRGq3MAXFxCZ_KVdCDzZRBlmY52E_fKb9RYrYpgfCOw49L3veixvdKGNvSw6uRVhlWdw"
-        },
-        "de": {
-          "title": "Carrom AimPro",
-          "summary": "Ziellinien beim Carrom: Sieh dir an, wo der Spielstein und alle anderen Figuren landen werden.",
-          "genre": "Tools",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYxy3Sz0A2cePylmGKlh8LohHhRGq3MAXFxCZ_KVdCDzZRBlmY52E_fKb9RYrYpgfCOw49L3veixvdKGNvSw6uRVhlWdw"
-        },
-        "tr": {
-          "title": "Carrom AimPro",
-          "summary": "Carrom oyununda hedef çizgileri: Vurucu taşın ve her bir taşın nereye gideceğini görün.",
-          "genre": "Araçlar",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYxy3Sz0A2cePylmGKlh8LohHhRGq3MAXFxCZ_KVdCDzZRBlmY52E_fKb9RYrYpgfCOw49L3veixvdKGNvSw6uRVhlWdw"
-        },
-        "ru": {
-          "title": "Carrom AimPro",
-          "summary": "В карроме ориентируйтесь на линии удара: следите за тем, куда полетит биток и каждая другая фигура.",
-          "genre": "Инструменты",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYxy3Sz0A2cePylmGKlh8LohHhRGq3MAXFxCZ_KVdCDzZRBlmY52E_fKb9RYrYpgfCOw49L3veixvdKGNvSw6uRVhlWdw"
-        },
-        "id": {
-          "title": "Carrom AimPro",
-          "summary": "Garis bidik untuk permainan karambol: lihat ke mana pemukul dan setiap bidak akan pergi.",
-          "genre": "Alat ",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYxy3Sz0A2cePylmGKlh8LohHhRGq3MAXFxCZ_KVdCDzZRBlmY52E_fKb9RYrYpgfCOw49L3veixvdKGNvSw6uRVhlWdw"
-        },
-        "hi": {
-          "title": "Carrom AimPro",
-          "summary": "कैरम के लिए लक्ष्य रेखाएँ: देखें कि स्ट्राइकर और हर मोहरा कहाँ जाएगा।",
-          "genre": "टूल",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYxy3Sz0A2cePylmGKlh8LohHhRGq3MAXFxCZ_KVdCDzZRBlmY52E_fKb9RYrYpgfCOw49L3veixvdKGNvSw6uRVhlWdw"
-        }
-      }
-    },
-    {
       "id": "com.telegroupadmin.app",
       "url": "https://play.google.com/store/apps/details?id=com.telegroupadmin.app",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZb_UneVDhv1u6haV_MHN-Gwtm_m0TESa0N7UvaU7tFxb3tAndgcb8D60_ztzIufscRE16-bsqyxVti57BPm8p8nDz7PGWl",
@@ -740,6 +666,80 @@
           "summary": "एक ही सरल ऐप से अपने टेलीग्राम ग्रुप और चैनल को सुरक्षित और प्रबंधित करें।",
           "genre": "संचार",
           "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
+        }
+      }
+    },
+    {
+      "id": "com.carromaimpro.app",
+      "url": "https://play.google.com/store/apps/details?id=com.carromaimpro.app",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecpham6Qg9eM37oruwz1poHxOILNxW6eRzKEm04R1tniHKPhY4fOWSIZUtPmqkBb6zyZ66-4oB2Mx6XBlzdmqTV47lNu7ANM8",
+      "installs": 254,
+      "ios": "",
+      "iosDev": "",
+      "title": "Carrom AimPro",
+      "summary": "Aim lines for carrom: see where the striker and every piece will go.",
+      "genre": "Tools",
+      "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYxy3Sz0A2cePylmGKlh8LohHhRGq3MAXFxCZ_KVdCDzZRBlmY52E_fKb9RYrYpgfCOw49L3veixvdKGNvSw6uRVhlWdw",
+      "i18n": {
+        "en": {
+          "title": "Carrom AimPro",
+          "summary": "Aim lines for carrom: see where the striker and every piece will go.",
+          "genre": "Tools",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYxy3Sz0A2cePylmGKlh8LohHhRGq3MAXFxCZ_KVdCDzZRBlmY52E_fKb9RYrYpgfCOw49L3veixvdKGNvSw6uRVhlWdw"
+        },
+        "ar": {
+          "title": "Carrom AimPro",
+          "summary": "خطوط التصويب في لعبة الكاروم: انظر إلى أين ستذهب المضربة وكل قطعة.",
+          "genre": "الأدوات",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYxy3Sz0A2cePylmGKlh8LohHhRGq3MAXFxCZ_KVdCDzZRBlmY52E_fKb9RYrYpgfCOw49L3veixvdKGNvSw6uRVhlWdw"
+        },
+        "es": {
+          "title": "Carrom AimPro",
+          "summary": "Líneas de puntería para el carrom: visualiza hacia dónde se dirigirán el percutor y cada pieza.",
+          "genre": "Herramientas",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYxy3Sz0A2cePylmGKlh8LohHhRGq3MAXFxCZ_KVdCDzZRBlmY52E_fKb9RYrYpgfCOw49L3veixvdKGNvSw6uRVhlWdw"
+        },
+        "pt": {
+          "title": "Carrom AimPro",
+          "summary": "Linhas de mira no carrom: veja para onde o atacante e cada peça irão.",
+          "genre": "Ferramentas",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYxy3Sz0A2cePylmGKlh8LohHhRGq3MAXFxCZ_KVdCDzZRBlmY52E_fKb9RYrYpgfCOw49L3veixvdKGNvSw6uRVhlWdw"
+        },
+        "fr": {
+          "title": "Carrom AimPro",
+          "summary": "Lignes de visée au carrom : visualisez l’emplacement du palet et de chaque pièce.",
+          "genre": "Outils",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYxy3Sz0A2cePylmGKlh8LohHhRGq3MAXFxCZ_KVdCDzZRBlmY52E_fKb9RYrYpgfCOw49L3veixvdKGNvSw6uRVhlWdw"
+        },
+        "de": {
+          "title": "Carrom AimPro",
+          "summary": "Ziellinien beim Carrom: Sieh dir an, wo der Spielstein und alle anderen Figuren landen werden.",
+          "genre": "Tools",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYxy3Sz0A2cePylmGKlh8LohHhRGq3MAXFxCZ_KVdCDzZRBlmY52E_fKb9RYrYpgfCOw49L3veixvdKGNvSw6uRVhlWdw"
+        },
+        "tr": {
+          "title": "Carrom AimPro",
+          "summary": "Carrom oyununda hedef çizgileri: Vurucu taşın ve her bir taşın nereye gideceğini görün.",
+          "genre": "Araçlar",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYxy3Sz0A2cePylmGKlh8LohHhRGq3MAXFxCZ_KVdCDzZRBlmY52E_fKb9RYrYpgfCOw49L3veixvdKGNvSw6uRVhlWdw"
+        },
+        "ru": {
+          "title": "Carrom AimPro",
+          "summary": "В карроме ориентируйтесь на линии удара: следите за тем, куда полетит биток и каждая другая фигура.",
+          "genre": "Инструменты",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYxy3Sz0A2cePylmGKlh8LohHhRGq3MAXFxCZ_KVdCDzZRBlmY52E_fKb9RYrYpgfCOw49L3veixvdKGNvSw6uRVhlWdw"
+        },
+        "id": {
+          "title": "Carrom AimPro",
+          "summary": "Garis bidik untuk permainan karambol: lihat ke mana pemukul dan setiap bidak akan pergi.",
+          "genre": "Alat ",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYxy3Sz0A2cePylmGKlh8LohHhRGq3MAXFxCZ_KVdCDzZRBlmY52E_fKb9RYrYpgfCOw49L3veixvdKGNvSw6uRVhlWdw"
+        },
+        "hi": {
+          "title": "Carrom AimPro",
+          "summary": "कैरम के लिए लक्ष्य रेखाएँ: देखें कि स्ट्राइकर और हर मोहरा कहाँ जाएगा।",
+          "genre": "टूल",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYxy3Sz0A2cePylmGKlh8LohHhRGq3MAXFxCZ_KVdCDzZRBlmY52E_fKb9RYrYpgfCOw49L3veixvdKGNvSw6uRVhlWdw"
         }
       }
     },
