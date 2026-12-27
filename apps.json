@@ -1,13 +1,13 @@
 {
   "developer": "AAAAPPS",
   "developerUrl": "https://play.google.com/store/apps/developer?id=AAAAPPS",
-  "updated": "2026-12-27T10:26:29.122Z",
+  "updated": "2026-12-27T23:17:28.367Z",
   "apps": [
     {
       "id": "com.deepplan.app",
       "url": "https://play.google.com/store/apps/details?id=com.deepplan.app",
       "icon": "https://play-lh.googleusercontent.com/IGUYeZXvI7MbiGP8eUp1S_ntByHWOVw647ilxrfcbiS3EbdVX-i6FKjhD8AyHEXbJuXWZtRmHV5MNv2P0Wdu3A",
-      "installs": 262,
+      "installs": 268,
       "ios": "https://apps.apple.com/app/id6845247119",
       "iosDev": "https://apps.apple.com/developer/id6843651273",
       "title": "DEEP Plan: 3D Floor Plan Maker",
@@ -152,6 +152,154 @@
       }
     },
     {
+      "id": "com.machdm.app",
+      "url": "https://play.google.com/store/apps/details?id=com.machdm.app",
+      "icon": "https://play-lh.googleusercontent.com/ouUvMdmNm8ZBaf-JpQti9u9EvWIhX5pXuVXKso5mntUSo6FmRP-Y2fzhUzQC3Q1_M2UFmD_Gz410l-dMvYLr",
+      "installs": 145,
+      "ios": "",
+      "iosDev": "",
+      "title": "Deep Video Downloader & saver",
+      "summary": "Pro video downloader. New tech finds every video on the page, fast &amp; ad-free.",
+      "genre": "Tools",
+      "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y",
+      "i18n": {
+        "en": {
+          "title": "Deep Video Downloader & saver",
+          "summary": "Pro video downloader. New tech finds every video on the page, fast &amp; ad-free.",
+          "genre": "Tools",
+          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
+        },
+        "ar": {
+          "title": "Deep Video Downloader & saver",
+          "summary": "برنامج تنزيل فيديوهات احترافي. تقنية جديدة تعثر على كل فيديو في الصفحة، بسرعة وبدون إعلانات.",
+          "genre": "الأدوات",
+          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
+        },
+        "es": {
+          "title": "Deep Video Downloader & saver",
+          "summary": "Descargador de vídeos profesional. La nueva tecnología encuentra todos los vídeos de la página, de forma rápida y sin anuncios.",
+          "genre": "Herramientas",
+          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
+        },
+        "pt": {
+          "title": "Deep Video Downloader & saver",
+          "summary": "Baixador de vídeos profissional. Nova tecnologia encontra todos os vídeos da página, rápido e sem anúncios.",
+          "genre": "Ferramentas",
+          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
+        },
+        "fr": {
+          "title": "Deep Video Downloader & saver",
+          "summary": "Téléchargeur de vidéos professionnel. Une nouvelle technologie trouve toutes les vidéos de la page, rapidement et sans publicité.",
+          "genre": "Outils",
+          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
+        },
+        "de": {
+          "title": "Deep Video Downloader & saver",
+          "summary": "Professioneller Video-Downloader. Dank neuester Technologie findet er jedes Video auf der Seite – schnell und werbefrei.",
+          "genre": "Tools",
+          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
+        },
+        "tr": {
+          "title": "Deep Video Downloader & saver",
+          "summary": "Profesyonel video indirme programı. Yeni teknoloji, sayfadaki her videoyu hızlı ve reklamsız bir şekilde bulur.",
+          "genre": "Araçlar",
+          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
+        },
+        "ru": {
+          "title": "Deep Video Downloader & saver",
+          "summary": "Профессиональный загрузчик видео. Новые технологии быстро и без рекламы находят все видео на странице.",
+          "genre": "Инструменты",
+          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
+        },
+        "id": {
+          "title": "Deep Video Downloader & saver",
+          "summary": "Pengunduh video profesional. Teknologi baru menemukan setiap video di halaman, cepat &amp; tanpa iklan.",
+          "genre": "Alat ",
+          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
+        },
+        "hi": {
+          "title": "Deep Video Downloader & saver",
+          "summary": "प्रो वीडियो डाउनलोडर। नई तकनीक पेज पर मौजूद सभी वीडियो को तेजी से और बिना विज्ञापन के ढूंढ निकालती है।",
+          "genre": "टूल",
+          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
+        }
+      }
+    },
+    {
+      "id": "com.deepcrosshair.app",
+      "url": "https://play.google.com/store/apps/details?id=com.deepcrosshair.app",
+      "icon": "https://play-lh.googleusercontent.com/L4fFyyB1EBCylqkPvqkxzQelIeFELqfQbgdDRQKwenSd_YTKluZ_3WPD0iC-Eue3w3NZP4cQTsB_-KsS1FRgaA",
+      "installs": 738,
+      "ios": "",
+      "iosDev": "",
+      "title": "Deep Crosshair: Aim Overlay",
+      "summary": "Custom crosshair overlay for your shooter games - clear, light &amp; easy to use.",
+      "genre": "Tools",
+      "featureGraphic": "https://play-lh.googleusercontent.com/WcgFI14MPKkXqC6XSjfKlkINLFW_F-MCmBdeKuQOg1e_7ZwrH9BpU-zkyvso9x3zVunwCP3BFsKboOCMJO8vOA",
+      "i18n": {
+        "en": {
+          "title": "Deep Crosshair: Aim Overlay",
+          "summary": "Custom crosshair overlay for your shooter games - clear, light &amp; easy to use.",
+          "genre": "Tools",
+          "featureGraphic": "https://play-lh.googleusercontent.com/WcgFI14MPKkXqC6XSjfKlkINLFW_F-MCmBdeKuQOg1e_7ZwrH9BpU-zkyvso9x3zVunwCP3BFsKboOCMJO8vOA"
+        },
+        "ar": {
+          "title": "Deep Crosshair: علامة تصويب",
+          "summary": "علامة تصويب مخصصة فوق ألعاب التصويب - واضحة وخفيفة وسهلة الاستخدام.",
+          "genre": "الأدوات",
+          "featureGraphic": "https://play-lh.googleusercontent.com/WcgFI14MPKkXqC6XSjfKlkINLFW_F-MCmBdeKuQOg1e_7ZwrH9BpU-zkyvso9x3zVunwCP3BFsKboOCMJO8vOA"
+        },
+        "es": {
+          "title": "Deep Crosshair: Mira Flotante",
+          "summary": "Mira personalizada para tus juegos de disparos: clara, ligera y fácil de usar.",
+          "genre": "Herramientas",
+          "featureGraphic": "https://play-lh.googleusercontent.com/WcgFI14MPKkXqC6XSjfKlkINLFW_F-MCmBdeKuQOg1e_7ZwrH9BpU-zkyvso9x3zVunwCP3BFsKboOCMJO8vOA"
+        },
+        "pt": {
+          "title": "Deep Crosshair: Mira na Tela",
+          "summary": "Mira personalizada sobre seus jogos de tiro: nítida, leve e fácil de usar.",
+          "genre": "Ferramentas",
+          "featureGraphic": "https://play-lh.googleusercontent.com/WcgFI14MPKkXqC6XSjfKlkINLFW_F-MCmBdeKuQOg1e_7ZwrH9BpU-zkyvso9x3zVunwCP3BFsKboOCMJO8vOA"
+        },
+        "fr": {
+          "title": "Deep Crosshair : Réticule",
+          "summary": "Réticule sur mesure pour vos jeux de tir : net, léger et simple à utiliser.",
+          "genre": "Outils",
+          "featureGraphic": "https://play-lh.googleusercontent.com/WcgFI14MPKkXqC6XSjfKlkINLFW_F-MCmBdeKuQOg1e_7ZwrH9BpU-zkyvso9x3zVunwCP3BFsKboOCMJO8vOA"
+        },
+        "de": {
+          "title": "Deep Crosshair: Fadenkreuz",
+          "summary": "Eigenes Fadenkreuz für deine Shooter – klar, leicht und kinderleicht.",
+          "genre": "Tools",
+          "featureGraphic": "https://play-lh.googleusercontent.com/WcgFI14MPKkXqC6XSjfKlkINLFW_F-MCmBdeKuQOg1e_7ZwrH9BpU-zkyvso9x3zVunwCP3BFsKboOCMJO8vOA"
+        },
+        "tr": {
+          "title": "Deep Crosshair: Nişan Katmanı",
+          "summary": "Nişancı oyunları için özel nişangah katmanı - net, hafif ve kolay.",
+          "genre": "Araçlar",
+          "featureGraphic": "https://play-lh.googleusercontent.com/WcgFI14MPKkXqC6XSjfKlkINLFW_F-MCmBdeKuQOg1e_7ZwrH9BpU-zkyvso9x3zVunwCP3BFsKboOCMJO8vOA"
+        },
+        "ru": {
+          "title": "Deep Crosshair: Прицел-оверлей",
+          "summary": "Свой прицел поверх любого шутера — чётко, легко и без лишних настроек.",
+          "genre": "Инструменты",
+          "featureGraphic": "https://play-lh.googleusercontent.com/WcgFI14MPKkXqC6XSjfKlkINLFW_F-MCmBdeKuQOg1e_7ZwrH9BpU-zkyvso9x3zVunwCP3BFsKboOCMJO8vOA"
+        },
+        "id": {
+          "title": "Deep Crosshair: Overlay Bidik",
+          "summary": "Overlay crosshair kustom untuk game tembak-tembakan - jelas, ringan &amp; mudah.",
+          "genre": "Alat ",
+          "featureGraphic": "https://play-lh.googleusercontent.com/WcgFI14MPKkXqC6XSjfKlkINLFW_F-MCmBdeKuQOg1e_7ZwrH9BpU-zkyvso9x3zVunwCP3BFsKboOCMJO8vOA"
+        },
+        "hi": {
+          "title": "Deep Crosshair: एम ओवरले",
+          "summary": "आपके शूटर गेम्स के लिए कस्टम क्रॉसहेयर ओवरले – साफ़, हल्का और इस्तेमाल में आसान।",
+          "genre": "टूल",
+          "featureGraphic": "https://play-lh.googleusercontent.com/WcgFI14MPKkXqC6XSjfKlkINLFW_F-MCmBdeKuQOg1e_7ZwrH9BpU-zkyvso9x3zVunwCP3BFsKboOCMJO8vOA"
+        }
+      }
+    },
+    {
       "id": "com.balooters",
       "url": "https://play.google.com/store/apps/details?id=com.balooters",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbk9-Bp9z0_Ae_7ZIKL7WDpqNk0mGsBKjkiNJq0DqrM1eelZg43_QTEjJ5Z6BsCnHpkDqLHWaEZ4njbUw3z_NpM44zl6g",
@@ -226,158 +374,10 @@
       }
     },
     {
-      "id": "com.machdm.app",
-      "url": "https://play.google.com/store/apps/details?id=com.machdm.app",
-      "icon": "https://play-lh.googleusercontent.com/ouUvMdmNm8ZBaf-JpQti9u9EvWIhX5pXuVXKso5mntUSo6FmRP-Y2fzhUzQC3Q1_M2UFmD_Gz410l-dMvYLr",
-      "installs": 143,
-      "ios": "",
-      "iosDev": "",
-      "title": "Deep Video Downloader & saver",
-      "summary": "Pro video downloader. New tech finds every video on the page, fast &amp; ad-free.",
-      "genre": "Tools",
-      "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y",
-      "i18n": {
-        "en": {
-          "title": "Deep Video Downloader & saver",
-          "summary": "Pro video downloader. New tech finds every video on the page, fast &amp; ad-free.",
-          "genre": "Tools",
-          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
-        },
-        "ar": {
-          "title": "Deep Video Downloader & saver",
-          "summary": "برنامج تنزيل فيديوهات احترافي. تقنية جديدة تعثر على كل فيديو في الصفحة، بسرعة وبدون إعلانات.",
-          "genre": "الأدوات",
-          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
-        },
-        "es": {
-          "title": "Deep Video Downloader & saver",
-          "summary": "Descargador de vídeos profesional. La nueva tecnología encuentra todos los vídeos de la página, de forma rápida y sin anuncios.",
-          "genre": "Herramientas",
-          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
-        },
-        "pt": {
-          "title": "Deep Video Downloader & saver",
-          "summary": "Baixador de vídeos profissional. Nova tecnologia encontra todos os vídeos da página, rápido e sem anúncios.",
-          "genre": "Ferramentas",
-          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
-        },
-        "fr": {
-          "title": "Deep Video Downloader & saver",
-          "summary": "Téléchargeur de vidéos professionnel. Une nouvelle technologie trouve toutes les vidéos de la page, rapidement et sans publicité.",
-          "genre": "Outils",
-          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
-        },
-        "de": {
-          "title": "Deep Video Downloader & saver",
-          "summary": "Professioneller Video-Downloader. Dank neuester Technologie findet er jedes Video auf der Seite – schnell und werbefrei.",
-          "genre": "Tools",
-          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
-        },
-        "tr": {
-          "title": "Deep Video Downloader & saver",
-          "summary": "Profesyonel video indirme programı. Yeni teknoloji, sayfadaki her videoyu hızlı ve reklamsız bir şekilde bulur.",
-          "genre": "Araçlar",
-          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
-        },
-        "ru": {
-          "title": "Deep Video Downloader & saver",
-          "summary": "Профессиональный загрузчик видео. Новые технологии быстро и без рекламы находят все видео на странице.",
-          "genre": "Инструменты",
-          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
-        },
-        "id": {
-          "title": "Deep Video Downloader & saver",
-          "summary": "Pengunduh video profesional. Teknologi baru menemukan setiap video di halaman, cepat &amp; tanpa iklan.",
-          "genre": "Alat ",
-          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
-        },
-        "hi": {
-          "title": "Deep Video Downloader & saver",
-          "summary": "प्रो वीडियो डाउनलोडर। नई तकनीक पेज पर मौजूद सभी वीडियो को तेजी से और बिना विज्ञापन के ढूंढ निकालती है।",
-          "genre": "टूल",
-          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
-        }
-      }
-    },
-    {
-      "id": "com.deepcrosshair.app",
-      "url": "https://play.google.com/store/apps/details?id=com.deepcrosshair.app",
-      "icon": "https://play-lh.googleusercontent.com/L4fFyyB1EBCylqkPvqkxzQelIeFELqfQbgdDRQKwenSd_YTKluZ_3WPD0iC-Eue3w3NZP4cQTsB_-KsS1FRgaA",
-      "installs": 724,
-      "ios": "",
-      "iosDev": "",
-      "title": "Deep Crosshair: Aim Overlay",
-      "summary": "Custom crosshair overlay for your shooter games - clear, light &amp; easy to use.",
-      "genre": "Tools",
-      "featureGraphic": "https://play-lh.googleusercontent.com/WcgFI14MPKkXqC6XSjfKlkINLFW_F-MCmBdeKuQOg1e_7ZwrH9BpU-zkyvso9x3zVunwCP3BFsKboOCMJO8vOA",
-      "i18n": {
-        "en": {
-          "title": "Deep Crosshair: Aim Overlay",
-          "summary": "Custom crosshair overlay for your shooter games - clear, light &amp; easy to use.",
-          "genre": "Tools",
-          "featureGraphic": "https://play-lh.googleusercontent.com/WcgFI14MPKkXqC6XSjfKlkINLFW_F-MCmBdeKuQOg1e_7ZwrH9BpU-zkyvso9x3zVunwCP3BFsKboOCMJO8vOA"
-        },
-        "ar": {
-          "title": "Deep Crosshair: علامة تصويب",
-          "summary": "علامة تصويب مخصصة فوق ألعاب التصويب - واضحة وخفيفة وسهلة الاستخدام.",
-          "genre": "الأدوات",
-          "featureGraphic": "https://play-lh.googleusercontent.com/WcgFI14MPKkXqC6XSjfKlkINLFW_F-MCmBdeKuQOg1e_7ZwrH9BpU-zkyvso9x3zVunwCP3BFsKboOCMJO8vOA"
-        },
-        "es": {
-          "title": "Deep Crosshair: Mira Flotante",
-          "summary": "Mira personalizada para tus juegos de disparos: clara, ligera y fácil de usar.",
-          "genre": "Herramientas",
-          "featureGraphic": "https://play-lh.googleusercontent.com/WcgFI14MPKkXqC6XSjfKlkINLFW_F-MCmBdeKuQOg1e_7ZwrH9BpU-zkyvso9x3zVunwCP3BFsKboOCMJO8vOA"
-        },
-        "pt": {
-          "title": "Deep Crosshair: Mira na Tela",
-          "summary": "Mira personalizada sobre seus jogos de tiro: nítida, leve e fácil de usar.",
-          "genre": "Ferramentas",
-          "featureGraphic": "https://play-lh.googleusercontent.com/WcgFI14MPKkXqC6XSjfKlkINLFW_F-MCmBdeKuQOg1e_7ZwrH9BpU-zkyvso9x3zVunwCP3BFsKboOCMJO8vOA"
-        },
-        "fr": {
-          "title": "Deep Crosshair : Réticule",
-          "summary": "Réticule sur mesure pour vos jeux de tir : net, léger et simple à utiliser.",
-          "genre": "Outils",
-          "featureGraphic": "https://play-lh.googleusercontent.com/WcgFI14MPKkXqC6XSjfKlkINLFW_F-MCmBdeKuQOg1e_7ZwrH9BpU-zkyvso9x3zVunwCP3BFsKboOCMJO8vOA"
-        },
-        "de": {
-          "title": "Deep Crosshair: Fadenkreuz",
-          "summary": "Eigenes Fadenkreuz für deine Shooter – klar, leicht und kinderleicht.",
-          "genre": "Tools",
-          "featureGraphic": "https://play-lh.googleusercontent.com/WcgFI14MPKkXqC6XSjfKlkINLFW_F-MCmBdeKuQOg1e_7ZwrH9BpU-zkyvso9x3zVunwCP3BFsKboOCMJO8vOA"
-        },
-        "tr": {
-          "title": "Deep Crosshair: Nişan Katmanı",
-          "summary": "Nişancı oyunları için özel nişangah katmanı - net, hafif ve kolay.",
-          "genre": "Araçlar",
-          "featureGraphic": "https://play-lh.googleusercontent.com/WcgFI14MPKkXqC6XSjfKlkINLFW_F-MCmBdeKuQOg1e_7ZwrH9BpU-zkyvso9x3zVunwCP3BFsKboOCMJO8vOA"
-        },
-        "ru": {
-          "title": "Deep Crosshair: Прицел-оверлей",
-          "summary": "Свой прицел поверх любого шутера — чётко, легко и без лишних настроек.",
-          "genre": "Инструменты",
-          "featureGraphic": "https://play-lh.googleusercontent.com/WcgFI14MPKkXqC6XSjfKlkINLFW_F-MCmBdeKuQOg1e_7ZwrH9BpU-zkyvso9x3zVunwCP3BFsKboOCMJO8vOA"
-        },
-        "id": {
-          "title": "Deep Crosshair: Overlay Bidik",
-          "summary": "Overlay crosshair kustom untuk game tembak-tembakan - jelas, ringan &amp; mudah.",
-          "genre": "Alat ",
-          "featureGraphic": "https://play-lh.googleusercontent.com/WcgFI14MPKkXqC6XSjfKlkINLFW_F-MCmBdeKuQOg1e_7ZwrH9BpU-zkyvso9x3zVunwCP3BFsKboOCMJO8vOA"
-        },
-        "hi": {
-          "title": "Deep Crosshair: एम ओवरले",
-          "summary": "आपके शूटर गेम्स के लिए कस्टम क्रॉसहेयर ओवरले – साफ़, हल्का और इस्तेमाल में आसान।",
-          "genre": "टूल",
-          "featureGraphic": "https://play-lh.googleusercontent.com/WcgFI14MPKkXqC6XSjfKlkINLFW_F-MCmBdeKuQOg1e_7ZwrH9BpU-zkyvso9x3zVunwCP3BFsKboOCMJO8vOA"
-        }
-      }
-    },
-    {
       "id": "com.deeplauncher.app",
       "url": "https://play.google.com/store/apps/details?id=com.deeplauncher.app",
       "icon": "https://play-lh.googleusercontent.com/FOteJDZOZe4QCbJwgjHdV8WWp1MnR17o7TjHC79dpmyuXd886W-IEDwIbj9x96GirlsEQ_SRyqmRMWvRy_V4dw",
-      "installs": 1034,
+      "installs": 1053,
       "ios": "",
       "iosDev": "",
       "title": "Deep Launcher: Light & Fast",
@@ -451,7 +451,7 @@
       "id": "com.deeppdfdownloader.app",
       "url": "https://play.google.com/store/apps/details?id=com.deeppdfdownloader.app",
       "icon": "https://play-lh.googleusercontent.com/FiHF9rWkWLgR5mPfli8-CUGIqi8xBOj46H0Y_x05yBMughJANhSvYBMsziDLc2jUSymBHlxvRULc51c-hmibrg",
-      "installs": 21,
+      "installs": 23,
       "ios": "",
       "iosDev": "",
       "title": "Deep Web PDF Downloader",
@@ -525,7 +525,7 @@
       "id": "com.deepoffice.app",
       "url": "https://play.google.com/store/apps/details?id=com.deepoffice.app",
       "icon": "https://play-lh.googleusercontent.com/NaXZCHFekrojiJKImSo6zsfpHEOO4OWvDQp64NvxCzUR0x9nz1c_HlVyNBBQVbKHem5zSJIaokRkLJ0ib-CH",
-      "installs": 17,
+      "installs": 18,
       "ios": "https://apps.apple.com/app/id6845001805",
       "iosDev": "https://apps.apple.com/developer/id6843651273",
       "title": "Deep Office: Viewer & Editor",
@@ -599,7 +599,7 @@
       "id": "com.carromaimpro.app",
       "url": "https://play.google.com/store/apps/details?id=com.carromaimpro.app",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecpham6Qg9eM37oruwz1poHxOILNxW6eRzKEm04R1tniHKPhY4fOWSIZUtPmqkBb6zyZ66-4oB2Mx6XBlzdmqTV47lNu7ANM8",
-      "installs": 606,
+      "installs": 798,
       "ios": "",
       "iosDev": "",
       "title": "Carrom AimPro",
@@ -673,7 +673,7 @@
       "id": "com.telegroupadmin.app",
       "url": "https://play.google.com/store/apps/details?id=com.telegroupadmin.app",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZb_UneVDhv1u6haV_MHN-Gwtm_m0TESa0N7UvaU7tFxb3tAndgcb8D60_ztzIufscRE16-bsqyxVti57BPm8p8nDz7PGWl",
-      "installs": 23,
+      "installs": 24,
       "ios": "",
       "iosDev": "",
       "title": "TeleGroup Admin: Group Manager",
@@ -747,7 +747,7 @@
       "id": "com.deepiptv.app",
       "url": "https://play.google.com/store/apps/details?id=com.deepiptv.app",
       "icon": "https://play-lh.googleusercontent.com/zGUaOoCd9lDLSxgKqjNoe3tHAhhOZeLXL8yRXO-DRPY97JV-cl3fqTR5aLH-DF-kp2pBmFAL-f4ETa6rb8RivTc",
-      "installs": 19,
+      "installs": 20,
       "ios": "",
       "iosDev": "",
       "title": "DEEP IPTV",
@@ -1043,7 +1043,7 @@
       "id": "com.aimpro.app",
       "url": "https://play.google.com/store/apps/details?id=com.aimpro.app",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZS8tDjvWVBdaG72dPmt5hyBt0wjxAon-w8RUwzCVgIMQYGF7byGaEhl6XBFH1IH9uDHoQcFImQS0hejD3JGA54GSBUxrMY",
-      "installs": 166,
+      "installs": 170,
       "ios": "",
       "iosDev": "",
       "title": "AimPro - Pool Game Tool",
