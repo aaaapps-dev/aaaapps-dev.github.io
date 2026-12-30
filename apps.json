@@ -1,7 +1,7 @@
 {
   "developer": "AAAAPPS",
   "developerUrl": "https://play.google.com/store/apps/developer?id=AAAAPPS",
-  "updated": "2026-12-29T11:12:56.471Z",
+  "updated": "2026-12-30T10:53:25.197Z",
   "apps": [
     {
       "id": "com.deepplan.app",
@@ -74,6 +74,80 @@
           "summary": "अपने घर को 2D और 3D में डिज़ाइन करें: फ्लोर प्लान, फर्नीचर और स्मार्ट प्लान चेक।",
           "genre": "घर और उससे जुड़ी ज़रूरतें",
           "featureGraphic": "https://play-lh.googleusercontent.com/zaMR9B0zE3VHM4v4965J5bfVseKjyGoVyrhdaW8xZSlo2LGh2NqTVSvDUeOgOS2-eFkoLDHIgjgPb545EEZN"
+        }
+      }
+    },
+    {
+      "id": "com.deepbots.app",
+      "url": "https://play.google.com/store/apps/details?id=com.deepbots.app",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphY7l_AwXw9Zlg9oLbwlvuj2lMlmRoIdAdbFL3gJhtC4MH5Q50nkiwFB271i6pSzKoU7y3PAC2TiQoqchJEyzhWyOZyofRg",
+      "installs": 1,
+      "ios": "",
+      "iosDev": "",
+      "title": "Deep Bots for Discord",
+      "summary": "Manage your Discord servers from your phone: welcome, AutoMod, roles and more.",
+      "genre": "Tools",
+      "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphaYWuN7bEC7qBUaqkhqsHMwqvCWwMGVp1bHZGeMaJQx4aQFySqDdMl5LhjAm3XwUEcDjNhgPhdLjZIfuEwOrEZCXW1NuTM",
+      "i18n": {
+        "en": {
+          "title": "Deep Bots for Discord",
+          "summary": "Manage your Discord servers from your phone: welcome, AutoMod, roles and more.",
+          "genre": "Tools",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphaYWuN7bEC7qBUaqkhqsHMwqvCWwMGVp1bHZGeMaJQx4aQFySqDdMl5LhjAm3XwUEcDjNhgPhdLjZIfuEwOrEZCXW1NuTM"
+        },
+        "ar": {
+          "title": "Deep Bots for Discord",
+          "summary": "قم بإدارة خوادم Discord الخاصة بك من هاتفك: الترحيب، والتعديل التلقائي، والأدوار، والمزيد.",
+          "genre": "الأدوات",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphaYWuN7bEC7qBUaqkhqsHMwqvCWwMGVp1bHZGeMaJQx4aQFySqDdMl5LhjAm3XwUEcDjNhgPhdLjZIfuEwOrEZCXW1NuTM"
+        },
+        "es": {
+          "title": "Deep Bots for Discord",
+          "summary": "Gestiona tus servidores de Discord desde tu teléfono: bienvenida, AutoMod, roles y mucho más.",
+          "genre": "Herramientas",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphaYWuN7bEC7qBUaqkhqsHMwqvCWwMGVp1bHZGeMaJQx4aQFySqDdMl5LhjAm3XwUEcDjNhgPhdLjZIfuEwOrEZCXW1NuTM"
+        },
+        "pt": {
+          "title": "Deep Bots for Discord",
+          "summary": "Gerencie seus servidores do Discord pelo seu celular: mensagens de boas-vindas, AutoMod, cargos e muito mais.",
+          "genre": "Ferramentas",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphaYWuN7bEC7qBUaqkhqsHMwqvCWwMGVp1bHZGeMaJQx4aQFySqDdMl5LhjAm3XwUEcDjNhgPhdLjZIfuEwOrEZCXW1NuTM"
+        },
+        "fr": {
+          "title": "Deep Bots for Discord",
+          "summary": "Gérez vos serveurs Discord depuis votre téléphone : accueil, AutoMod, rôles et bien plus encore.",
+          "genre": "Outils",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphaYWuN7bEC7qBUaqkhqsHMwqvCWwMGVp1bHZGeMaJQx4aQFySqDdMl5LhjAm3XwUEcDjNhgPhdLjZIfuEwOrEZCXW1NuTM"
+        },
+        "de": {
+          "title": "Deep Bots for Discord",
+          "summary": "Verwalte deine Discord-Server von deinem Handy aus: Willkommen, AutoMod, Rollen und mehr.",
+          "genre": "Tools",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphaYWuN7bEC7qBUaqkhqsHMwqvCWwMGVp1bHZGeMaJQx4aQFySqDdMl5LhjAm3XwUEcDjNhgPhdLjZIfuEwOrEZCXW1NuTM"
+        },
+        "tr": {
+          "title": "Deep Bots for Discord",
+          "summary": "Discord sunucularınızı telefonunuzdan yönetin: karşılama, otomatik moderatör, roller ve daha fazlası.",
+          "genre": "Araçlar",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphaYWuN7bEC7qBUaqkhqsHMwqvCWwMGVp1bHZGeMaJQx4aQFySqDdMl5LhjAm3XwUEcDjNhgPhdLjZIfuEwOrEZCXW1NuTM"
+        },
+        "ru": {
+          "title": "Deep Bots for Discord",
+          "summary": "Управляйте своими серверами Discord с телефона: приветствие, автоматическая модерация, роли и многое другое.",
+          "genre": "Инструменты",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphaYWuN7bEC7qBUaqkhqsHMwqvCWwMGVp1bHZGeMaJQx4aQFySqDdMl5LhjAm3XwUEcDjNhgPhdLjZIfuEwOrEZCXW1NuTM"
+        },
+        "id": {
+          "title": "Deep Bots for Discord",
+          "summary": "Kelola server Discord Anda dari ponsel: sambutan, AutoMod, peran, dan lainnya.",
+          "genre": "Alat ",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphaYWuN7bEC7qBUaqkhqsHMwqvCWwMGVp1bHZGeMaJQx4aQFySqDdMl5LhjAm3XwUEcDjNhgPhdLjZIfuEwOrEZCXW1NuTM"
+        },
+        "hi": {
+          "title": "Deep Bots for Discord",
+          "summary": "अपने फोन से ही अपने Discord सर्वर को मैनेज करें: स्वागत, ऑटोमॉड, भूमिकाएं और बहुत कुछ।",
+          "genre": "टूल",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphaYWuN7bEC7qBUaqkhqsHMwqvCWwMGVp1bHZGeMaJQx4aQFySqDdMl5LhjAm3XwUEcDjNhgPhdLjZIfuEwOrEZCXW1NuTM"
         }
       }
     },
@@ -152,6 +226,80 @@
       }
     },
     {
+      "id": "com.deepcrosshair.app",
+      "url": "https://play.google.com/store/apps/details?id=com.deepcrosshair.app",
+      "icon": "https://play-lh.googleusercontent.com/L4fFyyB1EBCylqkPvqkxzQelIeFELqfQbgdDRQKwenSd_YTKluZ_3WPD0iC-Eue3w3NZP4cQTsB_-KsS1FRgaA",
+      "installs": 767,
+      "ios": "",
+      "iosDev": "",
+      "title": "Deep Crosshair: Aim Overlay",
+      "summary": "Custom crosshair overlay for your shooter games - clear, light &amp; easy to use.",
+      "genre": "Tools",
+      "featureGraphic": "https://play-lh.googleusercontent.com/WcgFI14MPKkXqC6XSjfKlkINLFW_F-MCmBdeKuQOg1e_7ZwrH9BpU-zkyvso9x3zVunwCP3BFsKboOCMJO8vOA",
+      "i18n": {
+        "en": {
+          "title": "Deep Crosshair: Aim Overlay",
+          "summary": "Custom crosshair overlay for your shooter games - clear, light &amp; easy to use.",
+          "genre": "Tools",
+          "featureGraphic": "https://play-lh.googleusercontent.com/WcgFI14MPKkXqC6XSjfKlkINLFW_F-MCmBdeKuQOg1e_7ZwrH9BpU-zkyvso9x3zVunwCP3BFsKboOCMJO8vOA"
+        },
+        "ar": {
+          "title": "Deep Crosshair: علامة تصويب",
+          "summary": "علامة تصويب مخصصة فوق ألعاب التصويب - واضحة وخفيفة وسهلة الاستخدام.",
+          "genre": "الأدوات",
+          "featureGraphic": "https://play-lh.googleusercontent.com/WcgFI14MPKkXqC6XSjfKlkINLFW_F-MCmBdeKuQOg1e_7ZwrH9BpU-zkyvso9x3zVunwCP3BFsKboOCMJO8vOA"
+        },
+        "es": {
+          "title": "Deep Crosshair: Mira Flotante",
+          "summary": "Mira personalizada para tus juegos de disparos: clara, ligera y fácil de usar.",
+          "genre": "Herramientas",
+          "featureGraphic": "https://play-lh.googleusercontent.com/WcgFI14MPKkXqC6XSjfKlkINLFW_F-MCmBdeKuQOg1e_7ZwrH9BpU-zkyvso9x3zVunwCP3BFsKboOCMJO8vOA"
+        },
+        "pt": {
+          "title": "Deep Crosshair: Mira na Tela",
+          "summary": "Mira personalizada sobre seus jogos de tiro: nítida, leve e fácil de usar.",
+          "genre": "Ferramentas",
+          "featureGraphic": "https://play-lh.googleusercontent.com/WcgFI14MPKkXqC6XSjfKlkINLFW_F-MCmBdeKuQOg1e_7ZwrH9BpU-zkyvso9x3zVunwCP3BFsKboOCMJO8vOA"
+        },
+        "fr": {
+          "title": "Deep Crosshair : Réticule",
+          "summary": "Réticule sur mesure pour vos jeux de tir : net, léger et simple à utiliser.",
+          "genre": "Outils",
+          "featureGraphic": "https://play-lh.googleusercontent.com/WcgFI14MPKkXqC6XSjfKlkINLFW_F-MCmBdeKuQOg1e_7ZwrH9BpU-zkyvso9x3zVunwCP3BFsKboOCMJO8vOA"
+        },
+        "de": {
+          "title": "Deep Crosshair: Fadenkreuz",
+          "summary": "Eigenes Fadenkreuz für deine Shooter – klar, leicht und kinderleicht.",
+          "genre": "Tools",
+          "featureGraphic": "https://play-lh.googleusercontent.com/WcgFI14MPKkXqC6XSjfKlkINLFW_F-MCmBdeKuQOg1e_7ZwrH9BpU-zkyvso9x3zVunwCP3BFsKboOCMJO8vOA"
+        },
+        "tr": {
+          "title": "Deep Crosshair: Nişan Katmanı",
+          "summary": "Nişancı oyunları için özel nişangah katmanı - net, hafif ve kolay.",
+          "genre": "Araçlar",
+          "featureGraphic": "https://play-lh.googleusercontent.com/WcgFI14MPKkXqC6XSjfKlkINLFW_F-MCmBdeKuQOg1e_7ZwrH9BpU-zkyvso9x3zVunwCP3BFsKboOCMJO8vOA"
+        },
+        "ru": {
+          "title": "Deep Crosshair: Прицел-оверлей",
+          "summary": "Свой прицел поверх любого шутера — чётко, легко и без лишних настроек.",
+          "genre": "Инструменты",
+          "featureGraphic": "https://play-lh.googleusercontent.com/WcgFI14MPKkXqC6XSjfKlkINLFW_F-MCmBdeKuQOg1e_7ZwrH9BpU-zkyvso9x3zVunwCP3BFsKboOCMJO8vOA"
+        },
+        "id": {
+          "title": "Deep Crosshair: Overlay Bidik",
+          "summary": "Overlay crosshair kustom untuk game tembak-tembakan - jelas, ringan &amp; mudah.",
+          "genre": "Alat ",
+          "featureGraphic": "https://play-lh.googleusercontent.com/WcgFI14MPKkXqC6XSjfKlkINLFW_F-MCmBdeKuQOg1e_7ZwrH9BpU-zkyvso9x3zVunwCP3BFsKboOCMJO8vOA"
+        },
+        "hi": {
+          "title": "Deep Crosshair: एम ओवरले",
+          "summary": "आपके शूटर गेम्स के लिए कस्टम क्रॉसहेयर ओवरले – साफ़, हल्का और इस्तेमाल में आसान।",
+          "genre": "टूल",
+          "featureGraphic": "https://play-lh.googleusercontent.com/WcgFI14MPKkXqC6XSjfKlkINLFW_F-MCmBdeKuQOg1e_7ZwrH9BpU-zkyvso9x3zVunwCP3BFsKboOCMJO8vOA"
+        }
+      }
+    },
+    {
       "id": "com.machdm.app",
       "url": "https://play.google.com/store/apps/details?id=com.machdm.app",
       "icon": "https://play-lh.googleusercontent.com/ouUvMdmNm8ZBaf-JpQti9u9EvWIhX5pXuVXKso5mntUSo6FmRP-Y2fzhUzQC3Q1_M2UFmD_Gz410l-dMvYLr",
@@ -222,80 +370,6 @@
           "summary": "प्रो वीडियो डाउनलोडर। नई तकनीक पेज पर मौजूद सभी वीडियो को तेजी से और बिना विज्ञापन के ढूंढ निकालती है।",
           "genre": "टूल",
           "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
-        }
-      }
-    },
-    {
-      "id": "com.deepcrosshair.app",
-      "url": "https://play.google.com/store/apps/details?id=com.deepcrosshair.app",
-      "icon": "https://play-lh.googleusercontent.com/L4fFyyB1EBCylqkPvqkxzQelIeFELqfQbgdDRQKwenSd_YTKluZ_3WPD0iC-Eue3w3NZP4cQTsB_-KsS1FRgaA",
-      "installs": 750,
-      "ios": "",
-      "iosDev": "",
-      "title": "Deep Crosshair: Aim Overlay",
-      "summary": "Custom crosshair overlay for your shooter games - clear, light &amp; easy to use.",
-      "genre": "Tools",
-      "featureGraphic": "https://play-lh.googleusercontent.com/WcgFI14MPKkXqC6XSjfKlkINLFW_F-MCmBdeKuQOg1e_7ZwrH9BpU-zkyvso9x3zVunwCP3BFsKboOCMJO8vOA",
-      "i18n": {
-        "en": {
-          "title": "Deep Crosshair: Aim Overlay",
-          "summary": "Custom crosshair overlay for your shooter games - clear, light &amp; easy to use.",
-          "genre": "Tools",
-          "featureGraphic": "https://play-lh.googleusercontent.com/WcgFI14MPKkXqC6XSjfKlkINLFW_F-MCmBdeKuQOg1e_7ZwrH9BpU-zkyvso9x3zVunwCP3BFsKboOCMJO8vOA"
-        },
-        "ar": {
-          "title": "Deep Crosshair: علامة تصويب",
-          "summary": "علامة تصويب مخصصة فوق ألعاب التصويب - واضحة وخفيفة وسهلة الاستخدام.",
-          "genre": "الأدوات",
-          "featureGraphic": "https://play-lh.googleusercontent.com/WcgFI14MPKkXqC6XSjfKlkINLFW_F-MCmBdeKuQOg1e_7ZwrH9BpU-zkyvso9x3zVunwCP3BFsKboOCMJO8vOA"
-        },
-        "es": {
-          "title": "Deep Crosshair: Mira Flotante",
-          "summary": "Mira personalizada para tus juegos de disparos: clara, ligera y fácil de usar.",
-          "genre": "Herramientas",
-          "featureGraphic": "https://play-lh.googleusercontent.com/WcgFI14MPKkXqC6XSjfKlkINLFW_F-MCmBdeKuQOg1e_7ZwrH9BpU-zkyvso9x3zVunwCP3BFsKboOCMJO8vOA"
-        },
-        "pt": {
-          "title": "Deep Crosshair: Mira na Tela",
-          "summary": "Mira personalizada sobre seus jogos de tiro: nítida, leve e fácil de usar.",
-          "genre": "Ferramentas",
-          "featureGraphic": "https://play-lh.googleusercontent.com/WcgFI14MPKkXqC6XSjfKlkINLFW_F-MCmBdeKuQOg1e_7ZwrH9BpU-zkyvso9x3zVunwCP3BFsKboOCMJO8vOA"
-        },
-        "fr": {
-          "title": "Deep Crosshair : Réticule",
-          "summary": "Réticule sur mesure pour vos jeux de tir : net, léger et simple à utiliser.",
-          "genre": "Outils",
-          "featureGraphic": "https://play-lh.googleusercontent.com/WcgFI14MPKkXqC6XSjfKlkINLFW_F-MCmBdeKuQOg1e_7ZwrH9BpU-zkyvso9x3zVunwCP3BFsKboOCMJO8vOA"
-        },
-        "de": {
-          "title": "Deep Crosshair: Fadenkreuz",
-          "summary": "Eigenes Fadenkreuz für deine Shooter – klar, leicht und kinderleicht.",
-          "genre": "Tools",
-          "featureGraphic": "https://play-lh.googleusercontent.com/WcgFI14MPKkXqC6XSjfKlkINLFW_F-MCmBdeKuQOg1e_7ZwrH9BpU-zkyvso9x3zVunwCP3BFsKboOCMJO8vOA"
-        },
-        "tr": {
-          "title": "Deep Crosshair: Nişan Katmanı",
-          "summary": "Nişancı oyunları için özel nişangah katmanı - net, hafif ve kolay.",
-          "genre": "Araçlar",
-          "featureGraphic": "https://play-lh.googleusercontent.com/WcgFI14MPKkXqC6XSjfKlkINLFW_F-MCmBdeKuQOg1e_7ZwrH9BpU-zkyvso9x3zVunwCP3BFsKboOCMJO8vOA"
-        },
-        "ru": {
-          "title": "Deep Crosshair: Прицел-оверлей",
-          "summary": "Свой прицел поверх любого шутера — чётко, легко и без лишних настроек.",
-          "genre": "Инструменты",
-          "featureGraphic": "https://play-lh.googleusercontent.com/WcgFI14MPKkXqC6XSjfKlkINLFW_F-MCmBdeKuQOg1e_7ZwrH9BpU-zkyvso9x3zVunwCP3BFsKboOCMJO8vOA"
-        },
-        "id": {
-          "title": "Deep Crosshair: Overlay Bidik",
-          "summary": "Overlay crosshair kustom untuk game tembak-tembakan - jelas, ringan &amp; mudah.",
-          "genre": "Alat ",
-          "featureGraphic": "https://play-lh.googleusercontent.com/WcgFI14MPKkXqC6XSjfKlkINLFW_F-MCmBdeKuQOg1e_7ZwrH9BpU-zkyvso9x3zVunwCP3BFsKboOCMJO8vOA"
-        },
-        "hi": {
-          "title": "Deep Crosshair: एम ओवरले",
-          "summary": "आपके शूटर गेम्स के लिए कस्टम क्रॉसहेयर ओवरले – साफ़, हल्का और इस्तेमाल में आसान।",
-          "genre": "टूल",
-          "featureGraphic": "https://play-lh.googleusercontent.com/WcgFI14MPKkXqC6XSjfKlkINLFW_F-MCmBdeKuQOg1e_7ZwrH9BpU-zkyvso9x3zVunwCP3BFsKboOCMJO8vOA"
         }
       }
     },
@@ -377,7 +451,7 @@
       "id": "com.deeppdfdownloader.app",
       "url": "https://play.google.com/store/apps/details?id=com.deeppdfdownloader.app",
       "icon": "https://play-lh.googleusercontent.com/FiHF9rWkWLgR5mPfli8-CUGIqi8xBOj46H0Y_x05yBMughJANhSvYBMsziDLc2jUSymBHlxvRULc51c-hmibrg",
-      "installs": 27,
+      "installs": 29,
       "ios": "",
       "iosDev": "",
       "title": "Deep Web PDF Downloader",
@@ -451,73 +525,73 @@
       "id": "com.balooters",
       "url": "https://play.google.com/store/apps/details?id=com.balooters",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbk9-Bp9z0_Ae_7ZIKL7WDpqNk0mGsBKjkiNJq0DqrM1eelZg43_QTEjJ5Z6BsCnHpkDqLHWaEZ4njbUw3z_NpM44zl6g",
-      "installs": 11,
+      "installs": 12,
       "ios": "",
       "iosDev": "",
       "title": "Balooters - Baloot Online",
       "summary": "Baloot online: Saudi card game with Qayd, Double and gifts, with friends or AI",
       "genre": "Card",
-      "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M",
+      "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphZRYu75TC0KhspCqICzqAZpH4h8xjFq0xWWd1je8SU_l6DcM-9vscNMyEcfP8O1HEn2UiQxzJaoF9KP_Rkc4ADAgnyWZyk",
       "i18n": {
         "en": {
           "title": "Balooters - Baloot Online",
           "summary": "Baloot online: Saudi card game with Qayd, Double and gifts, with friends or AI",
           "genre": "Card",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M"
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphZRYu75TC0KhspCqICzqAZpH4h8xjFq0xWWd1je8SU_l6DcM-9vscNMyEcfP8O1HEn2UiQxzJaoF9KP_Rkc4ADAgnyWZyk"
         },
         "ar": {
-          "title": "Balooters - Baloot Online",
+          "title": "بلوترز - بلوت أونلاين",
           "summary": "لعبة بلوت أونلاين: صكات، قيد، دبل وهدايا مع أصحابك أو ضد الكمبيوتر",
           "genre": "الورق",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M"
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphZRYu75TC0KhspCqICzqAZpH4h8xjFq0xWWd1je8SU_l6DcM-9vscNMyEcfP8O1HEn2UiQxzJaoF9KP_Rkc4ADAgnyWZyk"
         },
         "es": {
           "title": "Balooters - Baloot Online",
           "summary": "Baloot online: juego de cartas saudí con Qayd, Doble y regalos, con amigos o IA.",
           "genre": "Cartas",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M"
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphZRYu75TC0KhspCqICzqAZpH4h8xjFq0xWWd1je8SU_l6DcM-9vscNMyEcfP8O1HEn2UiQxzJaoF9KP_Rkc4ADAgnyWZyk"
         },
         "pt": {
           "title": "Balooters - Baloot Online",
           "summary": "Baloot online: Jogo de cartas saudita com Qayd, Dobro e presentes, com amigos ou IA",
           "genre": "Cartas",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M"
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphZRYu75TC0KhspCqICzqAZpH4h8xjFq0xWWd1je8SU_l6DcM-9vscNMyEcfP8O1HEn2UiQxzJaoF9KP_Rkc4ADAgnyWZyk"
         },
         "fr": {
           "title": "Balooters - Baloot Online",
           "summary": "Baloot en ligne : jeu de cartes saoudien avec Qayd, Double et cadeaux, jouable avec des amis ou l’IA.",
           "genre": "Cartes",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M"
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphZRYu75TC0KhspCqICzqAZpH4h8xjFq0xWWd1je8SU_l6DcM-9vscNMyEcfP8O1HEn2UiQxzJaoF9KP_Rkc4ADAgnyWZyk"
         },
         "de": {
           "title": "Balooters - Baloot Online",
           "summary": "Baloot online: Saudi-arabisches Kartenspiel mit Qayd, Double und Geschenken, mit Freunden oder KI",
           "genre": "Karten",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M"
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphZRYu75TC0KhspCqICzqAZpH4h8xjFq0xWWd1je8SU_l6DcM-9vscNMyEcfP8O1HEn2UiQxzJaoF9KP_Rkc4ADAgnyWZyk"
         },
         "tr": {
           "title": "Balooters - Baloot Online",
           "summary": "Baloot online: Qayd, Double ve hediyeler içeren, arkadaşlarınızla veya yapay zekayla oynayabileceğiniz Suudi kart oyunu.",
           "genre": "Kart",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M"
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphZRYu75TC0KhspCqICzqAZpH4h8xjFq0xWWd1je8SU_l6DcM-9vscNMyEcfP8O1HEn2UiQxzJaoF9KP_Rkc4ADAgnyWZyk"
         },
         "ru": {
           "title": "Balooters - Baloot Online",
           "summary": "Baloot онлайн: саудовская карточная игра с кайдом, удвоением ставки и подарками, с друзьями или с искусственным интеллектом.",
           "genre": "Карточные",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M"
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphZRYu75TC0KhspCqICzqAZpH4h8xjFq0xWWd1je8SU_l6DcM-9vscNMyEcfP8O1HEn2UiQxzJaoF9KP_Rkc4ADAgnyWZyk"
         },
         "id": {
           "title": "Balooters - Baloot Online",
           "summary": "Baloot online: Permainan kartu Saudi dengan Qayd, Double, dan hadiah, dimainkan bersama teman atau AI.",
           "genre": "Kartu",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M"
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphZRYu75TC0KhspCqICzqAZpH4h8xjFq0xWWd1je8SU_l6DcM-9vscNMyEcfP8O1HEn2UiQxzJaoF9KP_Rkc4ADAgnyWZyk"
         },
         "hi": {
           "title": "Balooters - Baloot Online",
           "summary": "बलूट ऑनलाइन: क़ायद, डबल और उपहारों वाला सऊदी कार्ड गेम, दोस्तों या एआई के साथ खेलें.",
           "genre": "कार्ड",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphb1HeOTP1SnztQ7-pBgvgNhjgwQS8haQmbmzLvXZ2tFJMaBxh7Wk5U-FN14XY-dHSI_j6FMsa9-U9vtPl7f1IsEE_FuG7M"
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphZRYu75TC0KhspCqICzqAZpH4h8xjFq0xWWd1je8SU_l6DcM-9vscNMyEcfP8O1HEn2UiQxzJaoF9KP_Rkc4ADAgnyWZyk"
         }
       }
     },
@@ -673,7 +747,7 @@
       "id": "com.carromaimpro.app",
       "url": "https://play.google.com/store/apps/details?id=com.carromaimpro.app",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecpham6Qg9eM37oruwz1poHxOILNxW6eRzKEm04R1tniHKPhY4fOWSIZUtPmqkBb6zyZ66-4oB2Mx6XBlzdmqTV47lNu7ANM8",
-      "installs": 1162,
+      "installs": 1381,
       "ios": "",
       "iosDev": "",
       "title": "Carrom AimPro",
@@ -818,84 +892,10 @@
       }
     },
     {
-      "id": "com.deepiptv.app",
-      "url": "https://play.google.com/store/apps/details?id=com.deepiptv.app",
-      "icon": "https://play-lh.googleusercontent.com/zGUaOoCd9lDLSxgKqjNoe3tHAhhOZeLXL8yRXO-DRPY97JV-cl3fqTR5aLH-DF-kp2pBmFAL-f4ETa6rb8RivTc",
-      "installs": 21,
-      "ios": "",
-      "iosDev": "",
-      "title": "DEEP IPTV",
-      "summary": "Advanced IPTV player with DEEP Shield, offline downloads, casting .",
-      "genre": "Entertainment",
-      "featureGraphic": "https://play-lh.googleusercontent.com/272vQLTIo7SBLgTR7qHlbt8rXRBCgqGqs9B8wbQFkzuYXMQ0epi9Sr1hNfOwMajcTPlbBlQGNx-zen0hA66tkw",
-      "i18n": {
-        "en": {
-          "title": "DEEP IPTV",
-          "summary": "Advanced IPTV player with DEEP Shield, offline downloads, casting .",
-          "genre": "Entertainment",
-          "featureGraphic": "https://play-lh.googleusercontent.com/272vQLTIo7SBLgTR7qHlbt8rXRBCgqGqs9B8wbQFkzuYXMQ0epi9Sr1hNfOwMajcTPlbBlQGNx-zen0hA66tkw"
-        },
-        "ar": {
-          "title": "DEEP IPTV",
-          "summary": "مشغل IPTV متطور مزود بتقنية DEEP Shield، وإمكانية التنزيل دون اتصال بالإنترنت، والبث.",
-          "genre": "ترفيه",
-          "featureGraphic": "https://play-lh.googleusercontent.com/272vQLTIo7SBLgTR7qHlbt8rXRBCgqGqs9B8wbQFkzuYXMQ0epi9Sr1hNfOwMajcTPlbBlQGNx-zen0hA66tkw"
-        },
-        "es": {
-          "title": "DEEP IPTV",
-          "summary": "Reproductor IPTV avanzado con DEEP Shield, descargas sin conexión y transmisión de contenido.",
-          "genre": "Entretenimiento",
-          "featureGraphic": "https://play-lh.googleusercontent.com/272vQLTIo7SBLgTR7qHlbt8rXRBCgqGqs9B8wbQFkzuYXMQ0epi9Sr1hNfOwMajcTPlbBlQGNx-zen0hA66tkw"
-        },
-        "pt": {
-          "title": "DEEP IPTV",
-          "summary": "Reprodutor IPTV avançado com DEEP Shield, downloads offline e transmissão.",
-          "genre": "Entretenimento",
-          "featureGraphic": "https://play-lh.googleusercontent.com/272vQLTIo7SBLgTR7qHlbt8rXRBCgqGqs9B8wbQFkzuYXMQ0epi9Sr1hNfOwMajcTPlbBlQGNx-zen0hA66tkw"
-        },
-        "fr": {
-          "title": "DEEP IPTV",
-          "summary": "Lecteur IPTV avancé avec DEEP Shield, téléchargements hors ligne, diffusion.",
-          "genre": "Divertissement",
-          "featureGraphic": "https://play-lh.googleusercontent.com/272vQLTIo7SBLgTR7qHlbt8rXRBCgqGqs9B8wbQFkzuYXMQ0epi9Sr1hNfOwMajcTPlbBlQGNx-zen0hA66tkw"
-        },
-        "de": {
-          "title": "DEEP IPTV",
-          "summary": "Fortschrittlicher IPTV-Player mit DEEP Shield, Offline-Downloads und Casting-Funktion.",
-          "genre": "Unterhaltung",
-          "featureGraphic": "https://play-lh.googleusercontent.com/272vQLTIo7SBLgTR7qHlbt8rXRBCgqGqs9B8wbQFkzuYXMQ0epi9Sr1hNfOwMajcTPlbBlQGNx-zen0hA66tkw"
-        },
-        "tr": {
-          "title": "DEEP IPTV",
-          "summary": "DEEP Shield özellikli, çevrimdışı indirme ve yayınlama özelliklerine sahip gelişmiş IPTV oynatıcısı.",
-          "genre": "Eğlence",
-          "featureGraphic": "https://play-lh.googleusercontent.com/272vQLTIo7SBLgTR7qHlbt8rXRBCgqGqs9B8wbQFkzuYXMQ0epi9Sr1hNfOwMajcTPlbBlQGNx-zen0hA66tkw"
-        },
-        "ru": {
-          "title": "DEEP IPTV",
-          "summary": "Усовершенствованный IPTV-плеер с DEEP Shield, возможностью загрузки контента для просмотра в автономном режиме и функцией трансляции экрана.",
-          "genre": "Развлечения",
-          "featureGraphic": "https://play-lh.googleusercontent.com/272vQLTIo7SBLgTR7qHlbt8rXRBCgqGqs9B8wbQFkzuYXMQ0epi9Sr1hNfOwMajcTPlbBlQGNx-zen0hA66tkw"
-        },
-        "id": {
-          "title": "DEEP IPTV",
-          "summary": "Pemutar IPTV canggih dengan DEEP Shield, unduhan offline, dan casting.",
-          "genre": "Hiburan",
-          "featureGraphic": "https://play-lh.googleusercontent.com/272vQLTIo7SBLgTR7qHlbt8rXRBCgqGqs9B8wbQFkzuYXMQ0epi9Sr1hNfOwMajcTPlbBlQGNx-zen0hA66tkw"
-        },
-        "hi": {
-          "title": "DEEP IPTV",
-          "summary": "डीप शील्ड, ऑफलाइन डाउनलोड और कास्टिंग की सुविधा वाला उन्नत आईपीटीवी प्लेयर।",
-          "genre": "मनोरंजन",
-          "featureGraphic": "https://play-lh.googleusercontent.com/272vQLTIo7SBLgTR7qHlbt8rXRBCgqGqs9B8wbQFkzuYXMQ0epi9Sr1hNfOwMajcTPlbBlQGNx-zen0hA66tkw"
-        }
-      }
-    },
-    {
       "id": "com.deepkeyboard.app",
       "url": "https://play.google.com/store/apps/details?id=com.deepkeyboard.app",
       "icon": "https://play-lh.googleusercontent.com/jE6bwHwllbcH8Tu3dYLbtTnxwv5rAOiYt85zODt9gGrsrgghWmgCLxogaAu3EXvA6bcgzHht6OZbELBhZt9G",
-      "installs": 17,
+      "installs": 18,
       "ios": "",
       "iosDev": "",
       "title": "Deep Keyboard - Full Features",
@@ -1036,6 +1036,80 @@
           "summary": "समर्थित सूचनाओं और मीडिया को स्थानीय रूप से सुरक्षित रखें ताकि उनकी समीक्षा और पहुंच आसान हो सके।",
           "genre": "टूल",
           "featureGraphic": "https://play-lh.googleusercontent.com/7ybESwmMOQi7HlRFaAUlUfKr6r8JY9MzJUrdLdhCTmY48bPxiuUZ9GOnrpXXtLIHOou8UfXY9sO_LqiOn8dRNbc"
+        }
+      }
+    },
+    {
+      "id": "com.deepiptv.app",
+      "url": "https://play.google.com/store/apps/details?id=com.deepiptv.app",
+      "icon": "https://play-lh.googleusercontent.com/zGUaOoCd9lDLSxgKqjNoe3tHAhhOZeLXL8yRXO-DRPY97JV-cl3fqTR5aLH-DF-kp2pBmFAL-f4ETa6rb8RivTc",
+      "installs": 21,
+      "ios": "https://apps.apple.com/app/id6848609516",
+      "iosDev": "https://apps.apple.com/developer/id6843651273",
+      "title": "DEEP IPTV",
+      "summary": "Advanced IPTV player with DEEP Shield, offline downloads, casting .",
+      "genre": "Entertainment",
+      "featureGraphic": "https://play-lh.googleusercontent.com/272vQLTIo7SBLgTR7qHlbt8rXRBCgqGqs9B8wbQFkzuYXMQ0epi9Sr1hNfOwMajcTPlbBlQGNx-zen0hA66tkw",
+      "i18n": {
+        "en": {
+          "title": "DEEP IPTV",
+          "summary": "Advanced IPTV player with DEEP Shield, offline downloads, casting .",
+          "genre": "Entertainment",
+          "featureGraphic": "https://play-lh.googleusercontent.com/272vQLTIo7SBLgTR7qHlbt8rXRBCgqGqs9B8wbQFkzuYXMQ0epi9Sr1hNfOwMajcTPlbBlQGNx-zen0hA66tkw"
+        },
+        "ar": {
+          "title": "DEEP IPTV",
+          "summary": "مشغل IPTV متطور مزود بتقنية DEEP Shield، وإمكانية التنزيل دون اتصال بالإنترنت، والبث.",
+          "genre": "ترفيه",
+          "featureGraphic": "https://play-lh.googleusercontent.com/272vQLTIo7SBLgTR7qHlbt8rXRBCgqGqs9B8wbQFkzuYXMQ0epi9Sr1hNfOwMajcTPlbBlQGNx-zen0hA66tkw"
+        },
+        "es": {
+          "title": "DEEP IPTV",
+          "summary": "Reproductor IPTV avanzado con DEEP Shield, descargas sin conexión y transmisión de contenido.",
+          "genre": "Entretenimiento",
+          "featureGraphic": "https://play-lh.googleusercontent.com/272vQLTIo7SBLgTR7qHlbt8rXRBCgqGqs9B8wbQFkzuYXMQ0epi9Sr1hNfOwMajcTPlbBlQGNx-zen0hA66tkw"
+        },
+        "pt": {
+          "title": "DEEP IPTV",
+          "summary": "Reprodutor IPTV avançado com DEEP Shield, downloads offline e transmissão.",
+          "genre": "Entretenimento",
+          "featureGraphic": "https://play-lh.googleusercontent.com/272vQLTIo7SBLgTR7qHlbt8rXRBCgqGqs9B8wbQFkzuYXMQ0epi9Sr1hNfOwMajcTPlbBlQGNx-zen0hA66tkw"
+        },
+        "fr": {
+          "title": "DEEP IPTV",
+          "summary": "Lecteur IPTV avancé avec DEEP Shield, téléchargements hors ligne, diffusion.",
+          "genre": "Divertissement",
+          "featureGraphic": "https://play-lh.googleusercontent.com/272vQLTIo7SBLgTR7qHlbt8rXRBCgqGqs9B8wbQFkzuYXMQ0epi9Sr1hNfOwMajcTPlbBlQGNx-zen0hA66tkw"
+        },
+        "de": {
+          "title": "DEEP IPTV",
+          "summary": "Fortschrittlicher IPTV-Player mit DEEP Shield, Offline-Downloads und Casting-Funktion.",
+          "genre": "Unterhaltung",
+          "featureGraphic": "https://play-lh.googleusercontent.com/272vQLTIo7SBLgTR7qHlbt8rXRBCgqGqs9B8wbQFkzuYXMQ0epi9Sr1hNfOwMajcTPlbBlQGNx-zen0hA66tkw"
+        },
+        "tr": {
+          "title": "DEEP IPTV",
+          "summary": "DEEP Shield özellikli, çevrimdışı indirme ve yayınlama özelliklerine sahip gelişmiş IPTV oynatıcısı.",
+          "genre": "Eğlence",
+          "featureGraphic": "https://play-lh.googleusercontent.com/272vQLTIo7SBLgTR7qHlbt8rXRBCgqGqs9B8wbQFkzuYXMQ0epi9Sr1hNfOwMajcTPlbBlQGNx-zen0hA66tkw"
+        },
+        "ru": {
+          "title": "DEEP IPTV",
+          "summary": "Усовершенствованный IPTV-плеер с DEEP Shield, возможностью загрузки контента для просмотра в автономном режиме и функцией трансляции экрана.",
+          "genre": "Развлечения",
+          "featureGraphic": "https://play-lh.googleusercontent.com/272vQLTIo7SBLgTR7qHlbt8rXRBCgqGqs9B8wbQFkzuYXMQ0epi9Sr1hNfOwMajcTPlbBlQGNx-zen0hA66tkw"
+        },
+        "id": {
+          "title": "DEEP IPTV",
+          "summary": "Pemutar IPTV canggih dengan DEEP Shield, unduhan offline, dan casting.",
+          "genre": "Hiburan",
+          "featureGraphic": "https://play-lh.googleusercontent.com/272vQLTIo7SBLgTR7qHlbt8rXRBCgqGqs9B8wbQFkzuYXMQ0epi9Sr1hNfOwMajcTPlbBlQGNx-zen0hA66tkw"
+        },
+        "hi": {
+          "title": "DEEP IPTV",
+          "summary": "डीप शील्ड, ऑफलाइन डाउनलोड और कास्टिंग की सुविधा वाला उन्नत आईपीटीवी प्लेयर।",
+          "genre": "मनोरंजन",
+          "featureGraphic": "https://play-lh.googleusercontent.com/272vQLTIo7SBLgTR7qHlbt8rXRBCgqGqs9B8wbQFkzuYXMQ0epi9Sr1hNfOwMajcTPlbBlQGNx-zen0hA66tkw"
         }
       }
     },
