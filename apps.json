@@ -1,13 +1,13 @@
 {
   "developer": "AAAAPPS",
   "developerUrl": "https://play.google.com/store/apps/developer?id=AAAAPPS",
-  "updated": "2026-12-30T10:53:25.197Z",
+  "updated": "2026-12-31T02:49:20.226Z",
   "apps": [
     {
       "id": "com.deepplan.app",
       "url": "https://play.google.com/store/apps/details?id=com.deepplan.app",
       "icon": "https://play-lh.googleusercontent.com/IGUYeZXvI7MbiGP8eUp1S_ntByHWOVw647ilxrfcbiS3EbdVX-i6FKjhD8AyHEXbJuXWZtRmHV5MNv2P0Wdu3A",
-      "installs": 271,
+      "installs": 272,
       "ios": "https://apps.apple.com/app/id6845247119",
       "iosDev": "https://apps.apple.com/developer/id6843651273",
       "title": "DEEP Plan: 3D Floor Plan Maker",
@@ -229,7 +229,7 @@
       "id": "com.deepcrosshair.app",
       "url": "https://play.google.com/store/apps/details?id=com.deepcrosshair.app",
       "icon": "https://play-lh.googleusercontent.com/L4fFyyB1EBCylqkPvqkxzQelIeFELqfQbgdDRQKwenSd_YTKluZ_3WPD0iC-Eue3w3NZP4cQTsB_-KsS1FRgaA",
-      "installs": 767,
+      "installs": 798,
       "ios": "",
       "iosDev": "",
       "title": "Deep Crosshair: Aim Overlay",
@@ -296,6 +296,80 @@
           "summary": "आपके शूटर गेम्स के लिए कस्टम क्रॉसहेयर ओवरले – साफ़, हल्का और इस्तेमाल में आसान।",
           "genre": "टूल",
           "featureGraphic": "https://play-lh.googleusercontent.com/WcgFI14MPKkXqC6XSjfKlkINLFW_F-MCmBdeKuQOg1e_7ZwrH9BpU-zkyvso9x3zVunwCP3BFsKboOCMJO8vOA"
+        }
+      }
+    },
+    {
+      "id": "com.deeplauncher.app",
+      "url": "https://play.google.com/store/apps/details?id=com.deeplauncher.app",
+      "icon": "https://play-lh.googleusercontent.com/FOteJDZOZe4QCbJwgjHdV8WWp1MnR17o7TjHC79dpmyuXd886W-IEDwIbj9x96GirlsEQ_SRyqmRMWvRy_V4dw",
+      "installs": 1111,
+      "ios": "",
+      "iosDev": "",
+      "title": "Deep Launcher: Light & Fast",
+      "summary": "Full customization, smooth speed and a light launcher that saves battery",
+      "genre": "Personalization",
+      "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE",
+      "i18n": {
+        "en": {
+          "title": "Deep Launcher: Light & Fast",
+          "summary": "Full customization, smooth speed and a light launcher that saves battery",
+          "genre": "Personalization",
+          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
+        },
+        "ar": {
+          "title": "Deep Launcher: Light & Fast",
+          "summary": "إمكانية تخصيص كاملة، وسرعة سلسة، وقاذفة خفيفة الوزن توفر البطارية",
+          "genre": "تخصيص",
+          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
+        },
+        "es": {
+          "title": "Deep Launcher: Light & Fast",
+          "summary": "Personalización completa, velocidad fluida y un lanzador ligero que ahorra batería.",
+          "genre": "Personalización",
+          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
+        },
+        "pt": {
+          "title": "Deep Launcher: Light & Fast",
+          "summary": "Totalmente personalizável, velocidade suave e um lançador leve que economiza bateria.",
+          "genre": "Personalização",
+          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
+        },
+        "fr": {
+          "title": "Deep Launcher: Light & Fast",
+          "summary": "Personnalisation complète, vitesse fluide et lanceur léger préservant la batterie",
+          "genre": "Personnalisation",
+          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
+        },
+        "de": {
+          "title": "Deep Launcher: Light & Fast",
+          "summary": "Vollständige Anpassungsmöglichkeiten, flüssige Geschwindigkeit und ein leichter Launcher, der Batterie spart.",
+          "genre": "Personalisierung",
+          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
+        },
+        "tr": {
+          "title": "Deep Launcher: Light & Fast",
+          "summary": "Tamamen özelleştirilebilir, akıcı hız ve pil tasarrufu sağlayan hafif bir başlatıcı.",
+          "genre": "Kişiselleştirme",
+          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
+        },
+        "ru": {
+          "title": "Deep Launcher: Light & Fast",
+          "summary": "Полная настройка, плавная скорость и лёгкий лаунчер, экономящий заряд батареи.",
+          "genre": "Персонализация",
+          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
+        },
+        "id": {
+          "title": "Deep Launcher: Light & Fast",
+          "summary": "Kustomisasi penuh, kecepatan lancar, dan peluncur ringan yang menghemat baterai.",
+          "genre": "Personalisasi",
+          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
+        },
+        "hi": {
+          "title": "Deep Launcher: Light & Fast",
+          "summary": "पूर्ण अनुकूलन, सहज गति और बैटरी बचाने वाला हल्का लॉन्चर",
+          "genre": "मनमुताबिक बनाना",
+          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
         }
       }
     },
@@ -374,80 +448,6 @@
       }
     },
     {
-      "id": "com.deeplauncher.app",
-      "url": "https://play.google.com/store/apps/details?id=com.deeplauncher.app",
-      "icon": "https://play-lh.googleusercontent.com/FOteJDZOZe4QCbJwgjHdV8WWp1MnR17o7TjHC79dpmyuXd886W-IEDwIbj9x96GirlsEQ_SRyqmRMWvRy_V4dw",
-      "installs": 1084,
-      "ios": "",
-      "iosDev": "",
-      "title": "Deep Launcher: Light & Fast",
-      "summary": "Full customization, smooth speed and a light launcher that saves battery",
-      "genre": "Personalization",
-      "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE",
-      "i18n": {
-        "en": {
-          "title": "Deep Launcher: Light & Fast",
-          "summary": "Full customization, smooth speed and a light launcher that saves battery",
-          "genre": "Personalization",
-          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
-        },
-        "ar": {
-          "title": "Deep Launcher: Light & Fast",
-          "summary": "إمكانية تخصيص كاملة، وسرعة سلسة، وقاذفة خفيفة الوزن توفر البطارية",
-          "genre": "تخصيص",
-          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
-        },
-        "es": {
-          "title": "Deep Launcher: Light & Fast",
-          "summary": "Personalización completa, velocidad fluida y un lanzador ligero que ahorra batería.",
-          "genre": "Personalización",
-          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
-        },
-        "pt": {
-          "title": "Deep Launcher: Light & Fast",
-          "summary": "Totalmente personalizável, velocidade suave e um lançador leve que economiza bateria.",
-          "genre": "Personalização",
-          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
-        },
-        "fr": {
-          "title": "Deep Launcher: Light & Fast",
-          "summary": "Personnalisation complète, vitesse fluide et lanceur léger préservant la batterie",
-          "genre": "Personnalisation",
-          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
-        },
-        "de": {
-          "title": "Deep Launcher: Light & Fast",
-          "summary": "Vollständige Anpassungsmöglichkeiten, flüssige Geschwindigkeit und ein leichter Launcher, der Batterie spart.",
-          "genre": "Personalisierung",
-          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
-        },
-        "tr": {
-          "title": "Deep Launcher: Light & Fast",
-          "summary": "Tamamen özelleştirilebilir, akıcı hız ve pil tasarrufu sağlayan hafif bir başlatıcı.",
-          "genre": "Kişiselleştirme",
-          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
-        },
-        "ru": {
-          "title": "Deep Launcher: Light & Fast",
-          "summary": "Полная настройка, плавная скорость и лёгкий лаунчер, экономящий заряд батареи.",
-          "genre": "Персонализация",
-          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
-        },
-        "id": {
-          "title": "Deep Launcher: Light & Fast",
-          "summary": "Kustomisasi penuh, kecepatan lancar, dan peluncur ringan yang menghemat baterai.",
-          "genre": "Personalisasi",
-          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
-        },
-        "hi": {
-          "title": "Deep Launcher: Light & Fast",
-          "summary": "पूर्ण अनुकूलन, सहज गति और बैटरी बचाने वाला हल्का लॉन्चर",
-          "genre": "मनमुताबिक बनाना",
-          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
-        }
-      }
-    },
-    {
       "id": "com.deeppdfdownloader.app",
       "url": "https://play.google.com/store/apps/details?id=com.deeppdfdownloader.app",
       "icon": "https://play-lh.googleusercontent.com/FiHF9rWkWLgR5mPfli8-CUGIqi8xBOj46H0Y_x05yBMughJANhSvYBMsziDLc2jUSymBHlxvRULc51c-hmibrg",
@@ -518,80 +518,6 @@
           "summary": "किसी भी वेबसाइट से कोई भी पीडीएफ फाइल सेव करें – इमेज पेज, फ्लिपबुक और ऑनलाइन पीडीएफ रीडर।",
           "genre": "प्रॉडक्टिविटी",
           "featureGraphic": "https://play-lh.googleusercontent.com/GyGDYWVKezYRjVHfGVL5AQtfctbt0PrE7zIR6njJSu0p0EQd26XYebUyv9XuukQsjb3-VCUvk7NYBqP6WjHpqA"
-        }
-      }
-    },
-    {
-      "id": "com.balooters",
-      "url": "https://play.google.com/store/apps/details?id=com.balooters",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbk9-Bp9z0_Ae_7ZIKL7WDpqNk0mGsBKjkiNJq0DqrM1eelZg43_QTEjJ5Z6BsCnHpkDqLHWaEZ4njbUw3z_NpM44zl6g",
-      "installs": 12,
-      "ios": "",
-      "iosDev": "",
-      "title": "Balooters - Baloot Online",
-      "summary": "Baloot online: Saudi card game with Qayd, Double and gifts, with friends or AI",
-      "genre": "Card",
-      "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphZRYu75TC0KhspCqICzqAZpH4h8xjFq0xWWd1je8SU_l6DcM-9vscNMyEcfP8O1HEn2UiQxzJaoF9KP_Rkc4ADAgnyWZyk",
-      "i18n": {
-        "en": {
-          "title": "Balooters - Baloot Online",
-          "summary": "Baloot online: Saudi card game with Qayd, Double and gifts, with friends or AI",
-          "genre": "Card",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphZRYu75TC0KhspCqICzqAZpH4h8xjFq0xWWd1je8SU_l6DcM-9vscNMyEcfP8O1HEn2UiQxzJaoF9KP_Rkc4ADAgnyWZyk"
-        },
-        "ar": {
-          "title": "بلوترز - بلوت أونلاين",
-          "summary": "لعبة بلوت أونلاين: صكات، قيد، دبل وهدايا مع أصحابك أو ضد الكمبيوتر",
-          "genre": "الورق",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphZRYu75TC0KhspCqICzqAZpH4h8xjFq0xWWd1je8SU_l6DcM-9vscNMyEcfP8O1HEn2UiQxzJaoF9KP_Rkc4ADAgnyWZyk"
-        },
-        "es": {
-          "title": "Balooters - Baloot Online",
-          "summary": "Baloot online: juego de cartas saudí con Qayd, Doble y regalos, con amigos o IA.",
-          "genre": "Cartas",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphZRYu75TC0KhspCqICzqAZpH4h8xjFq0xWWd1je8SU_l6DcM-9vscNMyEcfP8O1HEn2UiQxzJaoF9KP_Rkc4ADAgnyWZyk"
-        },
-        "pt": {
-          "title": "Balooters - Baloot Online",
-          "summary": "Baloot online: Jogo de cartas saudita com Qayd, Dobro e presentes, com amigos ou IA",
-          "genre": "Cartas",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphZRYu75TC0KhspCqICzqAZpH4h8xjFq0xWWd1je8SU_l6DcM-9vscNMyEcfP8O1HEn2UiQxzJaoF9KP_Rkc4ADAgnyWZyk"
-        },
-        "fr": {
-          "title": "Balooters - Baloot Online",
-          "summary": "Baloot en ligne : jeu de cartes saoudien avec Qayd, Double et cadeaux, jouable avec des amis ou l’IA.",
-          "genre": "Cartes",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphZRYu75TC0KhspCqICzqAZpH4h8xjFq0xWWd1je8SU_l6DcM-9vscNMyEcfP8O1HEn2UiQxzJaoF9KP_Rkc4ADAgnyWZyk"
-        },
-        "de": {
-          "title": "Balooters - Baloot Online",
-          "summary": "Baloot online: Saudi-arabisches Kartenspiel mit Qayd, Double und Geschenken, mit Freunden oder KI",
-          "genre": "Karten",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphZRYu75TC0KhspCqICzqAZpH4h8xjFq0xWWd1je8SU_l6DcM-9vscNMyEcfP8O1HEn2UiQxzJaoF9KP_Rkc4ADAgnyWZyk"
-        },
-        "tr": {
-          "title": "Balooters - Baloot Online",
-          "summary": "Baloot online: Qayd, Double ve hediyeler içeren, arkadaşlarınızla veya yapay zekayla oynayabileceğiniz Suudi kart oyunu.",
-          "genre": "Kart",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphZRYu75TC0KhspCqICzqAZpH4h8xjFq0xWWd1je8SU_l6DcM-9vscNMyEcfP8O1HEn2UiQxzJaoF9KP_Rkc4ADAgnyWZyk"
-        },
-        "ru": {
-          "title": "Balooters - Baloot Online",
-          "summary": "Baloot онлайн: саудовская карточная игра с кайдом, удвоением ставки и подарками, с друзьями или с искусственным интеллектом.",
-          "genre": "Карточные",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphZRYu75TC0KhspCqICzqAZpH4h8xjFq0xWWd1je8SU_l6DcM-9vscNMyEcfP8O1HEn2UiQxzJaoF9KP_Rkc4ADAgnyWZyk"
-        },
-        "id": {
-          "title": "Balooters - Baloot Online",
-          "summary": "Baloot online: Permainan kartu Saudi dengan Qayd, Double, dan hadiah, dimainkan bersama teman atau AI.",
-          "genre": "Kartu",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphZRYu75TC0KhspCqICzqAZpH4h8xjFq0xWWd1je8SU_l6DcM-9vscNMyEcfP8O1HEn2UiQxzJaoF9KP_Rkc4ADAgnyWZyk"
-        },
-        "hi": {
-          "title": "Balooters - Baloot Online",
-          "summary": "बलूट ऑनलाइन: क़ायद, डबल और उपहारों वाला सऊदी कार्ड गेम, दोस्तों या एआई के साथ खेलें.",
-          "genre": "कार्ड",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphZRYu75TC0KhspCqICzqAZpH4h8xjFq0xWWd1je8SU_l6DcM-9vscNMyEcfP8O1HEn2UiQxzJaoF9KP_Rkc4ADAgnyWZyk"
         }
       }
     },
@@ -670,10 +596,84 @@
       }
     },
     {
+      "id": "com.balooters",
+      "url": "https://play.google.com/store/apps/details?id=com.balooters",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbk9-Bp9z0_Ae_7ZIKL7WDpqNk0mGsBKjkiNJq0DqrM1eelZg43_QTEjJ5Z6BsCnHpkDqLHWaEZ4njbUw3z_NpM44zl6g",
+      "installs": 12,
+      "ios": "",
+      "iosDev": "",
+      "title": "Balooters - Baloot Online",
+      "summary": "Baloot online: Saudi card game with Qayd, Double and gifts, with friends or AI",
+      "genre": "Card",
+      "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphZRYu75TC0KhspCqICzqAZpH4h8xjFq0xWWd1je8SU_l6DcM-9vscNMyEcfP8O1HEn2UiQxzJaoF9KP_Rkc4ADAgnyWZyk",
+      "i18n": {
+        "en": {
+          "title": "Balooters - Baloot Online",
+          "summary": "Baloot online: Saudi card game with Qayd, Double and gifts, with friends or AI",
+          "genre": "Card",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphZRYu75TC0KhspCqICzqAZpH4h8xjFq0xWWd1je8SU_l6DcM-9vscNMyEcfP8O1HEn2UiQxzJaoF9KP_Rkc4ADAgnyWZyk"
+        },
+        "ar": {
+          "title": "بلوترز - بلوت أونلاين",
+          "summary": "لعبة بلوت أونلاين: صكات، قيد، دبل وهدايا مع أصحابك أو ضد الكمبيوتر",
+          "genre": "الورق",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphZRYu75TC0KhspCqICzqAZpH4h8xjFq0xWWd1je8SU_l6DcM-9vscNMyEcfP8O1HEn2UiQxzJaoF9KP_Rkc4ADAgnyWZyk"
+        },
+        "es": {
+          "title": "Balooters - Baloot Online",
+          "summary": "Baloot online: juego de cartas saudí con Qayd, Doble y regalos, con amigos o IA.",
+          "genre": "Cartas",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphZRYu75TC0KhspCqICzqAZpH4h8xjFq0xWWd1je8SU_l6DcM-9vscNMyEcfP8O1HEn2UiQxzJaoF9KP_Rkc4ADAgnyWZyk"
+        },
+        "pt": {
+          "title": "Balooters - Baloot Online",
+          "summary": "Baloot online: Jogo de cartas saudita com Qayd, Dobro e presentes, com amigos ou IA",
+          "genre": "Cartas",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphZRYu75TC0KhspCqICzqAZpH4h8xjFq0xWWd1je8SU_l6DcM-9vscNMyEcfP8O1HEn2UiQxzJaoF9KP_Rkc4ADAgnyWZyk"
+        },
+        "fr": {
+          "title": "Balooters - Baloot Online",
+          "summary": "Baloot en ligne : jeu de cartes saoudien avec Qayd, Double et cadeaux, jouable avec des amis ou l’IA.",
+          "genre": "Cartes",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphZRYu75TC0KhspCqICzqAZpH4h8xjFq0xWWd1je8SU_l6DcM-9vscNMyEcfP8O1HEn2UiQxzJaoF9KP_Rkc4ADAgnyWZyk"
+        },
+        "de": {
+          "title": "Balooters - Baloot Online",
+          "summary": "Baloot online: Saudi-arabisches Kartenspiel mit Qayd, Double und Geschenken, mit Freunden oder KI",
+          "genre": "Karten",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphZRYu75TC0KhspCqICzqAZpH4h8xjFq0xWWd1je8SU_l6DcM-9vscNMyEcfP8O1HEn2UiQxzJaoF9KP_Rkc4ADAgnyWZyk"
+        },
+        "tr": {
+          "title": "Balooters - Baloot Online",
+          "summary": "Baloot online: Qayd, Double ve hediyeler içeren, arkadaşlarınızla veya yapay zekayla oynayabileceğiniz Suudi kart oyunu.",
+          "genre": "Kart",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphZRYu75TC0KhspCqICzqAZpH4h8xjFq0xWWd1je8SU_l6DcM-9vscNMyEcfP8O1HEn2UiQxzJaoF9KP_Rkc4ADAgnyWZyk"
+        },
+        "ru": {
+          "title": "Balooters - Baloot Online",
+          "summary": "Baloot онлайн: саудовская карточная игра с кайдом, удвоением ставки и подарками, с друзьями или с искусственным интеллектом.",
+          "genre": "Карточные",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphZRYu75TC0KhspCqICzqAZpH4h8xjFq0xWWd1je8SU_l6DcM-9vscNMyEcfP8O1HEn2UiQxzJaoF9KP_Rkc4ADAgnyWZyk"
+        },
+        "id": {
+          "title": "Balooters - Baloot Online",
+          "summary": "Baloot online: Permainan kartu Saudi dengan Qayd, Double, dan hadiah, dimainkan bersama teman atau AI.",
+          "genre": "Kartu",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphZRYu75TC0KhspCqICzqAZpH4h8xjFq0xWWd1je8SU_l6DcM-9vscNMyEcfP8O1HEn2UiQxzJaoF9KP_Rkc4ADAgnyWZyk"
+        },
+        "hi": {
+          "title": "Balooters - Baloot Online",
+          "summary": "बलूट ऑनलाइन: क़ायद, डबल और उपहारों वाला सऊदी कार्ड गेम, दोस्तों या एआई के साथ खेलें.",
+          "genre": "कार्ड",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphZRYu75TC0KhspCqICzqAZpH4h8xjFq0xWWd1je8SU_l6DcM-9vscNMyEcfP8O1HEn2UiQxzJaoF9KP_Rkc4ADAgnyWZyk"
+        }
+      }
+    },
+    {
       "id": "com.telegroupadmin.app",
       "url": "https://play.google.com/store/apps/details?id=com.telegroupadmin.app",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZb_UneVDhv1u6haV_MHN-Gwtm_m0TESa0N7UvaU7tFxb3tAndgcb8D60_ztzIufscRE16-bsqyxVti57BPm8p8nDz7PGWl",
-      "installs": 25,
+      "installs": 26,
       "ios": "",
       "iosDev": "",
       "title": "TeleGroup Admin: Group Manager",
@@ -895,7 +895,7 @@
       "id": "com.deepkeyboard.app",
       "url": "https://play.google.com/store/apps/details?id=com.deepkeyboard.app",
       "icon": "https://play-lh.googleusercontent.com/jE6bwHwllbcH8Tu3dYLbtTnxwv5rAOiYt85zODt9gGrsrgghWmgCLxogaAu3EXvA6bcgzHht6OZbELBhZt9G",
-      "installs": 18,
+      "installs": 21,
       "ios": "",
       "iosDev": "",
       "title": "Deep Keyboard - Full Features",
@@ -1043,7 +1043,7 @@
       "id": "com.deepiptv.app",
       "url": "https://play.google.com/store/apps/details?id=com.deepiptv.app",
       "icon": "https://play-lh.googleusercontent.com/zGUaOoCd9lDLSxgKqjNoe3tHAhhOZeLXL8yRXO-DRPY97JV-cl3fqTR5aLH-DF-kp2pBmFAL-f4ETa6rb8RivTc",
-      "installs": 21,
+      "installs": 23,
       "ios": "https://apps.apple.com/app/id6848609516",
       "iosDev": "https://apps.apple.com/developer/id6843651273",
       "title": "DEEP IPTV",
@@ -1117,7 +1117,7 @@
       "id": "com.aimpro.app",
       "url": "https://play.google.com/store/apps/details?id=com.aimpro.app",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZS8tDjvWVBdaG72dPmt5hyBt0wjxAon-w8RUwzCVgIMQYGF7byGaEhl6XBFH1IH9uDHoQcFImQS0hejD3JGA54GSBUxrMY",
-      "installs": 172,
+      "installs": 180,
       "ios": "",
       "iosDev": "",
       "title": "AimPro - Pool Game Tool",
