@@ -1,13 +1,13 @@
 {
   "developer": "AAAAPPS",
   "developerUrl": "https://play.google.com/store/apps/developer?id=AAAAPPS",
-  "updated": "2027-01-01T11:16:37.076Z",
+  "updated": "2027-01-01T21:30:43.932Z",
   "apps": [
     {
       "id": "com.deepplan.app",
       "url": "https://play.google.com/store/apps/details?id=com.deepplan.app",
       "icon": "https://play-lh.googleusercontent.com/IGUYeZXvI7MbiGP8eUp1S_ntByHWOVw647ilxrfcbiS3EbdVX-i6FKjhD8AyHEXbJuXWZtRmHV5MNv2P0Wdu3A",
-      "installs": 284,
+      "installs": 293,
       "ios": "https://apps.apple.com/app/id6845247119",
       "iosDev": "https://apps.apple.com/developer/id6843651273",
       "title": "DEEP Plan: 3D Floor Plan Maker",
@@ -81,7 +81,7 @@
       "id": "com.deepbots.app",
       "url": "https://play.google.com/store/apps/details?id=com.deepbots.app",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphY7l_AwXw9Zlg9oLbwlvuj2lMlmRoIdAdbFL3gJhtC4MH5Q50nkiwFB271i6pSzKoU7y3PAC2TiQoqchJEyzhWyOZyofRg",
-      "installs": 1,
+      "installs": 5,
       "ios": "",
       "iosDev": "",
       "title": "Deep Bots for Discord",
@@ -155,7 +155,7 @@
       "id": "com.pokeepro.app",
       "url": "https://play.google.com/store/apps/details?id=com.pokeepro.app",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecpha11GUnnIVKzQlgAMutDz1s1h2h7FAlRFK0_whiMHbmPQ_FRUjE26brArpGSa2WEOhFpFfzZBc2W9ZuOgkzkNvVmEOD7w",
-      "installs": 1,
+      "installs": 2,
       "ios": "",
       "iosDev": "",
       "title": "PokeePro: IV & PvP Checker",
@@ -229,7 +229,7 @@
       "id": "com.deepcrosshair.app",
       "url": "https://play.google.com/store/apps/details?id=com.deepcrosshair.app",
       "icon": "https://play-lh.googleusercontent.com/L4fFyyB1EBCylqkPvqkxzQelIeFELqfQbgdDRQKwenSd_YTKluZ_3WPD0iC-Eue3w3NZP4cQTsB_-KsS1FRgaA",
-      "installs": 820,
+      "installs": 838,
       "ios": "",
       "iosDev": "",
       "title": "Deep Crosshair: Aim Overlay",
@@ -296,6 +296,80 @@
           "summary": "आपके शूटर गेम्स के लिए कस्टम क्रॉसहेयर ओवरले – साफ़, हल्का और इस्तेमाल में आसान।",
           "genre": "टूल",
           "featureGraphic": "https://play-lh.googleusercontent.com/WcgFI14MPKkXqC6XSjfKlkINLFW_F-MCmBdeKuQOg1e_7ZwrH9BpU-zkyvso9x3zVunwCP3BFsKboOCMJO8vOA"
+        }
+      }
+    },
+    {
+      "id": "com.deeplauncher.app",
+      "url": "https://play.google.com/store/apps/details?id=com.deeplauncher.app",
+      "icon": "https://play-lh.googleusercontent.com/FOteJDZOZe4QCbJwgjHdV8WWp1MnR17o7TjHC79dpmyuXd886W-IEDwIbj9x96GirlsEQ_SRyqmRMWvRy_V4dw",
+      "installs": 1190,
+      "ios": "",
+      "iosDev": "",
+      "title": "Deep Launcher: Light & Fast",
+      "summary": "Full customization, smooth speed and a light launcher that saves battery",
+      "genre": "Personalization",
+      "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE",
+      "i18n": {
+        "en": {
+          "title": "Deep Launcher: Light & Fast",
+          "summary": "Full customization, smooth speed and a light launcher that saves battery",
+          "genre": "Personalization",
+          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
+        },
+        "ar": {
+          "title": "Deep Launcher: Light & Fast",
+          "summary": "إمكانية تخصيص كاملة، وسرعة سلسة، وقاذفة خفيفة الوزن توفر البطارية",
+          "genre": "تخصيص",
+          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
+        },
+        "es": {
+          "title": "Deep Launcher: Light & Fast",
+          "summary": "Personalización completa, velocidad fluida y un lanzador ligero que ahorra batería.",
+          "genre": "Personalización",
+          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
+        },
+        "pt": {
+          "title": "Deep Launcher: Light & Fast",
+          "summary": "Totalmente personalizável, velocidade suave e um lançador leve que economiza bateria.",
+          "genre": "Personalização",
+          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
+        },
+        "fr": {
+          "title": "Deep Launcher: Light & Fast",
+          "summary": "Personnalisation complète, vitesse fluide et lanceur léger préservant la batterie",
+          "genre": "Personnalisation",
+          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
+        },
+        "de": {
+          "title": "Deep Launcher: Light & Fast",
+          "summary": "Vollständige Anpassungsmöglichkeiten, flüssige Geschwindigkeit und ein leichter Launcher, der Batterie spart.",
+          "genre": "Personalisierung",
+          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
+        },
+        "tr": {
+          "title": "Deep Launcher: Light & Fast",
+          "summary": "Tamamen özelleştirilebilir, akıcı hız ve pil tasarrufu sağlayan hafif bir başlatıcı.",
+          "genre": "Kişiselleştirme",
+          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
+        },
+        "ru": {
+          "title": "Deep Launcher: Light & Fast",
+          "summary": "Полная настройка, плавная скорость и лёгкий лаунчер, экономящий заряд батареи.",
+          "genre": "Персонализация",
+          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
+        },
+        "id": {
+          "title": "Deep Launcher: Light & Fast",
+          "summary": "Kustomisasi penuh, kecepatan lancar, dan peluncur ringan yang menghemat baterai.",
+          "genre": "Personalisasi",
+          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
+        },
+        "hi": {
+          "title": "Deep Launcher: Light & Fast",
+          "summary": "पूर्ण अनुकूलन, सहज गति और बैटरी बचाने वाला हल्का लॉन्चर",
+          "genre": "मनमुताबिक बनाना",
+          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
         }
       }
     },
@@ -374,84 +448,10 @@
       }
     },
     {
-      "id": "com.deeplauncher.app",
-      "url": "https://play.google.com/store/apps/details?id=com.deeplauncher.app",
-      "icon": "https://play-lh.googleusercontent.com/FOteJDZOZe4QCbJwgjHdV8WWp1MnR17o7TjHC79dpmyuXd886W-IEDwIbj9x96GirlsEQ_SRyqmRMWvRy_V4dw",
-      "installs": 1163,
-      "ios": "",
-      "iosDev": "",
-      "title": "Deep Launcher: Light & Fast",
-      "summary": "Full customization, smooth speed and a light launcher that saves battery",
-      "genre": "Personalization",
-      "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE",
-      "i18n": {
-        "en": {
-          "title": "Deep Launcher: Light & Fast",
-          "summary": "Full customization, smooth speed and a light launcher that saves battery",
-          "genre": "Personalization",
-          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
-        },
-        "ar": {
-          "title": "Deep Launcher: Light & Fast",
-          "summary": "إمكانية تخصيص كاملة، وسرعة سلسة، وقاذفة خفيفة الوزن توفر البطارية",
-          "genre": "تخصيص",
-          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
-        },
-        "es": {
-          "title": "Deep Launcher: Light & Fast",
-          "summary": "Personalización completa, velocidad fluida y un lanzador ligero que ahorra batería.",
-          "genre": "Personalización",
-          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
-        },
-        "pt": {
-          "title": "Deep Launcher: Light & Fast",
-          "summary": "Totalmente personalizável, velocidade suave e um lançador leve que economiza bateria.",
-          "genre": "Personalização",
-          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
-        },
-        "fr": {
-          "title": "Deep Launcher: Light & Fast",
-          "summary": "Personnalisation complète, vitesse fluide et lanceur léger préservant la batterie",
-          "genre": "Personnalisation",
-          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
-        },
-        "de": {
-          "title": "Deep Launcher: Light & Fast",
-          "summary": "Vollständige Anpassungsmöglichkeiten, flüssige Geschwindigkeit und ein leichter Launcher, der Batterie spart.",
-          "genre": "Personalisierung",
-          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
-        },
-        "tr": {
-          "title": "Deep Launcher: Light & Fast",
-          "summary": "Tamamen özelleştirilebilir, akıcı hız ve pil tasarrufu sağlayan hafif bir başlatıcı.",
-          "genre": "Kişiselleştirme",
-          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
-        },
-        "ru": {
-          "title": "Deep Launcher: Light & Fast",
-          "summary": "Полная настройка, плавная скорость и лёгкий лаунчер, экономящий заряд батареи.",
-          "genre": "Персонализация",
-          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
-        },
-        "id": {
-          "title": "Deep Launcher: Light & Fast",
-          "summary": "Kustomisasi penuh, kecepatan lancar, dan peluncur ringan yang menghemat baterai.",
-          "genre": "Personalisasi",
-          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
-        },
-        "hi": {
-          "title": "Deep Launcher: Light & Fast",
-          "summary": "पूर्ण अनुकूलन, सहज गति और बैटरी बचाने वाला हल्का लॉन्चर",
-          "genre": "मनमुताबिक बनाना",
-          "featureGraphic": "https://play-lh.googleusercontent.com/P-EvSpph8gy1Yq8E0jHk5TbP77LvIXoYvK1mujOW05yAU-TkcIZof76s_vMJHDiMqa1XfJeZYeJ_bKLRC0UE"
-        }
-      }
-    },
-    {
       "id": "com.deeppdfdownloader.app",
       "url": "https://play.google.com/store/apps/details?id=com.deeppdfdownloader.app",
       "icon": "https://play-lh.googleusercontent.com/FiHF9rWkWLgR5mPfli8-CUGIqi8xBOj46H0Y_x05yBMughJANhSvYBMsziDLc2jUSymBHlxvRULc51c-hmibrg",
-      "installs": 30,
+      "installs": 31,
       "ios": "",
       "iosDev": "",
       "title": "Deep Web PDF Downloader",
@@ -599,7 +599,7 @@
       "id": "com.telegroupadmin.app",
       "url": "https://play.google.com/store/apps/details?id=com.telegroupadmin.app",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZb_UneVDhv1u6haV_MHN-Gwtm_m0TESa0N7UvaU7tFxb3tAndgcb8D60_ztzIufscRE16-bsqyxVti57BPm8p8nDz7PGWl",
-      "installs": 27,
+      "installs": 28,
       "ios": "",
       "iosDev": "",
       "title": "TeleGroup Admin: Group Manager",
@@ -821,7 +821,7 @@
       "id": "com.carromaimpro.app",
       "url": "https://play.google.com/store/apps/details?id=com.carromaimpro.app",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecpham6Qg9eM37oruwz1poHxOILNxW6eRzKEm04R1tniHKPhY4fOWSIZUtPmqkBb6zyZ66-4oB2Mx6XBlzdmqTV47lNu7ANM8",
-      "installs": 1591,
+      "installs": 1806,
       "ios": "",
       "iosDev": "",
       "title": "Carrom AimPro",
@@ -969,7 +969,7 @@
       "id": "com.deepiptv.app",
       "url": "https://play.google.com/store/apps/details?id=com.deepiptv.app",
       "icon": "https://play-lh.googleusercontent.com/zGUaOoCd9lDLSxgKqjNoe3tHAhhOZeLXL8yRXO-DRPY97JV-cl3fqTR5aLH-DF-kp2pBmFAL-f4ETa6rb8RivTc",
-      "installs": 23,
+      "installs": 28,
       "ios": "https://apps.apple.com/app/id6848609516",
       "iosDev": "https://apps.apple.com/developer/id6843651273",
       "title": "DEEP IPTV",
@@ -1043,7 +1043,7 @@
       "id": "com.mediavar.app",
       "url": "https://play.google.com/store/apps/details?id=com.mediavar.app",
       "icon": "https://play-lh.googleusercontent.com/n7zFsJeyBntXPgOVxHKI7YIXbvnK1tN6at1R2761vyThA-3__AoV2WiHK35MASZpTKJSQhkX46CAAj_DGt4mC8U",
-      "installs": 11,
+      "installs": 12,
       "ios": "",
       "iosDev": "",
       "title": "Media VAR : Deleted Messages",
