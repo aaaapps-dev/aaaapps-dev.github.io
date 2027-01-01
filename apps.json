@@ -1,7 +1,7 @@
 {
   "developer": "AAAAPPS",
   "developerUrl": "https://play.google.com/store/apps/developer?id=AAAAPPS",
-  "updated": "2026-12-31T21:29:07.042Z",
+  "updated": "2027-01-01T11:16:37.076Z",
   "apps": [
     {
       "id": "com.deepplan.app",
@@ -596,80 +596,6 @@
       }
     },
     {
-      "id": "com.balooters",
-      "url": "https://play.google.com/store/apps/details?id=com.balooters",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbk9-Bp9z0_Ae_7ZIKL7WDpqNk0mGsBKjkiNJq0DqrM1eelZg43_QTEjJ5Z6BsCnHpkDqLHWaEZ4njbUw3z_NpM44zl6g",
-      "installs": 17,
-      "ios": "",
-      "iosDev": "",
-      "title": "Balooters - Baloot Online",
-      "summary": "Baloot online: Saudi card game with Qayd, Double and gifts, with friends or AI",
-      "genre": "Card",
-      "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphZRYu75TC0KhspCqICzqAZpH4h8xjFq0xWWd1je8SU_l6DcM-9vscNMyEcfP8O1HEn2UiQxzJaoF9KP_Rkc4ADAgnyWZyk",
-      "i18n": {
-        "en": {
-          "title": "Balooters - Baloot Online",
-          "summary": "Baloot online: Saudi card game with Qayd, Double and gifts, with friends or AI",
-          "genre": "Card",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphZRYu75TC0KhspCqICzqAZpH4h8xjFq0xWWd1je8SU_l6DcM-9vscNMyEcfP8O1HEn2UiQxzJaoF9KP_Rkc4ADAgnyWZyk"
-        },
-        "ar": {
-          "title": "بلوترز - بلوت أونلاين",
-          "summary": "لعبة بلوت أونلاين: صكات، قيد، دبل وهدايا مع أصحابك أو ضد الكمبيوتر",
-          "genre": "الورق",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphZRYu75TC0KhspCqICzqAZpH4h8xjFq0xWWd1je8SU_l6DcM-9vscNMyEcfP8O1HEn2UiQxzJaoF9KP_Rkc4ADAgnyWZyk"
-        },
-        "es": {
-          "title": "Balooters - Baloot Online",
-          "summary": "Baloot online: juego de cartas saudí con Qayd, Doble y regalos, con amigos o IA.",
-          "genre": "Cartas",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphZRYu75TC0KhspCqICzqAZpH4h8xjFq0xWWd1je8SU_l6DcM-9vscNMyEcfP8O1HEn2UiQxzJaoF9KP_Rkc4ADAgnyWZyk"
-        },
-        "pt": {
-          "title": "Balooters - Baloot Online",
-          "summary": "Baloot online: Jogo de cartas saudita com Qayd, Dobro e presentes, com amigos ou IA",
-          "genre": "Cartas",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphZRYu75TC0KhspCqICzqAZpH4h8xjFq0xWWd1je8SU_l6DcM-9vscNMyEcfP8O1HEn2UiQxzJaoF9KP_Rkc4ADAgnyWZyk"
-        },
-        "fr": {
-          "title": "Balooters - Baloot Online",
-          "summary": "Baloot en ligne : jeu de cartes saoudien avec Qayd, Double et cadeaux, jouable avec des amis ou l’IA.",
-          "genre": "Cartes",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphZRYu75TC0KhspCqICzqAZpH4h8xjFq0xWWd1je8SU_l6DcM-9vscNMyEcfP8O1HEn2UiQxzJaoF9KP_Rkc4ADAgnyWZyk"
-        },
-        "de": {
-          "title": "Balooters - Baloot Online",
-          "summary": "Baloot online: Saudi-arabisches Kartenspiel mit Qayd, Double und Geschenken, mit Freunden oder KI",
-          "genre": "Karten",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphZRYu75TC0KhspCqICzqAZpH4h8xjFq0xWWd1je8SU_l6DcM-9vscNMyEcfP8O1HEn2UiQxzJaoF9KP_Rkc4ADAgnyWZyk"
-        },
-        "tr": {
-          "title": "Balooters - Baloot Online",
-          "summary": "Baloot online: Qayd, Double ve hediyeler içeren, arkadaşlarınızla veya yapay zekayla oynayabileceğiniz Suudi kart oyunu.",
-          "genre": "Kart",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphZRYu75TC0KhspCqICzqAZpH4h8xjFq0xWWd1je8SU_l6DcM-9vscNMyEcfP8O1HEn2UiQxzJaoF9KP_Rkc4ADAgnyWZyk"
-        },
-        "ru": {
-          "title": "Balooters - Baloot Online",
-          "summary": "Baloot онлайн: саудовская карточная игра с кайдом, удвоением ставки и подарками, с друзьями или с искусственным интеллектом.",
-          "genre": "Карточные",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphZRYu75TC0KhspCqICzqAZpH4h8xjFq0xWWd1je8SU_l6DcM-9vscNMyEcfP8O1HEn2UiQxzJaoF9KP_Rkc4ADAgnyWZyk"
-        },
-        "id": {
-          "title": "Balooters - Baloot Online",
-          "summary": "Baloot online: Permainan kartu Saudi dengan Qayd, Double, dan hadiah, dimainkan bersama teman atau AI.",
-          "genre": "Kartu",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphZRYu75TC0KhspCqICzqAZpH4h8xjFq0xWWd1je8SU_l6DcM-9vscNMyEcfP8O1HEn2UiQxzJaoF9KP_Rkc4ADAgnyWZyk"
-        },
-        "hi": {
-          "title": "Balooters - Baloot Online",
-          "summary": "बलूट ऑनलाइन: क़ायद, डबल और उपहारों वाला सऊदी कार्ड गेम, दोस्तों या एआई के साथ खेलें.",
-          "genre": "कार्ड",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphZRYu75TC0KhspCqICzqAZpH4h8xjFq0xWWd1je8SU_l6DcM-9vscNMyEcfP8O1HEn2UiQxzJaoF9KP_Rkc4ADAgnyWZyk"
-        }
-      }
-    },
-    {
       "id": "com.telegroupadmin.app",
       "url": "https://play.google.com/store/apps/details?id=com.telegroupadmin.app",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZb_UneVDhv1u6haV_MHN-Gwtm_m0TESa0N7UvaU7tFxb3tAndgcb8D60_ztzIufscRE16-bsqyxVti57BPm8p8nDz7PGWl",
@@ -744,76 +670,76 @@
       }
     },
     {
-      "id": "com.carromaimpro.app",
-      "url": "https://play.google.com/store/apps/details?id=com.carromaimpro.app",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecpham6Qg9eM37oruwz1poHxOILNxW6eRzKEm04R1tniHKPhY4fOWSIZUtPmqkBb6zyZ66-4oB2Mx6XBlzdmqTV47lNu7ANM8",
-      "installs": 1591,
+      "id": "com.balooters",
+      "url": "https://play.google.com/store/apps/details?id=com.balooters",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbk9-Bp9z0_Ae_7ZIKL7WDpqNk0mGsBKjkiNJq0DqrM1eelZg43_QTEjJ5Z6BsCnHpkDqLHWaEZ4njbUw3z_NpM44zl6g",
+      "installs": 18,
       "ios": "",
       "iosDev": "",
-      "title": "Carrom AimPro",
-      "summary": "Aim lines for carrom: see where the striker and every piece will go.",
-      "genre": "Tools",
-      "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYxy3Sz0A2cePylmGKlh8LohHhRGq3MAXFxCZ_KVdCDzZRBlmY52E_fKb9RYrYpgfCOw49L3veixvdKGNvSw6uRVhlWdw",
+      "title": "Balooters - Baloot Online",
+      "summary": "Baloot online: Saudi card game with Qayd, Double and gifts, with friends or AI",
+      "genre": "Card",
+      "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYZoPuQuF4fTZo3BAqOrWd8Xh04bwabE2HGEY19fqBsrDYdQ5M0-QW8GAfBb-YqhmfD139UH9FeAkXYqJ1FCEIKL6-YVJlh",
       "i18n": {
         "en": {
-          "title": "Carrom AimPro",
-          "summary": "Aim lines for carrom: see where the striker and every piece will go.",
-          "genre": "Tools",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYxy3Sz0A2cePylmGKlh8LohHhRGq3MAXFxCZ_KVdCDzZRBlmY52E_fKb9RYrYpgfCOw49L3veixvdKGNvSw6uRVhlWdw"
+          "title": "Balooters - Baloot Online",
+          "summary": "Baloot online: Saudi card game with Qayd, Double and gifts, with friends or AI",
+          "genre": "Card",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYZoPuQuF4fTZo3BAqOrWd8Xh04bwabE2HGEY19fqBsrDYdQ5M0-QW8GAfBb-YqhmfD139UH9FeAkXYqJ1FCEIKL6-YVJlh"
         },
         "ar": {
-          "title": "Carrom AimPro",
-          "summary": "خطوط التصويب في لعبة الكاروم: انظر إلى أين ستذهب المضربة وكل قطعة.",
-          "genre": "الأدوات",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYxy3Sz0A2cePylmGKlh8LohHhRGq3MAXFxCZ_KVdCDzZRBlmY52E_fKb9RYrYpgfCOw49L3veixvdKGNvSw6uRVhlWdw"
+          "title": "بلوترز - بلوت أونلاين",
+          "summary": "لعبة بلوت أونلاين: صكات، قيد، دبل وهدايا مع أصحابك أو ضد الكمبيوتر",
+          "genre": "الورق",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYZoPuQuF4fTZo3BAqOrWd8Xh04bwabE2HGEY19fqBsrDYdQ5M0-QW8GAfBb-YqhmfD139UH9FeAkXYqJ1FCEIKL6-YVJlh"
         },
         "es": {
-          "title": "Carrom AimPro",
-          "summary": "Líneas de puntería para el carrom: visualiza hacia dónde se dirigirán el percutor y cada pieza.",
-          "genre": "Herramientas",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYxy3Sz0A2cePylmGKlh8LohHhRGq3MAXFxCZ_KVdCDzZRBlmY52E_fKb9RYrYpgfCOw49L3veixvdKGNvSw6uRVhlWdw"
+          "title": "Balooters - Baloot Online",
+          "summary": "Baloot online: juego de cartas saudí con Qayd, Doble y regalos, con amigos o IA.",
+          "genre": "Cartas",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYZoPuQuF4fTZo3BAqOrWd8Xh04bwabE2HGEY19fqBsrDYdQ5M0-QW8GAfBb-YqhmfD139UH9FeAkXYqJ1FCEIKL6-YVJlh"
         },
         "pt": {
-          "title": "Carrom AimPro",
-          "summary": "Linhas de mira no carrom: veja para onde o atacante e cada peça irão.",
-          "genre": "Ferramentas",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYxy3Sz0A2cePylmGKlh8LohHhRGq3MAXFxCZ_KVdCDzZRBlmY52E_fKb9RYrYpgfCOw49L3veixvdKGNvSw6uRVhlWdw"
+          "title": "Balooters - Baloot Online",
+          "summary": "Baloot online: Jogo de cartas saudita com Qayd, Dobro e presentes, com amigos ou IA",
+          "genre": "Cartas",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYZoPuQuF4fTZo3BAqOrWd8Xh04bwabE2HGEY19fqBsrDYdQ5M0-QW8GAfBb-YqhmfD139UH9FeAkXYqJ1FCEIKL6-YVJlh"
         },
         "fr": {
-          "title": "Carrom AimPro",
-          "summary": "Lignes de visée au carrom : visualisez l’emplacement du palet et de chaque pièce.",
-          "genre": "Outils",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYxy3Sz0A2cePylmGKlh8LohHhRGq3MAXFxCZ_KVdCDzZRBlmY52E_fKb9RYrYpgfCOw49L3veixvdKGNvSw6uRVhlWdw"
+          "title": "Balooters - Baloot Online",
+          "summary": "Baloot en ligne : jeu de cartes saoudien avec Qayd, Double et cadeaux, jouable avec des amis ou l’IA.",
+          "genre": "Cartes",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYZoPuQuF4fTZo3BAqOrWd8Xh04bwabE2HGEY19fqBsrDYdQ5M0-QW8GAfBb-YqhmfD139UH9FeAkXYqJ1FCEIKL6-YVJlh"
         },
         "de": {
-          "title": "Carrom AimPro",
-          "summary": "Ziellinien beim Carrom: Sieh dir an, wo der Spielstein und alle anderen Figuren landen werden.",
-          "genre": "Tools",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYxy3Sz0A2cePylmGKlh8LohHhRGq3MAXFxCZ_KVdCDzZRBlmY52E_fKb9RYrYpgfCOw49L3veixvdKGNvSw6uRVhlWdw"
+          "title": "Balooters - Baloot Online",
+          "summary": "Baloot online: Saudi-arabisches Kartenspiel mit Qayd, Double und Geschenken, mit Freunden oder KI",
+          "genre": "Karten",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYZoPuQuF4fTZo3BAqOrWd8Xh04bwabE2HGEY19fqBsrDYdQ5M0-QW8GAfBb-YqhmfD139UH9FeAkXYqJ1FCEIKL6-YVJlh"
         },
         "tr": {
-          "title": "Carrom AimPro",
-          "summary": "Carrom oyununda hedef çizgileri: Vurucu taşın ve her bir taşın nereye gideceğini görün.",
-          "genre": "Araçlar",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYxy3Sz0A2cePylmGKlh8LohHhRGq3MAXFxCZ_KVdCDzZRBlmY52E_fKb9RYrYpgfCOw49L3veixvdKGNvSw6uRVhlWdw"
+          "title": "Balooters - Baloot Online",
+          "summary": "Baloot online: Qayd, Double ve hediyeler içeren, arkadaşlarınızla veya yapay zekayla oynayabileceğiniz Suudi kart oyunu.",
+          "genre": "Kart",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYZoPuQuF4fTZo3BAqOrWd8Xh04bwabE2HGEY19fqBsrDYdQ5M0-QW8GAfBb-YqhmfD139UH9FeAkXYqJ1FCEIKL6-YVJlh"
         },
         "ru": {
-          "title": "Carrom AimPro",
-          "summary": "В карроме ориентируйтесь на линии удара: следите за тем, куда полетит биток и каждая другая фигура.",
-          "genre": "Инструменты",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYxy3Sz0A2cePylmGKlh8LohHhRGq3MAXFxCZ_KVdCDzZRBlmY52E_fKb9RYrYpgfCOw49L3veixvdKGNvSw6uRVhlWdw"
+          "title": "Balooters - Baloot Online",
+          "summary": "Baloot онлайн: саудовская карточная игра с кайдом, удвоением ставки и подарками, с друзьями или с искусственным интеллектом.",
+          "genre": "Карточные",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYZoPuQuF4fTZo3BAqOrWd8Xh04bwabE2HGEY19fqBsrDYdQ5M0-QW8GAfBb-YqhmfD139UH9FeAkXYqJ1FCEIKL6-YVJlh"
         },
         "id": {
-          "title": "Carrom AimPro",
-          "summary": "Garis bidik untuk permainan karambol: lihat ke mana pemukul dan setiap bidak akan pergi.",
-          "genre": "Alat ",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYxy3Sz0A2cePylmGKlh8LohHhRGq3MAXFxCZ_KVdCDzZRBlmY52E_fKb9RYrYpgfCOw49L3veixvdKGNvSw6uRVhlWdw"
+          "title": "Balooters - Baloot Online",
+          "summary": "Baloot online: Permainan kartu Saudi dengan Qayd, Double, dan hadiah, dimainkan bersama teman atau AI.",
+          "genre": "Kartu",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYZoPuQuF4fTZo3BAqOrWd8Xh04bwabE2HGEY19fqBsrDYdQ5M0-QW8GAfBb-YqhmfD139UH9FeAkXYqJ1FCEIKL6-YVJlh"
         },
         "hi": {
-          "title": "Carrom AimPro",
-          "summary": "कैरम के लिए लक्ष्य रेखाएँ: देखें कि स्ट्राइकर और हर मोहरा कहाँ जाएगा।",
-          "genre": "टूल",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYxy3Sz0A2cePylmGKlh8LohHhRGq3MAXFxCZ_KVdCDzZRBlmY52E_fKb9RYrYpgfCOw49L3veixvdKGNvSw6uRVhlWdw"
+          "title": "Balooters - Baloot Online",
+          "summary": "बलूट ऑनलाइन: क़ायद, डबल और उपहारों वाला सऊदी कार्ड गेम, दोस्तों या एआई के साथ खेलें.",
+          "genre": "कार्ड",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYZoPuQuF4fTZo3BAqOrWd8Xh04bwabE2HGEY19fqBsrDYdQ5M0-QW8GAfBb-YqhmfD139UH9FeAkXYqJ1FCEIKL6-YVJlh"
         }
       }
     },
@@ -892,6 +818,80 @@
       }
     },
     {
+      "id": "com.carromaimpro.app",
+      "url": "https://play.google.com/store/apps/details?id=com.carromaimpro.app",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecpham6Qg9eM37oruwz1poHxOILNxW6eRzKEm04R1tniHKPhY4fOWSIZUtPmqkBb6zyZ66-4oB2Mx6XBlzdmqTV47lNu7ANM8",
+      "installs": 1591,
+      "ios": "",
+      "iosDev": "",
+      "title": "Carrom AimPro",
+      "summary": "Aim lines for carrom: see where the striker and every piece will go.",
+      "genre": "Tools",
+      "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYxy3Sz0A2cePylmGKlh8LohHhRGq3MAXFxCZ_KVdCDzZRBlmY52E_fKb9RYrYpgfCOw49L3veixvdKGNvSw6uRVhlWdw",
+      "i18n": {
+        "en": {
+          "title": "Carrom AimPro",
+          "summary": "Aim lines for carrom: see where the striker and every piece will go.",
+          "genre": "Tools",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYxy3Sz0A2cePylmGKlh8LohHhRGq3MAXFxCZ_KVdCDzZRBlmY52E_fKb9RYrYpgfCOw49L3veixvdKGNvSw6uRVhlWdw"
+        },
+        "ar": {
+          "title": "Carrom AimPro",
+          "summary": "خطوط التصويب في لعبة الكاروم: انظر إلى أين ستذهب المضربة وكل قطعة.",
+          "genre": "الأدوات",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYxy3Sz0A2cePylmGKlh8LohHhRGq3MAXFxCZ_KVdCDzZRBlmY52E_fKb9RYrYpgfCOw49L3veixvdKGNvSw6uRVhlWdw"
+        },
+        "es": {
+          "title": "Carrom AimPro",
+          "summary": "Líneas de puntería para el carrom: visualiza hacia dónde se dirigirán el percutor y cada pieza.",
+          "genre": "Herramientas",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYxy3Sz0A2cePylmGKlh8LohHhRGq3MAXFxCZ_KVdCDzZRBlmY52E_fKb9RYrYpgfCOw49L3veixvdKGNvSw6uRVhlWdw"
+        },
+        "pt": {
+          "title": "Carrom AimPro",
+          "summary": "Linhas de mira no carrom: veja para onde o atacante e cada peça irão.",
+          "genre": "Ferramentas",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYxy3Sz0A2cePylmGKlh8LohHhRGq3MAXFxCZ_KVdCDzZRBlmY52E_fKb9RYrYpgfCOw49L3veixvdKGNvSw6uRVhlWdw"
+        },
+        "fr": {
+          "title": "Carrom AimPro",
+          "summary": "Lignes de visée au carrom : visualisez l’emplacement du palet et de chaque pièce.",
+          "genre": "Outils",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYxy3Sz0A2cePylmGKlh8LohHhRGq3MAXFxCZ_KVdCDzZRBlmY52E_fKb9RYrYpgfCOw49L3veixvdKGNvSw6uRVhlWdw"
+        },
+        "de": {
+          "title": "Carrom AimPro",
+          "summary": "Ziellinien beim Carrom: Sieh dir an, wo der Spielstein und alle anderen Figuren landen werden.",
+          "genre": "Tools",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYxy3Sz0A2cePylmGKlh8LohHhRGq3MAXFxCZ_KVdCDzZRBlmY52E_fKb9RYrYpgfCOw49L3veixvdKGNvSw6uRVhlWdw"
+        },
+        "tr": {
+          "title": "Carrom AimPro",
+          "summary": "Carrom oyununda hedef çizgileri: Vurucu taşın ve her bir taşın nereye gideceğini görün.",
+          "genre": "Araçlar",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYxy3Sz0A2cePylmGKlh8LohHhRGq3MAXFxCZ_KVdCDzZRBlmY52E_fKb9RYrYpgfCOw49L3veixvdKGNvSw6uRVhlWdw"
+        },
+        "ru": {
+          "title": "Carrom AimPro",
+          "summary": "В карроме ориентируйтесь на линии удара: следите за тем, куда полетит биток и каждая другая фигура.",
+          "genre": "Инструменты",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYxy3Sz0A2cePylmGKlh8LohHhRGq3MAXFxCZ_KVdCDzZRBlmY52E_fKb9RYrYpgfCOw49L3veixvdKGNvSw6uRVhlWdw"
+        },
+        "id": {
+          "title": "Carrom AimPro",
+          "summary": "Garis bidik untuk permainan karambol: lihat ke mana pemukul dan setiap bidak akan pergi.",
+          "genre": "Alat ",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYxy3Sz0A2cePylmGKlh8LohHhRGq3MAXFxCZ_KVdCDzZRBlmY52E_fKb9RYrYpgfCOw49L3veixvdKGNvSw6uRVhlWdw"
+        },
+        "hi": {
+          "title": "Carrom AimPro",
+          "summary": "कैरम के लिए लक्ष्य रेखाएँ: देखें कि स्ट्राइकर और हर मोहरा कहाँ जाएगा।",
+          "genre": "टूल",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYxy3Sz0A2cePylmGKlh8LohHhRGq3MAXFxCZ_KVdCDzZRBlmY52E_fKb9RYrYpgfCOw49L3veixvdKGNvSw6uRVhlWdw"
+        }
+      }
+    },
+    {
       "id": "com.deepkeyboard.app",
       "url": "https://play.google.com/store/apps/details?id=com.deepkeyboard.app",
       "icon": "https://play-lh.googleusercontent.com/jE6bwHwllbcH8Tu3dYLbtTnxwv5rAOiYt85zODt9gGrsrgghWmgCLxogaAu3EXvA6bcgzHht6OZbELBhZt9G",
@@ -966,80 +966,6 @@
       }
     },
     {
-      "id": "com.mediavar.app",
-      "url": "https://play.google.com/store/apps/details?id=com.mediavar.app",
-      "icon": "https://play-lh.googleusercontent.com/n7zFsJeyBntXPgOVxHKI7YIXbvnK1tN6at1R2761vyThA-3__AoV2WiHK35MASZpTKJSQhkX46CAAj_DGt4mC8U",
-      "installs": 11,
-      "ios": "",
-      "iosDev": "",
-      "title": "Media VAR : Deleted Messages",
-      "summary": "Preserve supported notifications and media locally for easy review and access.",
-      "genre": "Tools",
-      "featureGraphic": "https://play-lh.googleusercontent.com/7ybESwmMOQi7HlRFaAUlUfKr6r8JY9MzJUrdLdhCTmY48bPxiuUZ9GOnrpXXtLIHOou8UfXY9sO_LqiOn8dRNbc",
-      "i18n": {
-        "en": {
-          "title": "Media VAR : Deleted Messages",
-          "summary": "Preserve supported notifications and media locally for easy review and access.",
-          "genre": "Tools",
-          "featureGraphic": "https://play-lh.googleusercontent.com/7ybESwmMOQi7HlRFaAUlUfKr6r8JY9MzJUrdLdhCTmY48bPxiuUZ9GOnrpXXtLIHOou8UfXY9sO_LqiOn8dRNbc"
-        },
-        "ar": {
-          "title": "Media VAR : Deleted Messages",
-          "summary": "احتفظ بالإشعارات والوسائط المدعومة محليًا لسهولة مراجعتها والوصول إليها.",
-          "genre": "الأدوات",
-          "featureGraphic": "https://play-lh.googleusercontent.com/7ybESwmMOQi7HlRFaAUlUfKr6r8JY9MzJUrdLdhCTmY48bPxiuUZ9GOnrpXXtLIHOou8UfXY9sO_LqiOn8dRNbc"
-        },
-        "es": {
-          "title": "Media VAR : Deleted Messages",
-          "summary": "Conserva localmente las notificaciones y los archivos multimedia compatibles para facilitar su revisión y acceso.",
-          "genre": "Herramientas",
-          "featureGraphic": "https://play-lh.googleusercontent.com/7ybESwmMOQi7HlRFaAUlUfKr6r8JY9MzJUrdLdhCTmY48bPxiuUZ9GOnrpXXtLIHOou8UfXY9sO_LqiOn8dRNbc"
-        },
-        "pt": {
-          "title": "Media VAR : Deleted Messages",
-          "summary": "Armazene localmente as notificações e mídias compatíveis para facilitar a revisão e o acesso.",
-          "genre": "Ferramentas",
-          "featureGraphic": "https://play-lh.googleusercontent.com/7ybESwmMOQi7HlRFaAUlUfKr6r8JY9MzJUrdLdhCTmY48bPxiuUZ9GOnrpXXtLIHOou8UfXY9sO_LqiOn8dRNbc"
-        },
-        "fr": {
-          "title": "Media VAR : Deleted Messages",
-          "summary": "Conservez localement les notifications et les médias compatibles pour faciliter leur consultation et leur accès.",
-          "genre": "Outils",
-          "featureGraphic": "https://play-lh.googleusercontent.com/7ybESwmMOQi7HlRFaAUlUfKr6r8JY9MzJUrdLdhCTmY48bPxiuUZ9GOnrpXXtLIHOou8UfXY9sO_LqiOn8dRNbc"
-        },
-        "de": {
-          "title": "Media VAR : Deleted Messages",
-          "summary": "Unterstützte Benachrichtigungen und Medien können lokal gespeichert werden, um sie einfach überprüfen und darauf zugreifen zu können.",
-          "genre": "Tools",
-          "featureGraphic": "https://play-lh.googleusercontent.com/7ybESwmMOQi7HlRFaAUlUfKr6r8JY9MzJUrdLdhCTmY48bPxiuUZ9GOnrpXXtLIHOou8UfXY9sO_LqiOn8dRNbc"
-        },
-        "tr": {
-          "title": "Media VAR : Deleted Messages",
-          "summary": "Desteklenen bildirimleri ve medya dosyalarını kolay inceleme ve erişim için yerel olarak saklayın.",
-          "genre": "Araçlar",
-          "featureGraphic": "https://play-lh.googleusercontent.com/7ybESwmMOQi7HlRFaAUlUfKr6r8JY9MzJUrdLdhCTmY48bPxiuUZ9GOnrpXXtLIHOou8UfXY9sO_LqiOn8dRNbc"
-        },
-        "ru": {
-          "title": "Media VAR : Deleted Messages",
-          "summary": "Сохраняйте поддерживаемые уведомления и мультимедийные файлы локально для удобного просмотра и доступа.",
-          "genre": "Инструменты",
-          "featureGraphic": "https://play-lh.googleusercontent.com/7ybESwmMOQi7HlRFaAUlUfKr6r8JY9MzJUrdLdhCTmY48bPxiuUZ9GOnrpXXtLIHOou8UfXY9sO_LqiOn8dRNbc"
-        },
-        "id": {
-          "title": "Media VAR : Deleted Messages",
-          "summary": "Simpan notifikasi dan media yang didukung secara lokal agar mudah ditinjau dan diakses.",
-          "genre": "Alat ",
-          "featureGraphic": "https://play-lh.googleusercontent.com/7ybESwmMOQi7HlRFaAUlUfKr6r8JY9MzJUrdLdhCTmY48bPxiuUZ9GOnrpXXtLIHOou8UfXY9sO_LqiOn8dRNbc"
-        },
-        "hi": {
-          "title": "Media VAR : Deleted Messages",
-          "summary": "समर्थित सूचनाओं और मीडिया को स्थानीय रूप से सुरक्षित रखें ताकि उनकी समीक्षा और पहुंच आसान हो सके।",
-          "genre": "टूल",
-          "featureGraphic": "https://play-lh.googleusercontent.com/7ybESwmMOQi7HlRFaAUlUfKr6r8JY9MzJUrdLdhCTmY48bPxiuUZ9GOnrpXXtLIHOou8UfXY9sO_LqiOn8dRNbc"
-        }
-      }
-    },
-    {
       "id": "com.deepiptv.app",
       "url": "https://play.google.com/store/apps/details?id=com.deepiptv.app",
       "icon": "https://play-lh.googleusercontent.com/zGUaOoCd9lDLSxgKqjNoe3tHAhhOZeLXL8yRXO-DRPY97JV-cl3fqTR5aLH-DF-kp2pBmFAL-f4ETa6rb8RivTc",
@@ -1110,6 +1036,80 @@
           "summary": "डीप शील्ड, ऑफलाइन डाउनलोड और कास्टिंग की सुविधा वाला उन्नत आईपीटीवी प्लेयर।",
           "genre": "मनोरंजन",
           "featureGraphic": "https://play-lh.googleusercontent.com/272vQLTIo7SBLgTR7qHlbt8rXRBCgqGqs9B8wbQFkzuYXMQ0epi9Sr1hNfOwMajcTPlbBlQGNx-zen0hA66tkw"
+        }
+      }
+    },
+    {
+      "id": "com.mediavar.app",
+      "url": "https://play.google.com/store/apps/details?id=com.mediavar.app",
+      "icon": "https://play-lh.googleusercontent.com/n7zFsJeyBntXPgOVxHKI7YIXbvnK1tN6at1R2761vyThA-3__AoV2WiHK35MASZpTKJSQhkX46CAAj_DGt4mC8U",
+      "installs": 11,
+      "ios": "",
+      "iosDev": "",
+      "title": "Media VAR : Deleted Messages",
+      "summary": "Preserve supported notifications and media locally for easy review and access.",
+      "genre": "Tools",
+      "featureGraphic": "https://play-lh.googleusercontent.com/7ybESwmMOQi7HlRFaAUlUfKr6r8JY9MzJUrdLdhCTmY48bPxiuUZ9GOnrpXXtLIHOou8UfXY9sO_LqiOn8dRNbc",
+      "i18n": {
+        "en": {
+          "title": "Media VAR : Deleted Messages",
+          "summary": "Preserve supported notifications and media locally for easy review and access.",
+          "genre": "Tools",
+          "featureGraphic": "https://play-lh.googleusercontent.com/7ybESwmMOQi7HlRFaAUlUfKr6r8JY9MzJUrdLdhCTmY48bPxiuUZ9GOnrpXXtLIHOou8UfXY9sO_LqiOn8dRNbc"
+        },
+        "ar": {
+          "title": "Media VAR : Deleted Messages",
+          "summary": "احتفظ بالإشعارات والوسائط المدعومة محليًا لسهولة مراجعتها والوصول إليها.",
+          "genre": "الأدوات",
+          "featureGraphic": "https://play-lh.googleusercontent.com/7ybESwmMOQi7HlRFaAUlUfKr6r8JY9MzJUrdLdhCTmY48bPxiuUZ9GOnrpXXtLIHOou8UfXY9sO_LqiOn8dRNbc"
+        },
+        "es": {
+          "title": "Media VAR : Deleted Messages",
+          "summary": "Conserva localmente las notificaciones y los archivos multimedia compatibles para facilitar su revisión y acceso.",
+          "genre": "Herramientas",
+          "featureGraphic": "https://play-lh.googleusercontent.com/7ybESwmMOQi7HlRFaAUlUfKr6r8JY9MzJUrdLdhCTmY48bPxiuUZ9GOnrpXXtLIHOou8UfXY9sO_LqiOn8dRNbc"
+        },
+        "pt": {
+          "title": "Media VAR : Deleted Messages",
+          "summary": "Armazene localmente as notificações e mídias compatíveis para facilitar a revisão e o acesso.",
+          "genre": "Ferramentas",
+          "featureGraphic": "https://play-lh.googleusercontent.com/7ybESwmMOQi7HlRFaAUlUfKr6r8JY9MzJUrdLdhCTmY48bPxiuUZ9GOnrpXXtLIHOou8UfXY9sO_LqiOn8dRNbc"
+        },
+        "fr": {
+          "title": "Media VAR : Deleted Messages",
+          "summary": "Conservez localement les notifications et les médias compatibles pour faciliter leur consultation et leur accès.",
+          "genre": "Outils",
+          "featureGraphic": "https://play-lh.googleusercontent.com/7ybESwmMOQi7HlRFaAUlUfKr6r8JY9MzJUrdLdhCTmY48bPxiuUZ9GOnrpXXtLIHOou8UfXY9sO_LqiOn8dRNbc"
+        },
+        "de": {
+          "title": "Media VAR : Deleted Messages",
+          "summary": "Unterstützte Benachrichtigungen und Medien können lokal gespeichert werden, um sie einfach überprüfen und darauf zugreifen zu können.",
+          "genre": "Tools",
+          "featureGraphic": "https://play-lh.googleusercontent.com/7ybESwmMOQi7HlRFaAUlUfKr6r8JY9MzJUrdLdhCTmY48bPxiuUZ9GOnrpXXtLIHOou8UfXY9sO_LqiOn8dRNbc"
+        },
+        "tr": {
+          "title": "Media VAR : Deleted Messages",
+          "summary": "Desteklenen bildirimleri ve medya dosyalarını kolay inceleme ve erişim için yerel olarak saklayın.",
+          "genre": "Araçlar",
+          "featureGraphic": "https://play-lh.googleusercontent.com/7ybESwmMOQi7HlRFaAUlUfKr6r8JY9MzJUrdLdhCTmY48bPxiuUZ9GOnrpXXtLIHOou8UfXY9sO_LqiOn8dRNbc"
+        },
+        "ru": {
+          "title": "Media VAR : Deleted Messages",
+          "summary": "Сохраняйте поддерживаемые уведомления и мультимедийные файлы локально для удобного просмотра и доступа.",
+          "genre": "Инструменты",
+          "featureGraphic": "https://play-lh.googleusercontent.com/7ybESwmMOQi7HlRFaAUlUfKr6r8JY9MzJUrdLdhCTmY48bPxiuUZ9GOnrpXXtLIHOou8UfXY9sO_LqiOn8dRNbc"
+        },
+        "id": {
+          "title": "Media VAR : Deleted Messages",
+          "summary": "Simpan notifikasi dan media yang didukung secara lokal agar mudah ditinjau dan diakses.",
+          "genre": "Alat ",
+          "featureGraphic": "https://play-lh.googleusercontent.com/7ybESwmMOQi7HlRFaAUlUfKr6r8JY9MzJUrdLdhCTmY48bPxiuUZ9GOnrpXXtLIHOou8UfXY9sO_LqiOn8dRNbc"
+        },
+        "hi": {
+          "title": "Media VAR : Deleted Messages",
+          "summary": "समर्थित सूचनाओं और मीडिया को स्थानीय रूप से सुरक्षित रखें ताकि उनकी समीक्षा और पहुंच आसान हो सके।",
+          "genre": "टूल",
+          "featureGraphic": "https://play-lh.googleusercontent.com/7ybESwmMOQi7HlRFaAUlUfKr6r8JY9MzJUrdLdhCTmY48bPxiuUZ9GOnrpXXtLIHOou8UfXY9sO_LqiOn8dRNbc"
         }
       }
     },
