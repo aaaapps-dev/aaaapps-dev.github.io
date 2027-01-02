@@ -1,7 +1,7 @@
 {
   "developer": "AAAAPPS",
   "developerUrl": "https://play.google.com/store/apps/developer?id=AAAAPPS",
-  "updated": "2027-01-02T02:24:11.632Z",
+  "updated": "2027-01-02T10:30:52.149Z",
   "apps": [
     {
       "id": "com.deepplan.app",
@@ -155,7 +155,7 @@
       "id": "com.deepbots.app",
       "url": "https://play.google.com/store/apps/details?id=com.deepbots.app",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphY7l_AwXw9Zlg9oLbwlvuj2lMlmRoIdAdbFL3gJhtC4MH5Q50nkiwFB271i6pSzKoU7y3PAC2TiQoqchJEyzhWyOZyofRg",
-      "installs": 5,
+      "installs": 8,
       "ios": "",
       "iosDev": "",
       "title": "Deep Bots for Discord",
@@ -226,76 +226,76 @@
       }
     },
     {
-      "id": "com.deepcrosshair.app",
-      "url": "https://play.google.com/store/apps/details?id=com.deepcrosshair.app",
-      "icon": "https://play-lh.googleusercontent.com/L4fFyyB1EBCylqkPvqkxzQelIeFELqfQbgdDRQKwenSd_YTKluZ_3WPD0iC-Eue3w3NZP4cQTsB_-KsS1FRgaA",
-      "installs": 838,
+      "id": "com.machdm.app",
+      "url": "https://play.google.com/store/apps/details?id=com.machdm.app",
+      "icon": "https://play-lh.googleusercontent.com/ouUvMdmNm8ZBaf-JpQti9u9EvWIhX5pXuVXKso5mntUSo6FmRP-Y2fzhUzQC3Q1_M2UFmD_Gz410l-dMvYLr",
+      "installs": 146,
       "ios": "",
       "iosDev": "",
-      "title": "Deep Crosshair: Aim Overlay",
-      "summary": "Custom crosshair overlay for your shooter games - clear, light &amp; easy to use.",
+      "title": "Deep Video Downloader & saver",
+      "summary": "Pro video downloader. New tech finds every video on the page, fast &amp; ad-free.",
       "genre": "Tools",
-      "featureGraphic": "https://play-lh.googleusercontent.com/WcgFI14MPKkXqC6XSjfKlkINLFW_F-MCmBdeKuQOg1e_7ZwrH9BpU-zkyvso9x3zVunwCP3BFsKboOCMJO8vOA",
+      "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y",
       "i18n": {
         "en": {
-          "title": "Deep Crosshair: Aim Overlay",
-          "summary": "Custom crosshair overlay for your shooter games - clear, light &amp; easy to use.",
+          "title": "Deep Video Downloader & saver",
+          "summary": "Pro video downloader. New tech finds every video on the page, fast &amp; ad-free.",
           "genre": "Tools",
-          "featureGraphic": "https://play-lh.googleusercontent.com/WcgFI14MPKkXqC6XSjfKlkINLFW_F-MCmBdeKuQOg1e_7ZwrH9BpU-zkyvso9x3zVunwCP3BFsKboOCMJO8vOA"
+          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
         },
         "ar": {
-          "title": "Deep Crosshair: علامة تصويب",
-          "summary": "علامة تصويب مخصصة فوق ألعاب التصويب - واضحة وخفيفة وسهلة الاستخدام.",
+          "title": "Deep Video Downloader & saver",
+          "summary": "برنامج تنزيل فيديوهات احترافي. تقنية جديدة تعثر على كل فيديو في الصفحة، بسرعة وبدون إعلانات.",
           "genre": "الأدوات",
-          "featureGraphic": "https://play-lh.googleusercontent.com/WcgFI14MPKkXqC6XSjfKlkINLFW_F-MCmBdeKuQOg1e_7ZwrH9BpU-zkyvso9x3zVunwCP3BFsKboOCMJO8vOA"
+          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
         },
         "es": {
-          "title": "Deep Crosshair: Mira Flotante",
-          "summary": "Mira personalizada para tus juegos de disparos: clara, ligera y fácil de usar.",
+          "title": "Deep Video Downloader & saver",
+          "summary": "Descargador de vídeos profesional. La nueva tecnología encuentra todos los vídeos de la página, de forma rápida y sin anuncios.",
           "genre": "Herramientas",
-          "featureGraphic": "https://play-lh.googleusercontent.com/WcgFI14MPKkXqC6XSjfKlkINLFW_F-MCmBdeKuQOg1e_7ZwrH9BpU-zkyvso9x3zVunwCP3BFsKboOCMJO8vOA"
+          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
         },
         "pt": {
-          "title": "Deep Crosshair: Mira na Tela",
-          "summary": "Mira personalizada sobre seus jogos de tiro: nítida, leve e fácil de usar.",
+          "title": "Deep Video Downloader & saver",
+          "summary": "Baixador de vídeos profissional. Nova tecnologia encontra todos os vídeos da página, rápido e sem anúncios.",
           "genre": "Ferramentas",
-          "featureGraphic": "https://play-lh.googleusercontent.com/WcgFI14MPKkXqC6XSjfKlkINLFW_F-MCmBdeKuQOg1e_7ZwrH9BpU-zkyvso9x3zVunwCP3BFsKboOCMJO8vOA"
+          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
         },
         "fr": {
-          "title": "Deep Crosshair : Réticule",
-          "summary": "Réticule sur mesure pour vos jeux de tir : net, léger et simple à utiliser.",
+          "title": "Deep Video Downloader & saver",
+          "summary": "Téléchargeur de vidéos professionnel. Une nouvelle technologie trouve toutes les vidéos de la page, rapidement et sans publicité.",
           "genre": "Outils",
-          "featureGraphic": "https://play-lh.googleusercontent.com/WcgFI14MPKkXqC6XSjfKlkINLFW_F-MCmBdeKuQOg1e_7ZwrH9BpU-zkyvso9x3zVunwCP3BFsKboOCMJO8vOA"
+          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
         },
         "de": {
-          "title": "Deep Crosshair: Fadenkreuz",
-          "summary": "Eigenes Fadenkreuz für deine Shooter – klar, leicht und kinderleicht.",
+          "title": "Deep Video Downloader & saver",
+          "summary": "Professioneller Video-Downloader. Dank neuester Technologie findet er jedes Video auf der Seite – schnell und werbefrei.",
           "genre": "Tools",
-          "featureGraphic": "https://play-lh.googleusercontent.com/WcgFI14MPKkXqC6XSjfKlkINLFW_F-MCmBdeKuQOg1e_7ZwrH9BpU-zkyvso9x3zVunwCP3BFsKboOCMJO8vOA"
+          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
         },
         "tr": {
-          "title": "Deep Crosshair: Nişan Katmanı",
-          "summary": "Nişancı oyunları için özel nişangah katmanı - net, hafif ve kolay.",
+          "title": "Deep Video Downloader & saver",
+          "summary": "Profesyonel video indirme programı. Yeni teknoloji, sayfadaki her videoyu hızlı ve reklamsız bir şekilde bulur.",
           "genre": "Araçlar",
-          "featureGraphic": "https://play-lh.googleusercontent.com/WcgFI14MPKkXqC6XSjfKlkINLFW_F-MCmBdeKuQOg1e_7ZwrH9BpU-zkyvso9x3zVunwCP3BFsKboOCMJO8vOA"
+          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
         },
         "ru": {
-          "title": "Deep Crosshair: Прицел-оверлей",
-          "summary": "Свой прицел поверх любого шутера — чётко, легко и без лишних настроек.",
+          "title": "Deep Video Downloader & saver",
+          "summary": "Профессиональный загрузчик видео. Новые технологии быстро и без рекламы находят все видео на странице.",
           "genre": "Инструменты",
-          "featureGraphic": "https://play-lh.googleusercontent.com/WcgFI14MPKkXqC6XSjfKlkINLFW_F-MCmBdeKuQOg1e_7ZwrH9BpU-zkyvso9x3zVunwCP3BFsKboOCMJO8vOA"
+          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
         },
         "id": {
-          "title": "Deep Crosshair: Overlay Bidik",
-          "summary": "Overlay crosshair kustom untuk game tembak-tembakan - jelas, ringan &amp; mudah.",
+          "title": "Deep Video Downloader & saver",
+          "summary": "Pengunduh video profesional. Teknologi baru menemukan setiap video di halaman, cepat &amp; tanpa iklan.",
           "genre": "Alat ",
-          "featureGraphic": "https://play-lh.googleusercontent.com/WcgFI14MPKkXqC6XSjfKlkINLFW_F-MCmBdeKuQOg1e_7ZwrH9BpU-zkyvso9x3zVunwCP3BFsKboOCMJO8vOA"
+          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
         },
         "hi": {
-          "title": "Deep Crosshair: एम ओवरले",
-          "summary": "आपके शूटर गेम्स के लिए कस्टम क्रॉसहेयर ओवरले – साफ़, हल्का और इस्तेमाल में आसान।",
+          "title": "Deep Video Downloader & saver",
+          "summary": "प्रो वीडियो डाउनलोडर। नई तकनीक पेज पर मौजूद सभी वीडियो को तेजी से और बिना विज्ञापन के ढूंढ निकालती है।",
           "genre": "टूल",
-          "featureGraphic": "https://play-lh.googleusercontent.com/WcgFI14MPKkXqC6XSjfKlkINLFW_F-MCmBdeKuQOg1e_7ZwrH9BpU-zkyvso9x3zVunwCP3BFsKboOCMJO8vOA"
+          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
         }
       }
     },
@@ -374,76 +374,76 @@
       }
     },
     {
-      "id": "com.machdm.app",
-      "url": "https://play.google.com/store/apps/details?id=com.machdm.app",
-      "icon": "https://play-lh.googleusercontent.com/ouUvMdmNm8ZBaf-JpQti9u9EvWIhX5pXuVXKso5mntUSo6FmRP-Y2fzhUzQC3Q1_M2UFmD_Gz410l-dMvYLr",
-      "installs": 146,
+      "id": "com.deepcrosshair.app",
+      "url": "https://play.google.com/store/apps/details?id=com.deepcrosshair.app",
+      "icon": "https://play-lh.googleusercontent.com/L4fFyyB1EBCylqkPvqkxzQelIeFELqfQbgdDRQKwenSd_YTKluZ_3WPD0iC-Eue3w3NZP4cQTsB_-KsS1FRgaA",
+      "installs": 838,
       "ios": "",
       "iosDev": "",
-      "title": "Deep Video Downloader & saver",
-      "summary": "Pro video downloader. New tech finds every video on the page, fast &amp; ad-free.",
+      "title": "Deep Crosshair: Aim Overlay",
+      "summary": "Custom crosshair overlay for your shooter games - clear, light &amp; easy to use.",
       "genre": "Tools",
-      "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y",
+      "featureGraphic": "https://play-lh.googleusercontent.com/WcgFI14MPKkXqC6XSjfKlkINLFW_F-MCmBdeKuQOg1e_7ZwrH9BpU-zkyvso9x3zVunwCP3BFsKboOCMJO8vOA",
       "i18n": {
         "en": {
-          "title": "Deep Video Downloader & saver",
-          "summary": "Pro video downloader. New tech finds every video on the page, fast &amp; ad-free.",
+          "title": "Deep Crosshair: Aim Overlay",
+          "summary": "Custom crosshair overlay for your shooter games - clear, light &amp; easy to use.",
           "genre": "Tools",
-          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
+          "featureGraphic": "https://play-lh.googleusercontent.com/WcgFI14MPKkXqC6XSjfKlkINLFW_F-MCmBdeKuQOg1e_7ZwrH9BpU-zkyvso9x3zVunwCP3BFsKboOCMJO8vOA"
         },
         "ar": {
-          "title": "Deep Video Downloader & saver",
-          "summary": "برنامج تنزيل فيديوهات احترافي. تقنية جديدة تعثر على كل فيديو في الصفحة، بسرعة وبدون إعلانات.",
+          "title": "Deep Crosshair: علامة تصويب",
+          "summary": "علامة تصويب مخصصة فوق ألعاب التصويب - واضحة وخفيفة وسهلة الاستخدام.",
           "genre": "الأدوات",
-          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
+          "featureGraphic": "https://play-lh.googleusercontent.com/WcgFI14MPKkXqC6XSjfKlkINLFW_F-MCmBdeKuQOg1e_7ZwrH9BpU-zkyvso9x3zVunwCP3BFsKboOCMJO8vOA"
         },
         "es": {
-          "title": "Deep Video Downloader & saver",
-          "summary": "Descargador de vídeos profesional. La nueva tecnología encuentra todos los vídeos de la página, de forma rápida y sin anuncios.",
+          "title": "Deep Crosshair: Mira Flotante",
+          "summary": "Mira personalizada para tus juegos de disparos: clara, ligera y fácil de usar.",
           "genre": "Herramientas",
-          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
+          "featureGraphic": "https://play-lh.googleusercontent.com/WcgFI14MPKkXqC6XSjfKlkINLFW_F-MCmBdeKuQOg1e_7ZwrH9BpU-zkyvso9x3zVunwCP3BFsKboOCMJO8vOA"
         },
         "pt": {
-          "title": "Deep Video Downloader & saver",
-          "summary": "Baixador de vídeos profissional. Nova tecnologia encontra todos os vídeos da página, rápido e sem anúncios.",
+          "title": "Deep Crosshair: Mira na Tela",
+          "summary": "Mira personalizada sobre seus jogos de tiro: nítida, leve e fácil de usar.",
           "genre": "Ferramentas",
-          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
+          "featureGraphic": "https://play-lh.googleusercontent.com/WcgFI14MPKkXqC6XSjfKlkINLFW_F-MCmBdeKuQOg1e_7ZwrH9BpU-zkyvso9x3zVunwCP3BFsKboOCMJO8vOA"
         },
         "fr": {
-          "title": "Deep Video Downloader & saver",
-          "summary": "Téléchargeur de vidéos professionnel. Une nouvelle technologie trouve toutes les vidéos de la page, rapidement et sans publicité.",
+          "title": "Deep Crosshair : Réticule",
+          "summary": "Réticule sur mesure pour vos jeux de tir : net, léger et simple à utiliser.",
           "genre": "Outils",
-          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
+          "featureGraphic": "https://play-lh.googleusercontent.com/WcgFI14MPKkXqC6XSjfKlkINLFW_F-MCmBdeKuQOg1e_7ZwrH9BpU-zkyvso9x3zVunwCP3BFsKboOCMJO8vOA"
         },
         "de": {
-          "title": "Deep Video Downloader & saver",
-          "summary": "Professioneller Video-Downloader. Dank neuester Technologie findet er jedes Video auf der Seite – schnell und werbefrei.",
+          "title": "Deep Crosshair: Fadenkreuz",
+          "summary": "Eigenes Fadenkreuz für deine Shooter – klar, leicht und kinderleicht.",
           "genre": "Tools",
-          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
+          "featureGraphic": "https://play-lh.googleusercontent.com/WcgFI14MPKkXqC6XSjfKlkINLFW_F-MCmBdeKuQOg1e_7ZwrH9BpU-zkyvso9x3zVunwCP3BFsKboOCMJO8vOA"
         },
         "tr": {
-          "title": "Deep Video Downloader & saver",
-          "summary": "Profesyonel video indirme programı. Yeni teknoloji, sayfadaki her videoyu hızlı ve reklamsız bir şekilde bulur.",
+          "title": "Deep Crosshair: Nişan Katmanı",
+          "summary": "Nişancı oyunları için özel nişangah katmanı - net, hafif ve kolay.",
           "genre": "Araçlar",
-          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
+          "featureGraphic": "https://play-lh.googleusercontent.com/WcgFI14MPKkXqC6XSjfKlkINLFW_F-MCmBdeKuQOg1e_7ZwrH9BpU-zkyvso9x3zVunwCP3BFsKboOCMJO8vOA"
         },
         "ru": {
-          "title": "Deep Video Downloader & saver",
-          "summary": "Профессиональный загрузчик видео. Новые технологии быстро и без рекламы находят все видео на странице.",
+          "title": "Deep Crosshair: Прицел-оверлей",
+          "summary": "Свой прицел поверх любого шутера — чётко, легко и без лишних настроек.",
           "genre": "Инструменты",
-          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
+          "featureGraphic": "https://play-lh.googleusercontent.com/WcgFI14MPKkXqC6XSjfKlkINLFW_F-MCmBdeKuQOg1e_7ZwrH9BpU-zkyvso9x3zVunwCP3BFsKboOCMJO8vOA"
         },
         "id": {
-          "title": "Deep Video Downloader & saver",
-          "summary": "Pengunduh video profesional. Teknologi baru menemukan setiap video di halaman, cepat &amp; tanpa iklan.",
+          "title": "Deep Crosshair: Overlay Bidik",
+          "summary": "Overlay crosshair kustom untuk game tembak-tembakan - jelas, ringan &amp; mudah.",
           "genre": "Alat ",
-          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
+          "featureGraphic": "https://play-lh.googleusercontent.com/WcgFI14MPKkXqC6XSjfKlkINLFW_F-MCmBdeKuQOg1e_7ZwrH9BpU-zkyvso9x3zVunwCP3BFsKboOCMJO8vOA"
         },
         "hi": {
-          "title": "Deep Video Downloader & saver",
-          "summary": "प्रो वीडियो डाउनलोडर। नई तकनीक पेज पर मौजूद सभी वीडियो को तेजी से और बिना विज्ञापन के ढूंढ निकालती है।",
+          "title": "Deep Crosshair: एम ओवरले",
+          "summary": "आपके शूटर गेम्स के लिए कस्टम क्रॉसहेयर ओवरले – साफ़, हल्का और इस्तेमाल में आसान।",
           "genre": "टूल",
-          "featureGraphic": "https://play-lh.googleusercontent.com/XqIHrIMNDlEtItA-U5bZofImDzs9Bqcm_y-QIuWxIDnWueOUgbC7CQmCIWQ72pMr5jzhvB0yxz5TXvF9L_Jr26Y"
+          "featureGraphic": "https://play-lh.googleusercontent.com/WcgFI14MPKkXqC6XSjfKlkINLFW_F-MCmBdeKuQOg1e_7ZwrH9BpU-zkyvso9x3zVunwCP3BFsKboOCMJO8vOA"
         }
       }
     },
@@ -596,80 +596,6 @@
       }
     },
     {
-      "id": "com.telegroupadmin.app",
-      "url": "https://play.google.com/store/apps/details?id=com.telegroupadmin.app",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZb_UneVDhv1u6haV_MHN-Gwtm_m0TESa0N7UvaU7tFxb3tAndgcb8D60_ztzIufscRE16-bsqyxVti57BPm8p8nDz7PGWl",
-      "installs": 28,
-      "ios": "",
-      "iosDev": "",
-      "title": "TeleGroup Admin: Group Manager",
-      "summary": "Protect and manage your Telegram groups and channels from one simple app.",
-      "genre": "Communication",
-      "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ",
-      "i18n": {
-        "en": {
-          "title": "TeleGroup Admin: Group Manager",
-          "summary": "Protect and manage your Telegram groups and channels from one simple app.",
-          "genre": "Communication",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
-        },
-        "ar": {
-          "title": "TeleGroup Admin: Group Manager",
-          "summary": "احمِ مجموعاتك وقنواتك على تيليجرام وقم بإدارتها من خلال تطبيق واحد بسيط.",
-          "genre": "الاتصال",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
-        },
-        "es": {
-          "title": "TeleGroup Admin: Group Manager",
-          "summary": "Protege y gestiona tus grupos y canales de Telegram desde una sencilla aplicación.",
-          "genre": "Comunicación",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
-        },
-        "pt": {
-          "title": "TeleGroup Admin: Group Manager",
-          "summary": "Proteja e gerencie seus grupos e canais do Telegram a partir de um aplicativo simples.",
-          "genre": "Comunicação",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
-        },
-        "fr": {
-          "title": "TeleGroup Admin: Group Manager",
-          "summary": "Protégez et gérez vos groupes et chaînes Telegram depuis une seule application simple.",
-          "genre": "Communication",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
-        },
-        "de": {
-          "title": "TeleGroup Admin: Group Manager",
-          "summary": "Schützen und verwalten Sie Ihre Telegram-Gruppen und -Kanäle mit einer einzigen, einfachen App.",
-          "genre": "Kommunikation",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
-        },
-        "tr": {
-          "title": "TeleGroup Admin: Group Manager",
-          "summary": "Telegram gruplarınızı ve kanallarınızı tek bir basit uygulamayla koruyun ve yönetin.",
-          "genre": "Haberleşme",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
-        },
-        "ru": {
-          "title": "TeleGroup Admin: Group Manager",
-          "summary": "Защитите и управляйте своими группами и каналами в Telegram с помощью одного простого приложения.",
-          "genre": "Связь",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
-        },
-        "id": {
-          "title": "TeleGroup Admin: Group Manager",
-          "summary": "Lindungi dan kelola grup dan saluran Telegram Anda dari satu aplikasi sederhana.",
-          "genre": "Komunikasi",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
-        },
-        "hi": {
-          "title": "TeleGroup Admin: Group Manager",
-          "summary": "एक ही सरल ऐप से अपने टेलीग्राम ग्रुप और चैनल को सुरक्षित और प्रबंधित करें।",
-          "genre": "संचार",
-          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
-        }
-      }
-    },
-    {
       "id": "com.balooters",
       "url": "https://play.google.com/store/apps/details?id=com.balooters",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbk9-Bp9z0_Ae_7ZIKL7WDpqNk0mGsBKjkiNJq0DqrM1eelZg43_QTEjJ5Z6BsCnHpkDqLHWaEZ4njbUw3z_NpM44zl6g",
@@ -744,6 +670,80 @@
       }
     },
     {
+      "id": "com.telegroupadmin.app",
+      "url": "https://play.google.com/store/apps/details?id=com.telegroupadmin.app",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZb_UneVDhv1u6haV_MHN-Gwtm_m0TESa0N7UvaU7tFxb3tAndgcb8D60_ztzIufscRE16-bsqyxVti57BPm8p8nDz7PGWl",
+      "installs": 28,
+      "ios": "",
+      "iosDev": "",
+      "title": "TeleGroup Admin: Group Manager",
+      "summary": "Protect and manage your Telegram groups and channels from one simple app.",
+      "genre": "Communication",
+      "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ",
+      "i18n": {
+        "en": {
+          "title": "TeleGroup Admin: Group Manager",
+          "summary": "Protect and manage your Telegram groups and channels from one simple app.",
+          "genre": "Communication",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
+        },
+        "ar": {
+          "title": "TeleGroup Admin: Group Manager",
+          "summary": "احمِ مجموعاتك وقنواتك على تيليجرام وقم بإدارتها من خلال تطبيق واحد بسيط.",
+          "genre": "الاتصال",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
+        },
+        "es": {
+          "title": "TeleGroup Admin: Group Manager",
+          "summary": "Protege y gestiona tus grupos y canales de Telegram desde una sencilla aplicación.",
+          "genre": "Comunicación",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
+        },
+        "pt": {
+          "title": "TeleGroup Admin: Group Manager",
+          "summary": "Proteja e gerencie seus grupos e canais do Telegram a partir de um aplicativo simples.",
+          "genre": "Comunicação",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
+        },
+        "fr": {
+          "title": "TeleGroup Admin: Group Manager",
+          "summary": "Protégez et gérez vos groupes et chaînes Telegram depuis une seule application simple.",
+          "genre": "Communication",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
+        },
+        "de": {
+          "title": "TeleGroup Admin: Group Manager",
+          "summary": "Schützen und verwalten Sie Ihre Telegram-Gruppen und -Kanäle mit einer einzigen, einfachen App.",
+          "genre": "Kommunikation",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
+        },
+        "tr": {
+          "title": "TeleGroup Admin: Group Manager",
+          "summary": "Telegram gruplarınızı ve kanallarınızı tek bir basit uygulamayla koruyun ve yönetin.",
+          "genre": "Haberleşme",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
+        },
+        "ru": {
+          "title": "TeleGroup Admin: Group Manager",
+          "summary": "Защитите и управляйте своими группами и каналами в Telegram с помощью одного простого приложения.",
+          "genre": "Связь",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
+        },
+        "id": {
+          "title": "TeleGroup Admin: Group Manager",
+          "summary": "Lindungi dan kelola grup dan saluran Telegram Anda dari satu aplikasi sederhana.",
+          "genre": "Komunikasi",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
+        },
+        "hi": {
+          "title": "TeleGroup Admin: Group Manager",
+          "summary": "एक ही सरल ऐप से अपने टेलीग्राम ग्रुप और चैनल को सुरक्षित और प्रबंधित करें।",
+          "genre": "संचार",
+          "featureGraphic": "https://play-lh.googleusercontent.com/pcsb/AEecphYbq8MqbBg90p3s5ILx_E-NHj8Ywd81vCezAdUtN7o7VoGHZG_i0Do6_lx47jyaNpEiweQtqryjRTPJiB-sXp3VrAg_sybQ"
+        }
+      }
+    },
+    {
       "id": "com.extranotibar.app",
       "url": "https://play.google.com/store/apps/details?id=com.extranotibar.app",
       "icon": "https://play-lh.googleusercontent.com/QSUU8XFgk_SF5XSxQirhfRJ_-SCShFEzANB1vs6AzkIr7NrgVI5bGdeqwCA31XxulAYV7LOZIAQHWTF-hqG0fA",
@@ -814,6 +814,80 @@
           "summary": "स्टेटस बार के नीचे एक सुव्यवस्थित पट्टी में आपकी सभी सूचनाएं देखें। टैप करें, पढ़ें और जवाब दें।",
           "genre": "मनमुताबिक बनाना",
           "featureGraphic": "https://play-lh.googleusercontent.com/CWW6dZfbojAXW5iIKPn-2Z55Bz3fGlvAOcXLlgY-dcBE7PFbU6q0N4kCLC_jW_f2jnwcDm-KI6PPI3AorgSEv2I"
+        }
+      }
+    },
+    {
+      "id": "com.deepiptv.app",
+      "url": "https://play.google.com/store/apps/details?id=com.deepiptv.app",
+      "icon": "https://play-lh.googleusercontent.com/zGUaOoCd9lDLSxgKqjNoe3tHAhhOZeLXL8yRXO-DRPY97JV-cl3fqTR5aLH-DF-kp2pBmFAL-f4ETa6rb8RivTc",
+      "installs": 28,
+      "ios": "https://apps.apple.com/app/id6848609516",
+      "iosDev": "https://apps.apple.com/developer/id6843651273",
+      "title": "DEEP IPTV",
+      "summary": "Advanced IPTV player with DEEP Shield, offline downloads, casting .",
+      "genre": "Entertainment",
+      "featureGraphic": "https://play-lh.googleusercontent.com/272vQLTIo7SBLgTR7qHlbt8rXRBCgqGqs9B8wbQFkzuYXMQ0epi9Sr1hNfOwMajcTPlbBlQGNx-zen0hA66tkw",
+      "i18n": {
+        "en": {
+          "title": "DEEP IPTV",
+          "summary": "Advanced IPTV player with DEEP Shield, offline downloads, casting .",
+          "genre": "Entertainment",
+          "featureGraphic": "https://play-lh.googleusercontent.com/272vQLTIo7SBLgTR7qHlbt8rXRBCgqGqs9B8wbQFkzuYXMQ0epi9Sr1hNfOwMajcTPlbBlQGNx-zen0hA66tkw"
+        },
+        "ar": {
+          "title": "DEEP IPTV",
+          "summary": "مشغل IPTV متطور مزود بتقنية DEEP Shield، وإمكانية التنزيل دون اتصال بالإنترنت، والبث.",
+          "genre": "ترفيه",
+          "featureGraphic": "https://play-lh.googleusercontent.com/272vQLTIo7SBLgTR7qHlbt8rXRBCgqGqs9B8wbQFkzuYXMQ0epi9Sr1hNfOwMajcTPlbBlQGNx-zen0hA66tkw"
+        },
+        "es": {
+          "title": "DEEP IPTV",
+          "summary": "Reproductor IPTV avanzado con DEEP Shield, descargas sin conexión y transmisión de contenido.",
+          "genre": "Entretenimiento",
+          "featureGraphic": "https://play-lh.googleusercontent.com/272vQLTIo7SBLgTR7qHlbt8rXRBCgqGqs9B8wbQFkzuYXMQ0epi9Sr1hNfOwMajcTPlbBlQGNx-zen0hA66tkw"
+        },
+        "pt": {
+          "title": "DEEP IPTV",
+          "summary": "Reprodutor IPTV avançado com DEEP Shield, downloads offline e transmissão.",
+          "genre": "Entretenimento",
+          "featureGraphic": "https://play-lh.googleusercontent.com/272vQLTIo7SBLgTR7qHlbt8rXRBCgqGqs9B8wbQFkzuYXMQ0epi9Sr1hNfOwMajcTPlbBlQGNx-zen0hA66tkw"
+        },
+        "fr": {
+          "title": "DEEP IPTV",
+          "summary": "Lecteur IPTV avancé avec DEEP Shield, téléchargements hors ligne, diffusion.",
+          "genre": "Divertissement",
+          "featureGraphic": "https://play-lh.googleusercontent.com/272vQLTIo7SBLgTR7qHlbt8rXRBCgqGqs9B8wbQFkzuYXMQ0epi9Sr1hNfOwMajcTPlbBlQGNx-zen0hA66tkw"
+        },
+        "de": {
+          "title": "DEEP IPTV",
+          "summary": "Fortschrittlicher IPTV-Player mit DEEP Shield, Offline-Downloads und Casting-Funktion.",
+          "genre": "Unterhaltung",
+          "featureGraphic": "https://play-lh.googleusercontent.com/272vQLTIo7SBLgTR7qHlbt8rXRBCgqGqs9B8wbQFkzuYXMQ0epi9Sr1hNfOwMajcTPlbBlQGNx-zen0hA66tkw"
+        },
+        "tr": {
+          "title": "DEEP IPTV",
+          "summary": "DEEP Shield özellikli, çevrimdışı indirme ve yayınlama özelliklerine sahip gelişmiş IPTV oynatıcısı.",
+          "genre": "Eğlence",
+          "featureGraphic": "https://play-lh.googleusercontent.com/272vQLTIo7SBLgTR7qHlbt8rXRBCgqGqs9B8wbQFkzuYXMQ0epi9Sr1hNfOwMajcTPlbBlQGNx-zen0hA66tkw"
+        },
+        "ru": {
+          "title": "DEEP IPTV",
+          "summary": "Усовершенствованный IPTV-плеер с DEEP Shield, возможностью загрузки контента для просмотра в автономном режиме и функцией трансляции экрана.",
+          "genre": "Развлечения",
+          "featureGraphic": "https://play-lh.googleusercontent.com/272vQLTIo7SBLgTR7qHlbt8rXRBCgqGqs9B8wbQFkzuYXMQ0epi9Sr1hNfOwMajcTPlbBlQGNx-zen0hA66tkw"
+        },
+        "id": {
+          "title": "DEEP IPTV",
+          "summary": "Pemutar IPTV canggih dengan DEEP Shield, unduhan offline, dan casting.",
+          "genre": "Hiburan",
+          "featureGraphic": "https://play-lh.googleusercontent.com/272vQLTIo7SBLgTR7qHlbt8rXRBCgqGqs9B8wbQFkzuYXMQ0epi9Sr1hNfOwMajcTPlbBlQGNx-zen0hA66tkw"
+        },
+        "hi": {
+          "title": "DEEP IPTV",
+          "summary": "डीप शील्ड, ऑफलाइन डाउनलोड और कास्टिंग की सुविधा वाला उन्नत आईपीटीवी प्लेयर।",
+          "genre": "मनोरंजन",
+          "featureGraphic": "https://play-lh.googleusercontent.com/272vQLTIo7SBLgTR7qHlbt8rXRBCgqGqs9B8wbQFkzuYXMQ0epi9Sr1hNfOwMajcTPlbBlQGNx-zen0hA66tkw"
         }
       }
     },
@@ -962,80 +1036,6 @@
           "summary": "कस्टम थीम, वॉइस टाइपिंग, टेक्स्ट शॉर्टकट, इमोजी सर्च और ड्राइव बैकअप",
           "genre": "मनमुताबिक बनाना",
           "featureGraphic": "https://play-lh.googleusercontent.com/rW3wlhuH0xUc9zCG3B20yTpXEbNxIrLI5J7EitQdbpQnmnBmLT4b_4o5ptPQY188Upf-m22YwUwSwRGv67315Q"
-        }
-      }
-    },
-    {
-      "id": "com.deepiptv.app",
-      "url": "https://play.google.com/store/apps/details?id=com.deepiptv.app",
-      "icon": "https://play-lh.googleusercontent.com/zGUaOoCd9lDLSxgKqjNoe3tHAhhOZeLXL8yRXO-DRPY97JV-cl3fqTR5aLH-DF-kp2pBmFAL-f4ETa6rb8RivTc",
-      "installs": 28,
-      "ios": "https://apps.apple.com/app/id6848609516",
-      "iosDev": "https://apps.apple.com/developer/id6843651273",
-      "title": "DEEP IPTV",
-      "summary": "Advanced IPTV player with DEEP Shield, offline downloads, casting .",
-      "genre": "Entertainment",
-      "featureGraphic": "https://play-lh.googleusercontent.com/272vQLTIo7SBLgTR7qHlbt8rXRBCgqGqs9B8wbQFkzuYXMQ0epi9Sr1hNfOwMajcTPlbBlQGNx-zen0hA66tkw",
-      "i18n": {
-        "en": {
-          "title": "DEEP IPTV",
-          "summary": "Advanced IPTV player with DEEP Shield, offline downloads, casting .",
-          "genre": "Entertainment",
-          "featureGraphic": "https://play-lh.googleusercontent.com/272vQLTIo7SBLgTR7qHlbt8rXRBCgqGqs9B8wbQFkzuYXMQ0epi9Sr1hNfOwMajcTPlbBlQGNx-zen0hA66tkw"
-        },
-        "ar": {
-          "title": "DEEP IPTV",
-          "summary": "مشغل IPTV متطور مزود بتقنية DEEP Shield، وإمكانية التنزيل دون اتصال بالإنترنت، والبث.",
-          "genre": "ترفيه",
-          "featureGraphic": "https://play-lh.googleusercontent.com/272vQLTIo7SBLgTR7qHlbt8rXRBCgqGqs9B8wbQFkzuYXMQ0epi9Sr1hNfOwMajcTPlbBlQGNx-zen0hA66tkw"
-        },
-        "es": {
-          "title": "DEEP IPTV",
-          "summary": "Reproductor IPTV avanzado con DEEP Shield, descargas sin conexión y transmisión de contenido.",
-          "genre": "Entretenimiento",
-          "featureGraphic": "https://play-lh.googleusercontent.com/272vQLTIo7SBLgTR7qHlbt8rXRBCgqGqs9B8wbQFkzuYXMQ0epi9Sr1hNfOwMajcTPlbBlQGNx-zen0hA66tkw"
-        },
-        "pt": {
-          "title": "DEEP IPTV",
-          "summary": "Reprodutor IPTV avançado com DEEP Shield, downloads offline e transmissão.",
-          "genre": "Entretenimento",
-          "featureGraphic": "https://play-lh.googleusercontent.com/272vQLTIo7SBLgTR7qHlbt8rXRBCgqGqs9B8wbQFkzuYXMQ0epi9Sr1hNfOwMajcTPlbBlQGNx-zen0hA66tkw"
-        },
-        "fr": {
-          "title": "DEEP IPTV",
-          "summary": "Lecteur IPTV avancé avec DEEP Shield, téléchargements hors ligne, diffusion.",
-          "genre": "Divertissement",
-          "featureGraphic": "https://play-lh.googleusercontent.com/272vQLTIo7SBLgTR7qHlbt8rXRBCgqGqs9B8wbQFkzuYXMQ0epi9Sr1hNfOwMajcTPlbBlQGNx-zen0hA66tkw"
-        },
-        "de": {
-          "title": "DEEP IPTV",
-          "summary": "Fortschrittlicher IPTV-Player mit DEEP Shield, Offline-Downloads und Casting-Funktion.",
-          "genre": "Unterhaltung",
-          "featureGraphic": "https://play-lh.googleusercontent.com/272vQLTIo7SBLgTR7qHlbt8rXRBCgqGqs9B8wbQFkzuYXMQ0epi9Sr1hNfOwMajcTPlbBlQGNx-zen0hA66tkw"
-        },
-        "tr": {
-          "title": "DEEP IPTV",
-          "summary": "DEEP Shield özellikli, çevrimdışı indirme ve yayınlama özelliklerine sahip gelişmiş IPTV oynatıcısı.",
-          "genre": "Eğlence",
-          "featureGraphic": "https://play-lh.googleusercontent.com/272vQLTIo7SBLgTR7qHlbt8rXRBCgqGqs9B8wbQFkzuYXMQ0epi9Sr1hNfOwMajcTPlbBlQGNx-zen0hA66tkw"
-        },
-        "ru": {
-          "title": "DEEP IPTV",
-          "summary": "Усовершенствованный IPTV-плеер с DEEP Shield, возможностью загрузки контента для просмотра в автономном режиме и функцией трансляции экрана.",
-          "genre": "Развлечения",
-          "featureGraphic": "https://play-lh.googleusercontent.com/272vQLTIo7SBLgTR7qHlbt8rXRBCgqGqs9B8wbQFkzuYXMQ0epi9Sr1hNfOwMajcTPlbBlQGNx-zen0hA66tkw"
-        },
-        "id": {
-          "title": "DEEP IPTV",
-          "summary": "Pemutar IPTV canggih dengan DEEP Shield, unduhan offline, dan casting.",
-          "genre": "Hiburan",
-          "featureGraphic": "https://play-lh.googleusercontent.com/272vQLTIo7SBLgTR7qHlbt8rXRBCgqGqs9B8wbQFkzuYXMQ0epi9Sr1hNfOwMajcTPlbBlQGNx-zen0hA66tkw"
-        },
-        "hi": {
-          "title": "DEEP IPTV",
-          "summary": "डीप शील्ड, ऑफलाइन डाउनलोड और कास्टिंग की सुविधा वाला उन्नत आईपीटीवी प्लेयर।",
-          "genre": "मनोरंजन",
-          "featureGraphic": "https://play-lh.googleusercontent.com/272vQLTIo7SBLgTR7qHlbt8rXRBCgqGqs9B8wbQFkzuYXMQ0epi9Sr1hNfOwMajcTPlbBlQGNx-zen0hA66tkw"
         }
       }
     },
